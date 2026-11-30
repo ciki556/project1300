@@ -1,0 +1,262 @@
+[
+[
+"basic-mates: Capablanca, Example 1",
+"7k/8/8/8/8/8/8/R6K w - - 0 1",
+"win"
+],
+[
+"basic-mates: Your turn: Capablanca, Example 2",
+"8/8/8/4k3/8/8/8/4K2R w - - 0 1",
+"win"
+],
+[
+"basic-mates: Capablanca, Example 4",
+"8/8/8/4k3/8/8/8/4K2Q w - - 0 1",
+"win"
+],
+[
+"king-and-pawn: Capablanca, Example 5: the defence",
+"8/8/8/8/4k3/8/3KP3/8 w - - 0 1",
+"draw"
+],
+[
+"king-and-pawn: Capablanca, Example 6: the win",
+"8/8/5k2/8/5K2/8/4P3/8 w - - 0 1",
+"win"
+],
+[
+"king-and-pawn: Your turn: win Example 6",
+"8/8/5k2/8/5K2/8/4P3/8 w - - 0 1",
+"win"
+],
+[
+"king-and-pawn: Your turn: hold Example 5 as Black",
+"8/8/8/8/4k3/8/3KP3/8 w - - 0 1",
+"draw"
+],
+[
+"king-and-pawn: White has the opposition: win it",
+"8/1k6/8/1K6/1P6/8/8/8 b - - 0 1",
+"loss"
+],
+[
+"king-and-pawn: Black has the opposition: hold it",
+"8/1k6/8/1K6/1P6/8/8/8 w - - 0 1",
+"draw"
+],
+[
+"king-and-pawn: Opposition or key square?",
+"8/8/4k3/8/2PK4/8/8/8 w - - 0 1",
+"win"
+],
+[
+"king-and-pawn: Opposition or key square? [best move]",
+"8/8/4k3/8/2PK4/8/8/8 w - - 0 1",
+"best:d4c5"
+],
+[
+"king-and-pawn: Any key square, by any route (Drtina, 1908)",
+"5k2/8/8/8/8/2P5/8/3K4 w - - 0 1",
+"win"
+],
+[
+"king-and-pawn: Your turn: reach a key square",
+"5k2/8/8/8/8/2P5/8/3K4 w - - 0 1",
+"win"
+],
+[
+"king-and-pawn: The square of the f-pawn",
+"8/8/8/8/5P2/k7/8/K7 b - - 0 1",
+"draw"
+],
+[
+"king-and-pawn: Your turn: catch the pawn",
+"8/8/8/8/5P2/k7/8/K7 b - - 0 1",
+"draw"
+],
+[
+"pawn-endings: Capablanca, Example 7",
+"5k2/6p1/4K1P1/5P2/8/8/8/8 w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Capablanca, Example 8",
+"8/6p1/3k4/8/3K1PP1/8/8/8 w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Your turn: win Example 8",
+"8/6p1/3k4/8/3K1PP1/8/8/8 w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Your turn: three against two (Example 9)",
+"8/6pp/3k4/8/3K1PPP/8/8/8 w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Capablanca, Example 10: pawns on both wings",
+"8/p6p/4k3/8/4K3/8/P5PP/8 w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Capablanca, Example 23: a classical ending, won in three stages",
+"8/6p1/7p/8/4k3/8/6KP/8 w - - 0 1",
+"loss"
+],
+[
+"pawn-endings: Your turn: win the classical ending as Black",
+"8/6p1/7p/8/4k3/8/6KP/8 w - - 0 1",
+"loss"
+],
+[
+"pawn-endings: Capablanca, Example 24: the breakthrough",
+"8/ppp4k/8/PPP5/8/8/8/7K w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Capablanca, Example 25: which pawn queens first?",
+"8/p5kp/8/1P6/8/1K6/P7/8 w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Capablanca, Example 27: whoever moves, wins",
+"4k3/8/8/1p5p/1P5P/8/8/4K3 w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Your turn: Example 27 as White",
+"4k3/8/8/1p5p/1P5P/8/8/4K3 w - - 0 1",
+"win"
+],
+[
+"pawn-endings: Capablanca, Example 28: the opposition as a defence",
+"8/8/8/4p1p1/8/5P2/6K1/3k4 w - - 0 1",
+"draw"
+],
+[
+"rook-endings: The Lucena position",
+"1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+"win"
+],
+[
+"rook-endings: Your turn: build the bridge",
+"1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+"win"
+],
+[
+"rook-endings: The Philidor position",
+"8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1",
+"draw"
+],
+[
+"rook-endings: Your turn: hold the Philidor position",
+"8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1",
+"draw"
+],
+[
+"trainer kq-cap",
+"8/8/8/4k3/8/8/8/4K2Q w - - 0 1",
+"win"
+],
+[
+"trainer kr-cap1",
+"7k/8/8/8/8/8/8/R6K w - - 0 1",
+"win"
+],
+[
+"trainer kr-cap2",
+"8/8/8/4k3/8/8/8/4K2R w - - 0 1",
+"win"
+],
+[
+"trainer kp-win",
+"8/8/5k2/8/5K2/8/4P3/8 w - - 0 1",
+"win"
+],
+[
+"trainer kp-hold",
+"8/8/8/8/4k3/8/3KP3/8 w - - 0 1",
+"draw"
+],
+[
+"trainer kp-opp-win",
+"8/1k6/8/1K6/1P6/8/8/8 b - - 0 1",
+"loss"
+],
+[
+"trainer kp-opp-hold",
+"8/1k6/8/1K6/1P6/8/8/8 w - - 0 1",
+"draw"
+],
+[
+"trainer kp-keysq",
+"8/8/4k3/8/2PK4/8/8/8 w - - 0 1",
+"win"
+],
+[
+"trainer kp-route",
+"5k2/8/8/8/8/2P5/8/3K4 w - - 0 1",
+"win"
+],
+[
+"trainer kp-square",
+"8/8/8/8/5P2/k7/8/K7 b - - 0 1",
+"draw"
+],
+[
+"trainer pe-7",
+"5k2/6p1/4K1P1/5P2/8/8/8/8 w - - 0 1",
+"win"
+],
+[
+"trainer pe-8",
+"8/6p1/3k4/8/3K1PP1/8/8/8 w - - 0 1",
+"win"
+],
+[
+"trainer pe-9",
+"8/6pp/3k4/8/3K1PPP/8/8/8 w - - 0 1",
+"win"
+],
+[
+"trainer pe-10",
+"8/p6p/4k3/8/4K3/8/P5PP/8 w - - 0 1",
+"win"
+],
+[
+"trainer pe-23",
+"8/6p1/7p/8/4k3/8/6KP/8 w - - 0 1",
+"loss"
+],
+[
+"trainer pe-24",
+"8/ppp4k/8/PPP5/8/8/8/7K w - - 0 1",
+"win"
+],
+[
+"trainer pe-25",
+"8/p5kp/8/1P6/8/1K6/P7/8 w - - 0 1",
+"win"
+],
+[
+"trainer pe-27",
+"4k3/8/8/1p5p/1P5P/8/8/4K3 w - - 0 1",
+"win"
+],
+[
+"trainer pe-28",
+"8/8/8/4p1p1/8/5P2/6K1/3k4 w - - 0 1",
+"draw"
+],
+[
+"trainer re-lucena",
+"1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+"win"
+],
+[
+"trainer re-philidor",
+"8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1",
+"draw"
+]
+]

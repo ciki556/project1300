@@ -1,0 +1,41 @@
+In chess, doubled pawns are two pawns of the same color residing on the same file. Pawns can become doubled only when one pawn captures onto a file on which another friendly pawn resides. In the diagram, the white pawns on the b-file and e-file are doubled. The pawns on the e-file are doubled and isolated.
+In most cases, doubled pawns are considered a weakness due to their inability to defend each other. This inability, in turn, makes it more difficult to achieve a breakthrough which could create a passed pawn (often a deciding factor in endgames). In the case of isolated doubled pawns, these problems are only further aggravated. Several chess strategies and openings are based on burdening the opponent with doubled pawns, a strategic weakness.
+There are cases where accepting doubled pawns can be advantageous, however, because doing so may open up a file for a rook, or because the doubled pawns perform a useful function, such as defending important squares or supporting other pawns adjacently above. Also, if the opponent is unable to effectively attack the pawns, their inherent weakness may be of little or no consequence. There are also a number of openings that accept doubled pawns in exchange for some prevailing advantage, such as the Two Knights Variation of Alekhine's Defense.
+
+
+== Tripled and quadrupled pawns ==
+
+It is possible to have tripled pawns (or more). Tripled pawns are sometimes referred to as an Irish Pawn Center. The diagram shows a position from Lubomir Kavalek–Bobby Fischer, Sousse Interzonal 1967.  The pawns remained tripled at the end of the game on move 28 (a draw).
+Quadrupled pawns occurred in the game Alexander Alekhine–Vladimir Nenarokov, 1907, in John van der Wiel–Vlastimil Hort, 1981, and in other games.  The longest lasting case of quadrupled pawns was in the game Kovács–Barth, Balatonberény 1994, lasting 23 moves.  The final position was drawn, demonstrating the weakness of the extra pawns (see diagram).
+
+
+== Types of doubled pawns ==
+
+There are different types of doubled pawns (see diagram).  A doubled pawn is weak because of four considerations:
+
+A lack of mobility - to move both pawns forward requires two separate moves, which can lose a tempo.
+The inability to act as a normal pawn.
+The likelihood that it cannot be exchanged for an opposing normal pawn - they can only operate behind each other on one file.
+The vulnerability to attack, as the front pawn cannot be defended from behind by a rook or queen.
+The doubled pawns on the b-file are in the best situation; the f-file pawns are next.  Doubled h-file pawns are the worst possible scenario because two pawns are held back by one opposing pawn with no scope on the right of the board, so the second pawn has little value (Berliner 1999:18–20). For more discussion see Chess piece relative value.
+
+
+== See also ==
+Backward pawn
+Connected pawns
+Isolated pawn
+Passed pawn
+Pawn structure
+Shogi, in which doubled unpromoted pawns are not allowed
+
+
+== References ==
+
+Bibliography
+
+Berliner, Hans (1999), The System: A World Champion's Approach to Chess, Gambit Publications, ISBN 1-901983-10-2
+Hooper, David; Whyld, Kenneth (1996) [First pub. 1992], The Oxford Companion to Chess (2nd ed.), Oxford University Press, ISBN 0-19-280049-3
+
+
+== External links ==
+Doubled pawns, also tripled, quadrupled, quintupled, and even sextupled

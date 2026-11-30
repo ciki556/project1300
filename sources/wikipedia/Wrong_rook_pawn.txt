@@ -1,0 +1,176 @@
+In a chess endgame of a king, bishop, and pawn versus a bare king, or, less commonly, a king, rook, and pawn versus a bishop and king, a wrong rook pawn is a rook pawn (a pawn on the a- or h-file) whose promotion square is the opposite color from the bishop's square color. Since a side's rook pawns promote on opposite-colored squares, and a bishop can only move on one color, one of the pawns may be the "wrong rook pawn". This situation is also known as having the wrong-colored bishop or wrong bishop (i.e. the bishop is on the wrong-colored squares in relation to the rook pawn). In many cases, the wrong rook pawn will only draw, when any other pawn would win. This is because the defending side can sometimes get their king to the corner in front of the pawn, after which the attacking side cannot chase the king away to enable promotion. A fairly common defensive tactic is to reach one of these drawn endgames, often through a sacrifice.
+In some endgames, such as bishop and pawn versus king (perhaps with pawns), the wrong rook pawn is the one whose promotion square is opposite the color on which the bishop moves, which makes the stronger side unable to win. This was known at least as early as 1623, as evidenced by an endgame study by Gioachino Greco.
+A less common situation is the defense of bishop versus rook and rook pawn; the wrong rook pawn is the one that promotes on the square not controlled by the bishop, because the defending king and bishop can form a blockade in the corner (on the pawn's promotion square) and draw the game. This is also called the safe corner for the defending king.
+
+
+== Bishop and pawn ==
+
+In this type of endgame, the wrong rook pawn is the one whose queening square is the opposite color as that on which the bishop resides. Many such positions are drawn because of a fortress if the defending king can get to the corner in front of the pawn. (See the diagram.) With the bishop not able to control the a8-square, the black king cannot be forced away from the corner, so the pawn will not be able to promote. This is the basic type of position for most of these endgames.
+
+
+=== Defending king in front of pawn ===
+
+In a king and pawn versus king endgame with a rook pawn, the defending king only has to get in front of the pawn to draw the game. In contrast, in the endgame with a bishop and the wrong rook pawn, getting the defending king in front of the pawn will not necessarily draw. In this position from Edmar Mednis, White wins if it is their move.
+
+1. Kg8! Kg5
+2. Kg7
+and the pawn promotes. Black to move draws by 1... Kh7! followed by 2... Kh8. The defending king must be in or near the corner to be sure of a draw.
+
+
+=== Examples from games ===
+
+
+==== Goglidze versus Kasparian ====
+
+In this position from a 1929 game between Viktor Arsentievich Goglidze and Genrikh Kasparian, Black uses the tactic of offering the sacrifice of his bishop for the pawn on the e-file to leave White with the wrong rook pawn:
+
+1... Bg4+!
+and the game was drawn twelve moves later. The bishop will remain on the c8–h3 diagonal and sacrifice itself for the e-pawn if it advances to e6. (Note that 1...Bb3+ 2.Ke7 Bxf7 does not work because of 3.h6+!)
+
+
+==== Fischer versus Taimanov ====
+
+In this game from the 1971 World Chess Championship Candidate's Match, the second game between Bobby Fischer and Mark Taimanov, Black could have drawn the game because of the wrong rook pawn. One way is:
+
+81... Nd3!
+82. h4 Nf4
+Now White must dislodge or capture the knight in order to allow the pawn to safely advance, but doing so allows the black king into the corner:
+
+83. Kf5 Kd6!
+84. Kxf4 Ke7 =
+In the actual game, Black mistakenly moved his king further from the corner (81...Ke4??) and lost because a knight has a hard time defending against rook pawns. The game continued 82.Bc8! Kf4 83.h4 Nf3 84.h5 Ng5 85.Bf5; see Zugzwang#Fischer vs. Taimanov, second match game for the game's conclusion. (Fischer went on to win the match 6–0 and advance to the next round, and subsequently became World Champion.)
+
+
+==== Ķeņģis versus Kasparov ====
+
+Ten-year-old Garry Kasparov thought that he was winning this game as Black against Edvīns Ķeņģis, being two pawns ahead. Indeed, Black can win the white bishop (for two pawns), but then the game is a draw because of the wrong rook pawn. In the actual game, Black moved 48...Kh3 and the game was drawn after move 54. (No progress can be made with the bishops on opposite colors, see opposite-colored bishop endgame.) In an alternative line, Black can win the white bishop:
+
+48... f4+
+49. Bxf4 d2
+50. Kxd2 Kxf4
+but the position is drawn because the black rook pawn is on the wrong file for the bishop to help promote it.
+
+
+==== Karpov versus Kasparov ====
+
+Garry Kasparov used sacrifices to leave Anatoly Karpov with the wrong rook pawn to save the twentieth game of their 1985 World Championship, after a long endgame. In this position, Black sacrificed two pawns for one (the ones on f5 and g6 for the one on a4):
+
+82... Bb3!
+83. Be8 Ke7
+84. Bxg6 Bxa4
+85. Bxf5 Kf6
+½–½
+A draw was agreed because the black bishop can stop the advance of the pawn on the f-file, sacrificing itself if necessary, leaving White with the wrong rook pawn (the one on the h-file). (Kasparov went on to win the match 13–11 and became World Champion for the first time.)
+
+
+==== Korchnoi versus Karpov ====
+
+In this game from the 1978 World Championship between Victor Korchnoi and Anatoly Karpov, White's pawn is the wrong rook pawn. White went on to capture the black b-pawn on move 107, but was unable to force the black king far enough away from the a8-square to get to a winning position. The game ended in an intentional stalemate on move 124 (see Stalemate#Korchnoi versus Karpov for the final position). Some commentators thought that Korchnoi might have missed a win in this endgame, but Karpov defended well and White never had a theoretically won position. (However, Korchnoi did miss a win earlier in the game.) Black's pawn on b5 is actually a liability. If the black king is forced into a position where he cannot move, Black would have to move the pawn and White would win the game. Until the sixth game of the World Chess Championship 2021, this was the longest game of a world championship. (Karpov retained his title by a score of six wins to five.)
+
+
+=== An exception ===
+
+In this position White wins because they are able to use zugzwang to force Black to allow the white pawn to capture the black b-pawn and thus reach the b-file.
+
+1. Be3 Kb8
+2. Bd4 Ka8
+3. Kc8
+and checkmate occurs in two more moves. If Black did not have his rook pawn, he could draw by 3...b5.
+
+
+== Opposite-colored bishops ==
+
+Usually when each side has a bishop and they are on opposite-colored squares and one side has two widely separated pawns, the stronger side wins. However, if one of the pawns is the wrong rook pawn and the defending king is blocking it, the position is usually a draw because the defending bishop can stop the other pawn. If the defending bishop is sacrificed for the other pawn, the resulting position is a draw like the ones above.
+
+With opposite-colored bishops, two connected pawns win if they safely reach the sixth rank, except when one is the wrong rook pawn, i.e. the defending bishop is on the long diagonal that includes the square on which the rook pawn would promote.
+
+
+=== Example from game ===
+
+In this game between FIDE Master Edgar Walther  and Bobby Fischer, White has just made a bad move (54.a4?; 54.b4! wins). Black's defensive plan is to sacrifice his bishop for the two queenside pawns, leaving White with the wrong rook pawn (the h-pawn) for his bishop. The game was drawn nine moves later.
+
+
+== Rook and rook pawn versus bishop ==
+
+The wrong rook pawn may come up in other situations, such as this position with a rook and rook pawn versus a bishop. This time the bishop is defending against the rook pawn. If the pawn had not yet reached the fifth rank, White would win. Play might continue:
+
+1. Rb7 Bc2
+2. Kg5 Bd3
+3. Kh6 Kg8!
+4. Rg7+ Kf8!!
+4...Kh8?? loses.
+
+½–½
+White cannot win because the white king cannot move to the h5-square. If the bishop were on the other colored squares, White would win.
+If the defending king is in the corner controlled by his bishop then the pawn can be sacrificed at the right moment to get to a winning rook versus bishop position. If the defending king is in the corner opposite his bishop's color, sacrificing the pawn does not work because the defender easily forms a fortress in the corner. This is also referred to as the defending king being in the "safe" corner, since with the king in the corner with the bishop next to it, he is safe from the rook.
+
+
+=== Examples from games ===
+
+In this position from a game between future World Champion Max Euwe and Karel Hromádka, Black should win but he errs by advancing his pawn too soon. Play continued:
+
+1... h4??
+Black wins easily after 1...Kh3!
+
+2. Bd4 Kh3?
+Black still could have won here with 2...Re2!, but it is complicated.
+
+3. Be5 Rg2+
+4. Kf1! ½–½
+
+This 2013 game between Loek van Wely and Hikaru Nakamura was drawn. If White tries 64.Kf4 then after 64...Kh6 65.Rh3 Be8 66.Rh2 Bb5 67.Kf5 Bc4 draws, or 67...Kh7 68.Kg5 Bd3! is a book draw, because the pawn is too far advanced. The game continued: 
+
+64. Rf6 Be8
+65. h6 Bg6
+66. Rxg6 Kxg6
+67. h7 Kxh7
+½–½
+
+
+== In studies ==
+
+
+=== Rauzer ===
+
+In this 1928 endgame study by Vsevolod Rauzer, White can force a win if the black king is on or below the line indicated, and white king and bishop are placed to prevent the black king from escaping. It may take up to 33 moves to capture the black pawn. Similar positions were studied by Josef Kling and Bernhard Horwitz in 1851 and by Johann Berger in 1921. A very similar position occurred in the Korchnoi–Karpov game above.
+
+
+=== Greco ===
+
+The theme is used in this 1623 composition by Gioachino Greco. Black draws:
+
+1...Ra1+
+2. Rf1 Rxf1+
+3. Kxf1 Bh3!
+and Black will sacrifice his bishop for the g-pawn or it transforms into an h-pawn after 4.gxh3.
+
+
+== Notes ==
+
+
+== References ==
+
+Bibliography
+
+Averbakh, Yuri (1996), Chess Middlegames: Essential Knowledge, Cadogan, ISBN 1-85744-125-7
+Benko, Pal (2007), Pal Benko's Endgame Laboratory, Ishi Press, ISBN 978-0-923891-88-6
+Benko, Pal (May 2013), "Endgame Lab: Exchange Sacs at Tata Steel", Chess Life: 44
+Burgess, Graham (2000), The Mammoth Book of Chess (2nd ed.), Carroll & Graf, ISBN 978-0-7867-0725-6
+de la Villa, Jesús (2008), 100 Endgames You Must Know, New in Chess, ISBN 978-90-5691-244-4
+Dvoretsky, Mark (2006), Dvoretsky's Endgame Manual (2nd ed.), Russell Enterprises, ISBN 1-888690-28-3
+Fine, Reuben; Benko, Pal (2003) [1941], Basic Chess Endings (2nd ed.), McKay, ISBN 0-8129-3493-8
+Fischer, Bobby (2008) [1969], My 60 Memorable Games, Batsford, ISBN 978-1-906388-30-0
+Griffiths, P.C. (1976), The Endgame: in modern theory and practice, G. Bell & Sons, ISBN 0-7135-1953-3
+Griffiths, Peter (1992), Exploring the Endgame, American Chess Promotions, ISBN 0-939298-83-X
+Kasparov, Garry (2006), My Great Predecessors, part V, Everyman Chess, ISBN 1-85744-404-3
+Kasparov, Garry (2008), Modern Chess: Part 2, Kasparov vs Karpov 1975-1985, ISBN 978-1-85744-433-9
+Kasparov, Garry (2011). Garry Kasparov on Garry Kasparov, Part 1: 1973-1985. Everyman Chess. ISBN 978-1-85744-672-2.
+Mednis, Edmar (1987), Questions and Answers on Practical Endgame Play, Chess Enterprises, ISBN 0-931462-69-X
+Mednis, Edmar (1990), Practical Bishop Endings, Chess Enterprises, ISBN 0-945470-04-5
+Müller, Karsten; Lamprecht, Frank (2001), Fundamental Chess Endings, Gambit Publications, ISBN 1-901983-53-6
+van Perlo, Gerardus C. (2006), Van Perlo's Endgame Tactics, New In Chess, ISBN 978-90-5691-168-3
+Rosen, Bernd (2003), Chess Endgame Training, Gambit Publications, ISBN 978-1-904600-01-5
+
+
+== Further reading ==
+Nunn, John (2009), Understanding Chess Endgames, Gambit Publications, pp. 64–65, ISBN 978-1-906454-11-1
