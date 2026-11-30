@@ -180,8 +180,32 @@ def points(items, title=None):
         for c in cites:
             if c not in SOURCES:
                 raise BuildError(f'unknown source {c!r}')
+        _check_inline_quotes(text, cites)
         out.append(dict(html=text, cites=cites))
     _add(dict(t='points', title=title, items=out))
+
+
+WARNINGS = []
+
+
+def _check_inline_quotes(text, cites):
+    """Anything in "double quotes" (25+ characters) inside a key point must occur in one of the cited texts."""
+    plain = re.sub(r'<[^>]+>', '', text)
+    for q in plain.split('"')[1::2]:
+        if len(q) < 25:
+            continue
+        for frag in re.split(r'\s*…\s*|\s*\.\.\.\s*', q):
+            frag = frag.strip(' .,;:')
+            if len(frag) < 20:
+                continue
+            ok = False
+            for c in cites:
+                if SOURCES[c].get('file'):
+                    if _norm(frag) in source_text(c)[1]:
+                        ok = True
+                        break
+            if not ok:
+                WARNINGS.append(f"{_cur['chapter']['id']}: quoted words not found in cited sources: {frag[:90]!r}")
 
 
 def table(head, rows, cap=None, cites=None):
@@ -377,8 +401,22 @@ def write_all(method_html=''):
     (data / 'endgames.json').write_text(json.dumps(dict(groups=TRAINER), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (data / 'openings.json').write_text(json.dumps(dict(groups=SPAR), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (data / 'checks.json').write_text(json.dumps(CHECKS, indent=0), encoding='utf-8')
+    for w in WARNINGS:
+        print('WARNING', w)
+    if WARNINGS:
+        raise BuildError(f'{len(WARNINGS)} inline quotation(s) could not be verified')
     nch = sum(len(p['chapters']) for p in PARTS)
     nq = sum(1 for p in PARTS for c in p['chapters'] for b in c['blocks'] if b['t'] == 'quote')
     nb = sum(1 for p in PARTS for c in p['chapters'] for b in c['blocks'] if b['t'] in ('line', 'solve', 'play', 'diagram'))
     print(f'book: {len(PARTS)} parts, {nch} chapters, {nq} quotes, {nb} boards; trainer: {sum(len(g["items"]) for g in TRAINER)}; '
           f'sparring: {sum(len(g["items"]) for g in SPAR)}; positions to verify: {len(CHECKS)}')
+
+
+def fen_after(moves, start=chess.STARTING_FEN):
+    """FEN reached after a SAN move sequence (move numbers allowed)."""
+    b = chess.Board(start)
+    for tok in moves.replace('.', '. ').split():
+        if tok.rstrip('.').isdigit() or tok == '...':
+            continue
+        b.push_san(tok)
+    return b.fen()

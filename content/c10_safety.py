@@ -18,7 +18,7 @@ note('Your own games say the same. Of your 50 rapid losses on chess.com, 32 were
      'and in the typical loss you still had about 77% of your clock. In 13 of them you had been at least a piece ahead at some point. '
      'The time to look was there — the look was not. (Computed from your games; see Home.)')
 points([
-    ('Dan Heisman, whose beginner column Wikipedia credits for the "checks, captures and threats" principle, is reported as putting it this way: most games between lower-rated players are won, or could be won, on tactics — so piece safety comes before everything else.', ['heisman', W_BL]),
+    ('Dan Heisman, whose beginner column Wikipedia credits for the checks–captures–threats principle, is reported as putting it this way: most games between lower-rated players are won, or could be won, on tactics — so piece safety comes before everything else.', ['heisman', W_BL]),
     ('"Beginners are more likely to succumb to back-rank checkmate, as they are more likely to miss threats in general."', [W_BR]),
     ('No reliable published statistics were found for exactly what decides games under 1400; the numbers above from your own games are better evidence for you than anything in print.', ['your-games']),
 ])
@@ -142,8 +142,8 @@ note('Time trouble is not your problem — the opposite is. In your rapid losses
      'Ten minutes over a 30-move game is 20 seconds a move. A four-question safety check takes less than that.')
 points([
     ('The goal, as reported from Heisman: use <i>almost all</i> of your time by the end of the game. Moving too fast and moving too slowly are both errors.', ['heisman']),
-    ('Spend unevenly: quick, principled moves when nothing is happening; real time when pieces are in contact or the king is in danger. Reported in almost the same words from Heisman ("non-critical decisions quickly and critical ones slowly") and from GM Avetik Grigoryan\'s clock-as-budget method.', ['heisman', 'grigoryan']),
-    ('"Spending large amounts of time in simple positions on non-forcing matters is often excessive."', [W_TT]),
+    ('Spend unevenly: quick, principled moves when nothing is happening; real time when pieces are in contact or the king is in danger. Reported in almost the same terms from Heisman (decide non-critical moves quickly and critical ones slowly) and from GM Avetik Grigoryan\'s clock-as-budget method.', ['heisman', 'grigoryan']),
+    ('In simple positions, "spending large amounts of time in simple positions on non-forcing matters is often excessive."', [W_TT]),
     ('Think on the opponent\'s time: "work out a provisional response to each of the opponent\'s moves on the opponent\'s time."', [W_TT]),
     ('If you do run short: "ensure that pieces remain protected, avoid unnecessary pawn moves, and avoid analyzing unnecessary tactics."', [W_TT]),
     ('When the <i>opponent</i> is short of time, do not start rushing yourself — least of all when you are winning: the barrage technique "is inadvisable in a winning position where a player should focus on winning on the board."', [W_TT]),

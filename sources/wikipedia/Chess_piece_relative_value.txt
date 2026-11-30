@@ -10,11 +10,19 @@ Piece values are valid for, and conceptually averaged over, tactically "quiet" p
 
 The following table is the most common assignment of point values.
 
+| Piece | Pawn | Knight | Bishop | Rook | Queen
+
+| Value | 1 | 3 | 3 | 5 | 9
+
 The oldest derivation of the standard values is due to the Modenese School (Ercole del Rio, Giambattista Lolli, and Domenico Lorenzo Ponziani) in the 18th century and is partially based on the earlier work of Pietro Carrera. The value of the king is undefined as it cannot be captured or traded during the course of the game. Chess engines usually assign the king an arbitrary large value, such as 200 points or more, to indicate that loss of the king due to checkmate trumps all other considerations. During the endgame, as there is less danger of checkmate, the king will often assume a more active role. It is better at defending nearby pieces and pawns than the knight is and better at attacking them than the bishop is. Overall, this makes the king more powerful than a minor piece but less powerful than a rook, so its fighting value is about four points.
 
 This system has some shortcomings. Combinations of pieces are not always worth the sum of their parts; for instance, two bishops on opposite colours are usually more valuable than a bishop and a knight, and three minor pieces (nine points) are often slightly stronger than two rooks (ten points) or a queen (nine points). Chess-variant theorist Ralph Betza identified the 'leveling effect', which reduces stronger pieces' value in the presence of opponent weaker pieces, as the latter interdict access to part of the board for the former to prevent the value difference from evaporating by 1-for-1 trading. This effect causes three queens to badly lose to seven knights (when both start behind a wall of pawns), even though three times nine is six more than seven times three. In a less exotic case, trading rooks in the presence of a queen-vs-3-minors imbalance favours the player with the queen, as the rooks hinder the movement of the queen more than of the minor pieces. Adding piece values is thus a first approximation, because piece cooperation must also be considered (e.g. opposite-coloured bishops cooperate very well) alongside each piece's mobility (e.g. a short-range piece far from the action on a large board is almost worthless).
 
 The evaluation of the pieces depends on many parameters. Edward Lasker wrote, "It is difficult to compare the relative value of different pieces, as so much depends on the peculiarities of the position". Nevertheless, he valued the bishop and knight (minor pieces) equally, the rook a minor piece plus one or two pawns, and the queen three minor pieces or two rooks. Kaufman suggests the following values in the middlegame:
+
+| Piece | Pawn | Knight | Bishop | Rook | Queen
+
+| Value | 1 | 3.5 | 3.5 | 5.25 | 10
 
 Paired bishops are worth 7.5 pawns—half a pawn more than the values of the bishops combined. Although it would be a very theoretical situation, there is no such bonus for a pair of same-coloured bishops. Per investigations by H. G. Muller, three light-squared bishops and one dark-squared bishop would receive only a 0.5-point bonus, while two on each colour would receive a 1-point bonus. More imbalanced combinations like 3:0 or 4:0 were not tested. The position of each piece also makes a significant difference: pawns near the edges are worth less than those near the centre, pawns close to promotion are worth far more, pieces controlling the centre are worth more than average, trapped pieces (such as bad bishops) are worth less, etc.
 
@@ -24,11 +32,81 @@ Although the 1-3-3-5-9 system of point totals is the most commonly used, many ot
 
 Note: Where a value for the king is given, this is used when considering piece development, its power in the endgame, etc., unless otherwise noted.
 
+Alternative systems with pawn = 1
+
+| | | | | | Source | Date | Comment
+
+| 3.1 | 3.3 | 5.0 | 7.9 | 2.2 | Sarratt | 1813 | (rounded)
+
+| 3.05 | 3.50 | 5.48 | 9.94 | | Philidor | 1817 | Staunton (1847) agrees;
+
+| 3 | 3 | 5 | 10 | | Pratt | early 19th century |
+
+| 3.5 | 3.5 | 5.7 | 10.3 | | Bilguer | 1843 | (rounded)
+
+| 3 | 3 | 5 | 9–10 | 4 | Lasker | 1934 |
+
+| 3.5 | 3.5 | 5.5 | 10 | | Euwe | 1944 |
+
+| 3.5 | 3.5 | 5.0 | 8.5 | 4 | Lasker | 1947 | (rounded)
+
+| 3 | 3+ | 5 | 9 | | Horowitz | 1951 |
+
+| 3 | 3.5 | 5 | 10 | | Turing | 1953 |
+
+| 3.5 | 3.5–3.75 | 5 | 10 | 4 | Evans | 1958 |
+
+| 3.5 | 3.5 | 5 | 9.5 | | Styeklov (early Soviet chess program) | 1961 |
+
+| 3 | 3.25 | 5 | 9 | ∞ | Fischer | 1972 |
+
+| 3 | 3 | 4.25 | 8.5 | | European Committee on Computer Chess, Euwe | 1970s |
+
+| 3 | 3.15 | 4.5 | 9 | | Kasparov | 1986 |
+
+| 3 | 3 | 5 | 9–10 | | Soviet chess encyclopedia | 1990 |
+
+| 4 | 3.5 | 7 | 13.5 | 4 | used by a computer | 1992 |
+
+| 3.20 | 3.33 | 5.10 | 8.80 | | Berliner | 1999 |
+
+| 3.25 | 3.25 | 5 | 9.75 | | Kaufman | 1999 |
+
+| 3.5 | 3.5 | 5 | 9 | | Kurzdorfer | 2003 |
+
+| 3 | 3 | 4.5 | 9 | | another popular system | 2004 |
+
+| 2.4 | 4.0 | 6.4 | 10.4 | 3.0 | Yevgeny Gik | 2004 |
+
+| 3.5 | 3.5 | 5.25 | 10 | | Kaufman | 2011 |
+
+| 3.05 | 3.33 | 5.63 | 9.5 | | AlphaZero | 2020 |
+
+| 3.25 | 3.5 | 5 | 9.75 | | Kaufman | 2022 |
+
+| 3.16 | 3.28 | 4.93 | 9.82 | | ubdip | 2022 |
+
 === Larry Kaufman's 2021 system ===
 
 Larry Kaufman in 2021 gives a more detailed system based on his experience working with chess engines, depending on the presence or absence of queens. He uses "middlegame" to mean positions where both queens are on the board, "threshold" for positions where there is an imbalance (one queen versus none, or two queens versus one), and "endgame" for positions without queens. (Kaufman did not give the queen's value in the middlegame or endgame cases, since in these cases both sides have the same number of queens and their values cancel.)
 
+| Game phase | | | | | | | | | Comments
+
+| pawn | knight | bishop | paired bishop bonus | first rook | second rook | queen | second queen
+
+| Middlegame | 0.8 | 3.2 | 3.3 | +0.3 | 4.7 | 4.5 | – | – | both sides have a queen
+
+| Threshold | 0.9 | 3.2 | 3.3 | +0.4 | 4.8 | 4.9 | 9.4 | 8.7 | one queen vs. zero, or two queens vs. one
+
+| Endgame | 1.0 | 3.2 | 3.3 | +0.5 | 5.3 | 5.0 | – | – | no queens
+
 The file of a pawn is also important, because this cannot change except by capture. According to Kaufman, the difference is small in the endgame (when queens are absent), but substantial in the middlegame (when queens are present):
+
+Pawn values in the middlegame centre pawn = 1
+
+| centre pawn | bishop pawn | knight pawn | rook pawn
+
+| 1 | 0.95 | 0.85 | 0.7
 
 In conclusion:
 
@@ -90,9 +168,51 @@ Finally, Kaufman proposes a simplified version that avoids decimals: use the tra
 
 World Correspondence Chess Champion Hans Berliner gives the following valuations, based on experience and computer experiments:
 
+| Piece | Pawn | Knight | Bishop | Rook | Queen
+
+| Value | 1 | 3.2 | 3.33 | 5.1 | 8.8
+
 There are adjustments for the rank and file of a pawn and adjustments for the pieces depending on how open or closed the position is. Bishops, rooks, and queens gain up to 10% more value in open positions and lose up to 20% in closed positions. Knights gain up to 50% in closed positions and lose up to 30% in the corners and edges. The value of a good bishop may be 10% higher than that of a bad bishop.
 
 There are different types of doubled pawns. In the diagram, White's doubled pawns on the b-file are the best situation in the diagram, since advancing the pawns and exchanging can get them un-doubled and mobile. The doubled b-file pawn is worth 0.75 points. If the black pawn on a6 were on c6, it would not be possible to dissolve the doubled pawn, and it would be worth only 0.5 points. The doubled pawn on f2 is worth about 0.5 points. The second white pawn on the h-file is worth only 0.33 points, and additional pawns on the file would be worth only 0.2 points.
+
+Value of pawn advances (multiplier of base amount)
+
+| Rank | Isolated | Connected | Passed | Passed & connected
+
+| 4 | 1.05 | 1.15 | 1.30 | 1.55
+
+| 5 | 1.30 | 1.35 | 1.55 | 2.3
+
+| 6 | 2.1 | — | — | 3.5
+
+Value of non-passed pawn in the opening
+
+| Rank | a & h file | b & g file | c & f file | d & e file
+
+| 2 | 0.90 | 0.95 | 1.05 | 1.10
+
+| 3 | 0.90 | 0.95 | 1.05 | 1.15
+
+| 4 | 0.90 | 0.95 | 1.10 | 1.20
+
+| 5 | 0.97 | 1.03 | 1.17 | 1.27
+
+| 6 | 1.06 | 1.12 | 1.25 | 1.40
+
+in the endgame
+
+| Rank | a & h file | b & g file | c & f file | d & e file
+
+| 2 | 1.20 | 1.05 | 0.95 | 0.90
+
+| 3 | 1.20 | 1.05 | 0.95 | 0.90
+
+| 4 | 1.25 | 1.10 | 1.00 | 0.95
+
+| 5 | 1.33 | 1.17 | 1.07 | 1.00
+
+| 6 | 1.45 | 1.29 | 1.16 | 1.05
 
 == Changing valuations in the endgame ==
 

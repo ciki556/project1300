@@ -309,38 +309,38 @@
  },
  "Chess_endgame": {
   "title": "Chess endgame",
-  "revid": null,
-  "timestamp": "2026-11-30T06:42:34Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Chess_endgame",
+  "revid": 1386695754,
+  "timestamp": "2026-11-30T07:01:11Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_endgame&oldid=1386695754",
   "chars": 37949
  },
  "Zugzwang": {
   "title": "Zugzwang",
-  "revid": null,
-  "timestamp": "2026-11-30T06:42:35Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Zugzwang",
+  "revid": 1371848388,
+  "timestamp": "2026-11-30T07:01:14Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Zugzwang&oldid=1371848388",
   "chars": 19735
  },
  "Passed_pawn": {
   "title": "Passed pawn",
-  "revid": null,
-  "timestamp": "2026-11-30T06:43:06Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Passed_pawn",
+  "revid": 1387172122,
+  "timestamp": "2026-11-30T07:02:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Passed_pawn&oldid=1387172122",
   "chars": 5569
  },
  "Outside_passed_pawn": {
   "title": "Passed pawn",
-  "revid": null,
-  "timestamp": "2026-11-30T06:43:07Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Passed_pawn",
+  "revid": 1387172122,
+  "timestamp": "2026-11-30T07:02:04Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Passed_pawn&oldid=1387172122",
   "chars": 5569
  },
  "Chess_piece_relative_value": {
   "title": "Chess piece relative value",
-  "revid": null,
-  "timestamp": "2026-11-30T06:44:09Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Chess_piece_relative_value",
-  "chars": 16034
+  "revid": 1383316642,
+  "timestamp": "2026-11-30T07:12:00Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_piece_relative_value&oldid=1383316642",
+  "chars": 18923
  },
  "Chess_strategy": {
   "title": "Chess strategy",
@@ -351,16 +351,16 @@
  },
  "Skewer_chess": {
   "title": "Skewer (chess)",
-  "revid": null,
-  "timestamp": "2026-11-30T06:44:11Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Skewer_%28chess%29",
+  "revid": 1360693289,
+  "timestamp": "2026-11-30T07:01:05Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Skewer_%28chess%29&oldid=1360693289",
   "chars": 2558
  },
  "Discovered_attack": {
   "title": "Discovered attack",
-  "revid": null,
-  "timestamp": "2026-11-30T06:44:12Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Discovered_attack",
+  "revid": 1356336208,
+  "timestamp": "2026-11-30T07:01:08Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Discovered_attack&oldid=1356336208",
   "chars": 3165
  },
  "Back_rank_checkmate": {
@@ -372,9 +372,9 @@
  },
  "Zwischenzug": {
   "title": "Zwischenzug",
-  "revid": null,
-  "timestamp": "2026-11-30T06:44:13Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Zwischenzug",
+  "revid": 1356336248,
+  "timestamp": "2026-11-30T07:01:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Zwischenzug&oldid=1356336248",
   "chars": 6951
  },
  "Overloading_chess": {
@@ -498,9 +498,9 @@
  },
  "Chess_middlegame": {
   "title": "Chess middlegame",
-  "revid": null,
-  "timestamp": "2026-11-30T06:47:11Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Chess_middlegame",
+  "revid": 1386383831,
+  "timestamp": "2026-11-30T07:01:00Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_middlegame&oldid=1386383831",
   "chars": 4933
  },
  "Danvers_Opening": {
@@ -642,5 +642,166 @@
   "timestamp": "2026-11-30T06:59:09Z",
   "url": "https://en.wikipedia.org/w/index.php?title=Dan_Heisman&oldid=1385544104",
   "chars": 4239
+ },
+ "Chunking_psychology": {
+  "title": "Chunking (psychology)",
+  "revid": 1372257119,
+  "timestamp": "2026-11-30T07:03:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chunking_%28psychology%29&oldid=1372257119",
+  "chars": 26366
+ },
+ "Rook_chess": {
+  "title": "Rook (chess)",
+  "revid": 1388601943,
+  "timestamp": "2026-11-30T07:03:04Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Rook_%28chess%29&oldid=1388601943",
+  "chars": 10324
+ },
+ "Bishop_chess": {
+  "title": "Bishop (chess)",
+  "revid": 1386918363,
+  "timestamp": "2026-11-30T07:03:07Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Bishop_%28chess%29&oldid=1386918363",
+  "chars": 16551
+ },
+ "Knight_chess": {
+  "title": "Knight (chess)",
+  "revid": 1385302723,
+  "timestamp": "2026-11-30T07:03:10Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Knight_%28chess%29&oldid=1385302723",
+  "chars": 12530
+ },
+ "Fried_Liver_Attack": {
+  "title": "Fried Liver Attack",
+  "revid": 1378760215,
+  "timestamp": "2026-11-30T07:04:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Fried_Liver_Attack&oldid=1378760215",
+  "chars": 1813
+ },
+ "Two_Knights_Defense": {
+  "title": "Two Knights Defense",
+  "revid": 1381945263,
+  "timestamp": "2026-11-30T07:05:00Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Two_Knights_Defense&oldid=1381945263",
+  "chars": 21429
+ },
+ "London_System": {
+  "title": "London System",
+  "revid": 1388740241,
+  "timestamp": "2026-11-30T07:05:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=London_System&oldid=1388740241",
+  "chars": 9506
+ },
+ "Queen_s_Gambit": {
+  "title": "Queen's Gambit",
+  "revid": 1372114076,
+  "timestamp": "2026-11-30T07:06:00Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Queen%27s_Gambit&oldid=1372114076",
+  "chars": 7921
+ },
+ "Pirc_Defence": {
+  "title": "Pirc Defence",
+  "revid": 1381326764,
+  "timestamp": "2026-11-30T07:06:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Pirc_Defence&oldid=1381326764",
+  "chars": 15774
+ },
+ "Chess_annotation_symbols": {
+  "title": "Chess annotation symbols",
+  "revid": 1388508889,
+  "timestamp": "2026-11-30T07:06:06Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_annotation_symbols&oldid=1388508889",
+  "chars": 13173
+ },
+ "Chess_engine": {
+  "title": "Chess engine",
+  "revid": 1385544177,
+  "timestamp": "2026-11-30T07:06:08Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_engine&oldid=1385544177",
+  "chars": 22602
+ },
+ "Mikhail_Botvinnik": {
+  "title": "Mikhail Botvinnik",
+  "revid": 1387893999,
+  "timestamp": "2026-11-30T07:07:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Mikhail_Botvinnik&oldid=1387893999",
+  "chars": 52021
+ },
+ "Counterattack": {
+  "title": "Counterattack",
+  "revid": 1383142007,
+  "timestamp": "2026-11-30T07:07:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Counterattack&oldid=1383142007",
+  "chars": 6703
+ },
+ "Minority_attack": {
+  "title": "Minority attack",
+  "revid": 1356339085,
+  "timestamp": "2026-11-30T07:08:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Minority_attack&oldid=1356339085",
+  "chars": 3232
+ },
+ "Modern_Defense": {
+  "title": "Modern Defense",
+  "revid": 1382022817,
+  "timestamp": "2026-11-30T07:08:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Modern_Defense&oldid=1382022817",
+  "chars": 8959
+ },
+ "Englund_Gambit": {
+  "title": "Englund Gambit",
+  "revid": 1382025129,
+  "timestamp": "2026-11-30T07:09:00Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Englund_Gambit&oldid=1382025129",
+  "chars": 10618
+ },
+ "Bishop_s_Opening": {
+  "title": "Bishop's Opening",
+  "revid": 1380301426,
+  "timestamp": "2026-11-30T07:09:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Bishop%27s_Opening&oldid=1380301426",
+  "chars": 11248
+ },
+ "King_safety": {
+  "title": "Chess",
+  "revid": 1386796066,
+  "timestamp": "2026-11-30T07:09:06Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess&oldid=1386796066",
+  "chars": 81160
+ },
+ "Space_chess": {
+  "title": "Glossary of chess",
+  "revid": 1388433210,
+  "timestamp": "2026-11-30T07:09:10Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Glossary_of_chess&oldid=1388433210",
+  "chars": 123779
+ },
+ "Pawn_break": {
+  "title": "Glossary of chess",
+  "revid": 1388433210,
+  "timestamp": "2026-11-30T07:10:02Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Glossary_of_chess&oldid=1388433210",
+  "chars": 123779
+ },
+ "Chess_endgame_literature": {
+  "title": "Chess endgame literature",
+  "revid": 1373329578,
+  "timestamp": "2026-11-30T07:10:04Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_endgame_literature&oldid=1373329578",
+  "chars": 24666
+ },
+ "Rule_of_the_square": {
+  "title": "King and pawn versus king endgame",
+  "revid": 1369231680,
+  "timestamp": "2026-11-30T07:10:07Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=King_and_pawn_versus_king_endgame&oldid=1369231680",
+  "chars": 20171
+ },
+ "Elo_rating_system": {
+  "title": "Elo rating system",
+  "revid": 1388641329,
+  "timestamp": "2026-11-30T07:11:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Elo_rating_system&oldid=1388641329",
+  "chars": 44098
  }
 }

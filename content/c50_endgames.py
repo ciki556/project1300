@@ -131,7 +131,7 @@ quote(W_KPK, 'A rook pawn (on the a-file or h-file) has much less chance of prom
 h2('Summary')
 quote(W_KPK, 'Edmar Mednis gave these guidelines:', 'win in all normal circumstances.')
 points([
-    ('Capablanca and the modern references say the same thing in different words: Capablanca\'s "King in front of his Pawn, with at least one intervening square" is the key-square rule for a pawn on the second to fourth rank.', ['cap', W_KPK, W_KEY]),
+    ('Capablanca and the modern references say the same thing in different words: Capablanca\'s rule that "the King should be in front of his Pawn, with at least one intervening square" is the key-square rule for a pawn on the second to fourth rank.', ['cap', W_KPK, W_KEY]),
     ('Every position in this chapter was checked against the seven-piece tablebase; all of Capablanca\'s and Wikipedia\'s verdicts hold.', ['lichess-tb']),
 ])
 
