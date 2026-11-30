@@ -68,7 +68,7 @@ export class Board {
     for (let y = 0; y < 8; y++) {
       for (let x = 0; x < 8; x++) {
         const sq = this.orientation === 'white' ? FILES[x] + (8 - y) : FILES[7 - x] + (y + 1);
-        const light = (FILES.indexOf(sq[0]) + Number(sq[1])) % 2 === 1;
+        const light = (FILES.indexOf(sq[0]) + Number(sq[1])) % 2 === 0;   // a1 (0 + 1) is dark, h1 (7 + 1) is light
         const el = h('div', { class: 'sq ' + (light ? 'l' : 'd') });
         if (this.coords && x === 0) el.append(h('span', { class: 'cr' }, sq[1]));
         if (this.coords && y === 7) el.append(h('span', { class: 'cf' }, sq[0]));

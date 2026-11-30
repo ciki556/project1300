@@ -127,3 +127,10 @@ reported('yusupov', 'Yusupov', 'GM Artur Yusupov', 'Build Up Your Chess', 2008,
          'Grandmaster and long-time trainer.', 'a review and the book\'s instructions as reported there')
 reported('grigoryan', 'Grigoryan', 'GM Avetik Grigoryan', '"Time management" (ChessMood blog)', 2021,
          'Grandmaster and founder of the ChessMood training site.', 'chessmood.com/blog/time-management', 'https://chessmood.com/blog/time-management')
+
+reported('pruijssers', 'Pruijssers', 'GM Roeland Pruijssers', '"How to analyze your own chess games correctly" (chess.com blog)', 2021,
+         'Dutch grandmaster and trainer.', 'the chess.com blog post of that name', 'https://www.chess.com/blog/GMRoelandPruijssers/how-to-analyze-your-own-chess-games-correctly')
+reported('chesscom-analyze', 'chess.com (article)', 'chess.com', '"How To Analyze Your Own Chess Games" (article)', 2020,
+         'chess.com\'s own instructional article; author not identified in the search summary.', 'chess.com/article/view/how-to-analyze-your-own-chess-games', 'https://www.chess.com/article/view/how-to-analyze-your-own-chess-games')
+reported('smith-pump', 'A. Smith', 'GM Axel Smith', 'Pump Up Your Rating', 2013,
+         'Swedish grandmaster and trainer; the book is the source of the "list of mistakes" idea.', 'blog posts and a coach\'s summary describing the method; the publisher\'s excerpt was not opened')

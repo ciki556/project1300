@@ -73,7 +73,7 @@ h2('The early queen raid')
 W_SM, W_DAN = wp("Scholar's mate"), wp('Danvers Opening')
 quote(W_SM, 'In all variations, the basic idea is the same', 'the attacker\'s position usually worsens.',
       drop=[' Scholar\'s mate is sometimes referred to as the four-move checkmate, although there are other ways for checkmate to occur in four moves.'])
-note('You meet 1.e4 e5 2.Qh5 regularly (5 of your last 80 games with Black against 1.e4). The queen attacks e5 and, with a bishop on c4, f7. '
+note('You meet 1.e4 e5 2.Qh5 regularly (5 of your 80 games with Black against 1.e4). The queen attacks e5 and, with a bishop on c4, f7. '
      'Defend both with developing moves and the queen ends up misplaced: each time it is attacked you gain a move. The Openings part gives the exact replies.')
 drill('#/spar/wayward-queen', 'Spar against the early queen attack', 'The bot plays 2.Qh5 and 3.Bc4 at you.', 'bN')
 drill('#/puzzles/defensive', 'Puzzles: find the defensive move', '', 'bP')

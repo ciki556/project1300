@@ -386,6 +386,11 @@ def spar(id, name, you, moves='', tips=None, chapter=None, freq=None, book=None,
         for c in cites:
             if c not in SOURCES:
                 raise BuildError(f'unknown source {c!r}')
+        _cur.setdefault('chapter', None)
+        saved = _cur['chapter']
+        _cur['chapter'] = dict(id='sparring ' + id)
+        _check_inline_quotes(text, cites)
+        _cur['chapter'] = saved
         tip_out.append(dict(html=text, cites=cites))
     pretty = ''
     bb = chess.Board()
@@ -396,7 +401,11 @@ def spar(id, name, you, moves='', tips=None, chapter=None, freq=None, book=None,
 
 def write_all(method_html=''):
     data = ROOT / 'data'
-    book = dict(sources=SOURCES, parts=PARTS, method=method_html)
+    blob = json.dumps([PARTS, TRAINER, SPAR])
+    used = {k: v for k, v in SOURCES.items() if v.get('access') == 'data' or json.dumps(k) in blob}
+    for v in used.values():
+        v.pop('strip', None)
+    book = dict(sources=used, parts=PARTS, method=method_html)
     (data / 'book.json').write_text(json.dumps(book, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (data / 'endgames.json').write_text(json.dumps(dict(groups=TRAINER), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (data / 'openings.json').write_text(json.dumps(dict(groups=SPAR), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

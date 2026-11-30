@@ -167,7 +167,9 @@ function game(main, data, book, o) {
       if (b - a >= 250 && b > -500 && before.best !== mv.from + mv.to + (mv.promotion || '')) {
         const reply = after.best ? new Chess(chess.fen()).move(uciToMove(after.best)) : null;
         const bestSan = new Chess(mv.before).move(uciToMove(before.best)).san;
-        say(`<b>Blunder alarm:</b> ${mv.san} drops about ${Math.round((b - a) / 100)} pawns' worth${reply ? ` (the bot has <b>${reply.san}</b>)` : ''}. A better move was <b>${bestSan}</b>.<br>` +
+        const mated = after.lines[0]?.mate != null && after.lines[0].mate > 0;
+        const cost = mated ? 'allows a forced checkmate' : `drops about ${Math.round((b - a) / 100)} pawns' worth`;
+        say(`<b>Blunder alarm:</b> ${mv.san} ${cost}${reply ? ` (the bot has <b>${reply.san}</b>)` : ''}. A better move was <b>${bestSan}</b>.<br>` +
           '<button class="btn sm" id="tb">Take it back and think again</button> <button class="btn sec sm" id="go">Play it anyway</button>', 'no');
         if (reply) board.setArrows([{ from: reply.from, to: reply.to, color: 'red' }]);
         store.update('spar.alarms', n => (n || 0) + 1, 0);

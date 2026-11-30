@@ -318,5 +318,30 @@
 "trainer re-philidor",
 "8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1",
 "draw"
+],
+[
+"other-endings: Central pawn: the queen wins",
+"3Q4/1K6/8/8/8/8/3kp3/8 b - - 0 1",
+"loss"
+],
+[
+"other-endings: Your turn: win queen against e-pawn",
+"3Q4/1K6/8/8/8/8/3kp3/8 b - - 0 1",
+"loss"
+],
+[
+"other-endings: Rook pawn: draw",
+"3Q4/1K6/8/8/8/8/pk6/8 w - - 0 1",
+"draw"
+],
+[
+"trainer qp-central",
+"3Q4/1K6/8/8/8/8/3kp3/8 b - - 0 1",
+"loss"
+],
+[
+"trainer wrong-bishop",
+"7k/8/8/6K1/8/3B4/7P/8 w - - 0 1",
+"draw"
 ]
 ]

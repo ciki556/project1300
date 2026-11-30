@@ -1,8 +1,8 @@
 # Project 1300
 
-A local chess study site for getting from ~800 to 1300 rapid: a sourced book, an endgame trainer
-against perfect defence, puzzles, blunder-check drills, board-vision sprints, a sparring bot and a
-mistake log for your own games.
+A local chess study site for getting from ~800 to 1300 rapid on chess.com: a sourced book, an endgame
+trainer against perfect defence, puzzles, blunder-check drills, board-vision sprints, a sparring bot that
+plays the openings you actually face, and a mistake log for your own games.
 
 ## Run it
 
@@ -15,12 +15,67 @@ mistake log for your own games.
 You need Python 3 *or* Node.js installed — nothing else; there is no install step. Do not open
 `index.html` directly: browsers block the chess engine on `file://` pages.
 
-Progress is stored in your browser on your computer (*My Games → Export progress* makes a backup).
+Everything runs on your computer. Progress is stored in your browser (*My Games → Export progress* makes a
+backup). Two things use the internet when it is there: the Endgame Trainer asks the Lichess tablebase for
+perfect moves (it falls back to the built-in Stockfish when offline), and *My Games* reads your recent
+games from chess.com's public API.
+
+## What is in it
+
+| Page | What it does |
+| --- | --- |
+| **Home** | Your rating against the goal, what your own games say (clock use, short losses, thrown wins, stalemates), and a 40-minute daily session. |
+| **The Book** | 26 chapters in 7 parts: Stop blundering · Calculation and visualisation · What the pieces are worth · Attack, defence and plans · Endgames · Openings (the logic, and what you face) · Getting better. 151 quotations, 82 interactive boards. |
+| **Endgame Trainer** | 26 theoretical positions (basic mates, king and pawn, pawn endings, Lucena, Philidor, queen v pawn…). Every move you make is checked; a slip is shown with the move that kept the result. |
+| **Puzzles** | 4,481 positions from the Lichess puzzle database in 29 themes, chosen around your level, with a rating that follows your results. **Blind** mode freezes the board after the first move. |
+| **Blunder Check** | *Safe or blunder?* · *Find the loose pieces* · *Count the checks and captures*. |
+| **Board Vision** | Timed sprints: square colours, find the square, knight hops, lines without a board. |
+| **Sparring** | A Stockfish-based bot that steers into a chosen opening (17 line-ups taken from your games), six strengths, optional 10-minute clock and a blunder alarm. |
+| **My Games** | Recent games from chess.com, a per-game review checklist, a mistake log, and a ranking of your leaks with links to the chapter and drill for each. |
+| **Sources** | Every work the book draws on, how far it was actually read, and why it is trusted. |
 
 ## Where the teaching comes from
 
-Nothing in the book is original writing. See the **Sources** page in the site and `sources/`:
-quotes are cut from the stored source texts by `tools/build_book.py`, and every position is checked
-by `tools/verify.py` against the Lichess seven-piece tablebase and Stockfish.
+Nothing in the book is original writing.
 
-Licences of the bundled engine, pieces and texts: [LICENSES.md](LICENSES.md)
+- **Read in full and quoted word for word:** J. R. Capablanca, *Chess Fundamentals* (1921) and Edward
+  Lasker, *Chess Strategy* (1915) — both public domain — and about 55 Wikipedia articles (CC BY-SA 4.0),
+  each stored with its revision number in `sources/`.
+- **Checked by machine:** every endgame position against the Lichess seven-piece tablebase, every tactical
+  line with Stockfish (`tools/verify.py`, 69 checks). Where an old verdict does not hold up, the chapter says so.
+- **Cited but not read:** modern coaching material (Heisman, Silman, Nunn, Kotov, Studer, ChessDojo, the
+  Woodpecker Method…) could not be opened on the machine that built the site. It appears only as clearly
+  marked paraphrase with a dashed source chip, never as a quotation. Treat those entries as the reading list.
+
+The build enforces this: `tools/build_book.py` cuts each quotation out of the stored text by its first and
+last words, refuses any board comment or quoted phrase that is not found word for word in its source, and
+replays every move. Blue "Editor's note" boxes, the statistics from your games and the training plan are the
+only parts written for this site, and they are labelled.
+
+## Rebuilding (optional)
+
+Only needed if you want to change the content. Requires Python 3 with `pip install chess`.
+
+```bash
+python tools/build_book.py                      # content/*.py + sources/  ->  data/book.json, endgames.json, openings.json
+```
+
+```bash
+python tools/verify.py path/to/stockfish.js     # tablebase + engine check of every position (engine runs under node)
+```
+
+```bash
+python tools/build_profile.py ciki_3            # refresh data/profile.json from your public chess.com games
+```
+
+```bash
+python tools/fetch_wikipedia.py                 # download any missing Wikipedia source texts
+```
+
+`tools/filter_puzzles.py` and `tools/build_puzzles.py` rebuild the puzzle sets from the Lichess database
+download (`lichess_db_puzzle.csv.zst`, about 300 MB; needs `pip install zstandard`).
+
+## Licences
+
+Bundled engine, pieces, texts and data: see [LICENSES.md](LICENSES.md). The colour scheme is inspired by
+chess.com; no chess.com code or artwork is used, and the project is not affiliated with chess.com or Lichess.

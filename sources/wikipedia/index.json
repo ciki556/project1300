@@ -191,9 +191,9 @@
  "L_gal_Trap": {
   "title": "Legal Trap",
   "revid": 1380541817,
-  "timestamp": "2026-10-16T10:31:51Z",
+  "timestamp": "2026-11-30T07:20:03Z",
   "url": "https://en.wikipedia.org/w/index.php?title=Legal_Trap&oldid=1380541817",
-  "chars": 4285
+  "chars": 3910
  },
  "Elephant_Trap": {
   "title": "Queen's Gambit Declined, Elephant Trap",
@@ -547,9 +547,9 @@
  },
  "Petrov_s_Defence": {
   "title": "Petrov's Defence",
-  "revid": null,
-  "timestamp": "2026-11-30T06:53:04Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Petrov%27s_Defence",
+  "revid": 1382022050,
+  "timestamp": "2026-11-30T07:20:06Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Petrov%27s_Defence&oldid=1382022050",
   "chars": 19278
  },
  "Scandinavian_Defense": {
@@ -803,5 +803,19 @@
   "timestamp": "2026-11-30T07:11:01Z",
   "url": "https://en.wikipedia.org/w/index.php?title=Elo_rating_system&oldid=1388641329",
   "chars": 44098
+ },
+ "Giuoco_Piano": {
+  "title": "Giuoco Piano",
+  "revid": 1388104494,
+  "timestamp": "2026-11-30T07:18:05Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Giuoco_Piano&oldid=1388104494",
+  "chars": 18544
+ },
+ "Chigorin_Defense": {
+  "title": "Chigorin Defense",
+  "revid": 1382026313,
+  "timestamp": "2026-11-30T07:20:00Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chigorin_Defense&oldid=1382026313",
+  "chars": 2171
  }
 }

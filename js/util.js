@@ -62,7 +62,7 @@ export function modal(content, { onClose } = {}) {
 }
 
 export const FILES = 'abcdefgh';
-export const sqColor = sq => ((FILES.indexOf(sq[0]) + Number(sq[1])) % 2 === 0 ? 'dark' : 'light');
+export const sqColor = sq => ((FILES.indexOf(sq[0]) + Number(sq[1])) % 2 === 1 ? 'dark' : 'light');   // a1 is dark
 export const allSquares = () => { const out = []; for (const f of FILES) for (let r = 1; r <= 8; r++) out.push(f + r); return out; };
 export const pieceName = { p: 'pawn', n: 'knight', b: 'bishop', r: 'rook', q: 'queen', k: 'king' };
 export const pieceImg = (color, type) => `img/pieces/${color}${type.toUpperCase()}.svg`;
