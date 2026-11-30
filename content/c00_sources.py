@@ -13,6 +13,7 @@ source('cap', short='Capablanca', author='José Raúl Capablanca', title='Chess 
                'and his verdicts (win / draw) were compared with the Lichess endgame tablebase or Stockfish. Any disagreement is stated on the page.')
 source('edl', short='Ed. Lasker', author='Edward Lasker', title='Chess Strategy', year=1915,
        file='edlasker_chess_strategy.txt', kind='book', license='Public domain',
+       strip=[r'^\s+-{20,}\s*$', r'^\s*[1-8]? ?\|.*\|\s*$', r'^\s+A\s+B\s+C\s+D.*$', r'^\s+Diag\. ?\d+\.?\s*$'],
        url='https://www.gutenberg.org/ebooks/5614',
        trust='Edward Lasker was an International Master and five-time US Open champion; the book was a standard English-language primer for decades.',
        used='Opening principles, development and mobility, general middlegame principles.',
@@ -90,3 +91,39 @@ cited('mueller-lamprecht', 'Müller & Lamprecht', 'Karsten Müller and Frank Lam
 cited('averbakh', 'Averbakh', 'Yuri Averbakh', 'Chess Endings: Essential Knowledge', 1966,
       'Grandmaster and the leading Soviet endgame theoretician.',
       'the Wikipedia article on the opposition.')
+
+
+# Modern coaching sources. None of these could be opened during the build; what is said about them comes from
+# search-engine summaries of the pages named, and (where noted) from a Wikipedia article that was read.
+def reported(id, short, author, title, year, trust, via, url=None):
+    source(id, short=short, author=author, title=title, year=year, access='cited', kind='web', license='In copyright — paraphrased only',
+           url=url, trust=trust, used='',
+           checked='NOT read at source. Known here only through search-engine summaries of: ' + via + '. Anything attributed to this source on the site is a paraphrase, never a quotation — read the original before relying on the detail.')
+
+
+reported('heisman', 'Heisman', 'Dan Heisman', '"Novice Nook" columns; A Guide to Chess Improvement; Is Your Move Safe?', '1999–2016',
+         'Full-time chess coach and author; per Wikipedia (Dan Heisman), his <i>Is Your Move Safe?</i> won the Chess Journalists of America\'s 2016 Best Instructional Book award.',
+         'danheisman.com (definitions, "Finding safe moves"), chesscafe.com column archive, publisher samples', 'https://www.danheisman.com/')
+reported('studer', 'Studer', 'GM Noël Studer', 'Next Level Chess (blog)', '2020–',
+         'Swiss grandmaster and full-time trainer writing for adult improvers.',
+         'nextlevelchess.com articles on thought process, blunder checks, tactics training and time trouble', 'https://nextlevelchess.com/blog/')
+reported('nunn-spc', 'Nunn', 'GM John Nunn', 'Secrets of Practical Chess', 1998,
+         'Grandmaster and one of the most respected chess authors and analysts.',
+         'a ChessCafe review of the book; the book\'s existence and editions are confirmed by Wikipedia: John Nunn')
+reported('kotov-tlg', 'Kotov', 'GM Alexander Kotov', 'Think Like a Grandmaster', 1971,
+         'Soviet grandmaster and two-time world title Candidate; the book introduced "candidate moves" to club players.',
+         'Wikipedia: Alexander Kotov, Candidate move and Blunder (chess), which summarise and cite it (those articles were read in full)')
+reported('silman-hanging', 'Silman (article)', 'IM Jeremy Silman', '"Training Yourself to Avoid Hanging Stuff" (chess.com)', 2012,
+         'International Master and best-selling instructional author.', 'the chess.com article of that name', 'https://www.chess.com/article/view/training-yourself-to-avoid-hanging-stuff')
+reported('tisdall', 'Tisdall', 'GM Jonathan Tisdall', 'Improve Your Chess Now', 1997,
+         'Grandmaster and chess journalist; the book is the source of the "stepping stones" visualisation method.', 'reviews of the book')
+reported('hertan', 'Hertan', 'FM Charles Hertan', 'Forcing Chess Moves', 2008,
+         'FIDE Master and coach; the book won the ChessCafe Book of the Year award (per Wikipedia: Charles Hertan). Aimed at roughly 1800–2200, so only its central principle is used.', 'the publisher\'s description and reviews')
+reported('woodpecker', 'Smith & Tikkanen', 'GM Axel Smith and GM Hans Tikkanen', 'The Woodpecker Method', 2018,
+         'Both authors are grandmasters who credit the method for their own titles.', 'the publisher\'s excerpt and summaries')
+reported('chessdojo', 'ChessDojo', 'GM Jesse Kraai and colleagues', 'ChessDojo Training Program', '2022–',
+         'A structured training programme run by titled coaches, organised by rating band.', 'chessdojo.club guide and FAQ pages', 'https://www.chessdojo.club/')
+reported('yusupov', 'Yusupov', 'GM Artur Yusupov', 'Build Up Your Chess', 2008,
+         'Grandmaster and long-time trainer.', 'a review and the book\'s instructions as reported there')
+reported('grigoryan', 'Grigoryan', 'GM Avetik Grigoryan', '"Time management" (ChessMood blog)', 2021,
+         'Grandmaster and founder of the ChessMood training site.', 'chessmood.com/blog/time-management', 'https://chessmood.com/blog/time-management')

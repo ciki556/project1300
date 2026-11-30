@@ -278,5 +278,369 @@
   "timestamp": "2026-05-27T04:04:08Z",
   "url": "https://en.wikipedia.org/w/index.php?title=Tarrasch_rule&oldid=1356335609",
   "chars": 12623
+ },
+ "Wrong_bishop": {
+  "title": "Wrong bishop",
+  "revid": 1356540113,
+  "timestamp": "2026-05-28T11:21:43Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Wrong_bishop&oldid=1356540113",
+  "chars": 5156
+ },
+ "Checkmate": {
+  "title": "Checkmate",
+  "revid": 1384048949,
+  "timestamp": "2026-11-06T08:19:27Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Checkmate&oldid=1384048949",
+  "chars": 18017
+ },
+ "Queen_versus_pawn_endgame": {
+  "title": "Queen versus pawn endgame",
+  "revid": 1377471038,
+  "timestamp": "2026-09-29T15:23:28Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Queen_versus_pawn_endgame&oldid=1377471038",
+  "chars": 10904
+ },
+ "Triangulation_chess": {
+  "title": "Triangulation (chess)",
+  "revid": 1379615573,
+  "timestamp": "2026-10-11T00:21:22Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Triangulation_%28chess%29&oldid=1379615573",
+  "chars": 5282
+ },
+ "Chess_endgame": {
+  "title": "Chess endgame",
+  "revid": null,
+  "timestamp": "2026-11-30T06:42:34Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_endgame",
+  "chars": 37949
+ },
+ "Zugzwang": {
+  "title": "Zugzwang",
+  "revid": null,
+  "timestamp": "2026-11-30T06:42:35Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Zugzwang",
+  "chars": 19735
+ },
+ "Passed_pawn": {
+  "title": "Passed pawn",
+  "revid": null,
+  "timestamp": "2026-11-30T06:43:06Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Passed_pawn",
+  "chars": 5569
+ },
+ "Outside_passed_pawn": {
+  "title": "Passed pawn",
+  "revid": null,
+  "timestamp": "2026-11-30T06:43:07Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Passed_pawn",
+  "chars": 5569
+ },
+ "Chess_piece_relative_value": {
+  "title": "Chess piece relative value",
+  "revid": null,
+  "timestamp": "2026-11-30T06:44:09Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_piece_relative_value",
+  "chars": 16034
+ },
+ "Chess_strategy": {
+  "title": "Chess strategy",
+  "revid": 1369421492,
+  "timestamp": "2026-11-30T06:58:00Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_strategy&oldid=1369421492",
+  "chars": 21994
+ },
+ "Skewer_chess": {
+  "title": "Skewer (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:44:11Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Skewer_%28chess%29",
+  "chars": 2558
+ },
+ "Discovered_attack": {
+  "title": "Discovered attack",
+  "revid": null,
+  "timestamp": "2026-11-30T06:44:12Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Discovered_attack",
+  "chars": 3165
+ },
+ "Back_rank_checkmate": {
+  "title": "Back-rank checkmate",
+  "revid": null,
+  "timestamp": "2026-11-30T06:44:13Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Back-rank_checkmate",
+  "chars": 6032
+ },
+ "Zwischenzug": {
+  "title": "Zwischenzug",
+  "revid": null,
+  "timestamp": "2026-11-30T06:44:13Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Zwischenzug",
+  "chars": 6951
+ },
+ "Overloading_chess": {
+  "title": "Overloading (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:44:14Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Overloading_%28chess%29",
+  "chars": 1095
+ },
+ "Deflection_chess": {
+  "title": "Deflection (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:44:15Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Deflection_%28chess%29",
+  "chars": 667
+ },
+ "Decoy_chess": {
+  "title": "Decoy (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:44:16Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Decoy_%28chess%29",
+  "chars": 2810
+ },
+ "Undermining_chess": {
+  "title": "Undermining (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:45:18Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Undermining_%28chess%29",
+  "chars": 1019
+ },
+ "Desperado_chess": {
+  "title": "Desperado (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:45:49Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Desperado_%28chess%29",
+  "chars": 9357
+ },
+ "Blunder_chess": {
+  "title": "Blunder (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:46:00Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Blunder_%28chess%29",
+  "chars": 20106
+ },
+ "Kotov_syndrome": {
+  "title": "Alexander Kotov",
+  "revid": null,
+  "timestamp": "2026-11-30T06:46:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Alexander_Kotov",
+  "chars": 8508
+ },
+ "Candidate_move": {
+  "title": "Candidate move",
+  "revid": null,
+  "timestamp": "2026-11-30T06:46:02Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Candidate_move",
+  "chars": 3020
+ },
+ "Tempo_chess": {
+  "title": "Tempo (chess)",
+  "revid": 1386196420,
+  "timestamp": "2026-11-30T06:58:08Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Tempo_%28chess%29&oldid=1386196420",
+  "chars": 4999
+ },
+ "Initiative_chess": {
+  "title": "Initiative (chess)",
+  "revid": 1356368779,
+  "timestamp": "2026-11-30T06:58:06Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Initiative_%28chess%29&oldid=1356368779",
+  "chars": 1552
+ },
+ "Open_file": {
+  "title": "Open file",
+  "revid": 1356335577,
+  "timestamp": "2026-11-30T07:00:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Open_file&oldid=1356335577",
+  "chars": 1610
+ },
+ "Half_open_file": {
+  "title": "Half-open file",
+  "revid": null,
+  "timestamp": "2026-11-30T06:46:05Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Half-open_file",
+  "chars": 1468
+ },
+ "Battery_chess": {
+  "title": "Battery (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:46:06Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Battery_%28chess%29",
+  "chars": 1598
+ },
+ "Exchange_chess": {
+  "title": "Exchange (chess)",
+  "revid": null,
+  "timestamp": "2026-11-30T06:46:07Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Exchange_%28chess%29",
+  "chars": 8423
+ },
+ "Pawn_storm": {
+  "title": "Pawn storm",
+  "revid": null,
+  "timestamp": "2026-11-30T06:46:08Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Pawn_storm",
+  "chars": 5062
+ },
+ "Wilhelm_Steinitz": {
+  "title": "Wilhelm Steinitz",
+  "revid": 1384243405,
+  "timestamp": "2026-11-30T06:58:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Wilhelm_Steinitz&oldid=1384243405",
+  "chars": 34024
+ },
+ "Chess_opening": {
+  "title": "Chess opening",
+  "revid": 1369406669,
+  "timestamp": "2026-11-30T06:57:14Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_opening&oldid=1369406669",
+  "chars": 24564
+ },
+ "Chess_middlegame": {
+  "title": "Chess middlegame",
+  "revid": null,
+  "timestamp": "2026-11-30T06:47:11Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Chess_middlegame",
+  "chars": 4933
+ },
+ "Danvers_Opening": {
+  "title": "Danvers Opening",
+  "revid": null,
+  "timestamp": "2026-11-30T06:47:12Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Danvers_Opening",
+  "chars": 5535
+ },
+ "Italian_Game": {
+  "title": "Italian Game",
+  "revid": null,
+  "timestamp": "2026-11-30T06:48:14Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Italian_Game",
+  "chars": 12483
+ },
+ "Four_Knights_Game": {
+  "title": "Four Knights Game",
+  "revid": null,
+  "timestamp": "2026-11-30T06:51:19Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Four_Knights_Game",
+  "chars": 15943
+ },
+ "Ruy_Lopez": {
+  "title": "Ruy Lopez",
+  "revid": null,
+  "timestamp": "2026-11-30T06:52:21Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Ruy_Lopez",
+  "chars": 66898
+ },
+ "King_s_Gambit": {
+  "title": "King's Gambit",
+  "revid": null,
+  "timestamp": "2026-11-30T06:52:32Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=King%27s_Gambit",
+  "chars": 24664
+ },
+ "Vienna_Game": {
+  "title": "Vienna Game",
+  "revid": null,
+  "timestamp": "2026-11-30T06:52:33Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Vienna_Game",
+  "chars": 15778
+ },
+ "Petrov_s_Defence": {
+  "title": "Petrov's Defence",
+  "revid": null,
+  "timestamp": "2026-11-30T06:53:04Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Petrov%27s_Defence",
+  "chars": 19278
+ },
+ "Scandinavian_Defense": {
+  "title": "Scandinavian Defense",
+  "revid": null,
+  "timestamp": "2026-11-30T06:53:05Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Scandinavian_Defense",
+  "chars": 16100
+ },
+ "Sicilian_Defence": {
+  "title": "Sicilian Defence",
+  "revid": null,
+  "timestamp": "2026-11-30T06:54:07Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Sicilian_Defence",
+  "chars": 46973
+ },
+ "French_Defence": {
+  "title": "French Defence",
+  "revid": null,
+  "timestamp": "2026-11-30T06:54:07Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=French_Defence",
+  "chars": 36625
+ },
+ "Caro_Kann_Defence": {
+  "title": "Caro–Kann Defence",
+  "revid": null,
+  "timestamp": "2026-11-30T06:54:08Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Caro%E2%80%93Kann_Defence",
+  "chars": 16779
+ },
+ "Glossary_of_chess": {
+  "title": "Glossary of chess",
+  "revid": 1388433210,
+  "timestamp": "2026-11-30T06:57:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Glossary_of_chess&oldid=1388433210",
+  "chars": 123779
+ },
+ "Time_trouble": {
+  "title": "Time trouble",
+  "revid": 1312193655,
+  "timestamp": "2026-11-30T06:57:03Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Time_trouble&oldid=1312193655",
+  "chars": 6340
+ },
+ "Alexander_Kotov": {
+  "title": "Alexander Kotov",
+  "revid": 1375189411,
+  "timestamp": "2026-11-30T06:57:06Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Alexander_Kotov&oldid=1375189411",
+  "chars": 8508
+ },
+ "Adriaan_de_Groot": {
+  "title": "Adriaan de Groot",
+  "revid": 1309248074,
+  "timestamp": "2026-11-30T06:57:09Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Adriaan_de_Groot&oldid=1309248074",
+  "chars": 2355
+ },
+ "Savielly_Tartakower": {
+  "title": "Savielly Tartakower",
+  "revid": 1372780385,
+  "timestamp": "2026-11-30T06:57:11Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Savielly_Tartakower&oldid=1372780385",
+  "chars": 12332
+ },
+ "Development_chess": {
+  "title": "Glossary of chess",
+  "revid": 1388433210,
+  "timestamp": "2026-11-30T06:59:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Glossary_of_chess&oldid=1388433210",
+  "chars": 123779
+ },
+ "Fast_chess": {
+  "title": "Fast chess",
+  "revid": 1375343293,
+  "timestamp": "2026-11-30T06:59:04Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Fast_chess&oldid=1375343293",
+  "chars": 17670
+ },
+ "Time_control": {
+  "title": "Time control",
+  "revid": 1376289677,
+  "timestamp": "2026-11-30T06:59:06Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Time_control&oldid=1376289677",
+  "chars": 13485
+ },
+ "Dan_Heisman": {
+  "title": "Dan Heisman",
+  "revid": 1385544104,
+  "timestamp": "2026-11-30T06:59:09Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Dan_Heisman&oldid=1385544104",
+  "chars": 4239
  }
 }

@@ -49,6 +49,8 @@ def source_text(src):
     if src not in _norm_cache:
         meta = SOURCES[src]
         raw = (SRC / meta['file']).read_text(encoding='utf-8', errors='replace')
+        for pat in meta.get('strip', []):          # e.g. ASCII diagrams that interrupt sentences in the plain-text edition
+            raw = re.sub(pat, '', raw, flags=re.M)
         _norm_cache[src] = (raw, _norm(raw))
     return _norm_cache[src]
 
@@ -56,7 +58,16 @@ def source_text(src):
 def _paragraphs(raw):
     raw = re.sub(r'\{\d+\}', '', raw).replace('[Illustration]', '')
     paras = [re.sub(r'\s+', ' ', p).strip() for p in re.split(r'\n\s*\n', raw)]
-    return [p for p in paras if p]
+    out = []
+    for p in paras:
+        if not p:
+            continue
+        # a sentence that was interrupted by a removed diagram: glue the halves back together
+        if out and out[-1][-1] not in '.!?:;"\')]_' and p[0].islower():
+            out[-1] += ' ' + p
+        else:
+            out.append(p)
+    return out
 
 
 def _to_html(p):
