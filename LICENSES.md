@@ -8,11 +8,12 @@
 | J. R. Capablanca, *Chess Fundamentals* (1921) | `sources/` | Public domain; text from Project Gutenberg ebook 33870 |
 | Edward Lasker, *Chess Strategy* (1915) | `sources/` | Public domain; text from Project Gutenberg ebook 5614 |
 | Wikipedia articles | `sources/wikipedia/`, quoted in `data/book.json` | CC BY-SA 4.0 — each article's revision is recorded in `sources/wikipedia/index.json` |
+| Wikibooks, *Chess Opening Theory* | `sources/wikibooks/`, quoted in `data/opening_lines.json` | CC BY-SA 4.0 — page addresses in `sources/wikibooks/index.json` |
 | Lichess puzzle database | `data/puzzles.json`, `data/safety.json` | CC0 |
 | Lichess tablebase API | used live by the Endgame Trainer | public API (Syzygy tablebases) |
 
 The site's own code (`js/`, `css/`, `tools/`, `content/`) may be used under the MIT licence. Text quoted
-from Wikipedia inside `data/book.json` stays under CC BY-SA 4.0.
+from Wikipedia and Wikibooks inside `data/` stays under CC BY-SA 4.0.
 
 The colour scheme and layout are inspired by chess.com; no chess.com code, artwork or trademarks are used,
 and this project is not affiliated with chess.com or Lichess.

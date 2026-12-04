@@ -3,11 +3,13 @@ import { Chess } from '../../vendor/chess.js';
 import { h, loadJSON, pick, uciToMove, pieceName } from '../util.js';
 import { store, touchToday } from '../store.js';
 import { Board } from '../board.js';
+import { getEngine, lineScore } from '../engine.js';
 
 const TABS = [
   { id: 'safe', name: 'Safe or blunder?', blurb: 'A move is proposed. Decide whether it is safe before you would play it — then prove it.' },
   { id: 'loose', name: 'Loose pieces', blurb: 'Click every piece (not pawns, not kings) that is undefended by its own side. Loose pieces are what tactics feed on.' },
   { id: 'count', name: 'Checks & captures', blurb: 'Count every check and every capture available to the side to move. This is the scan to run before each move, for both sides.' },
+  { id: 'routine', name: 'Think it through', blurb: 'The five-question routine from the chapter, on real game positions: what did his move do, what are the forcing moves, then choose your move and check it is safe.' },
 ];
 
 function score(id, ok) {
@@ -185,6 +187,148 @@ function countForcing(stage, pz, redraw) {
   stage.append(side);
 }
 
+/* ------------------------------------------------------- 4. think it through */
+const VALUE = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 100 };
+const nm = (c, sq) => `${pieceName[c.get(sq).type]} on ${sq}`;
+
+function routine(stage, pz, redraw) {
+  const cats = ['hanging', 'fork', 'pin', 'mate1', 'mate2', 'backrank', 'discovered', 'removedefender', 'skewer', 'trapped', 'f2f7'].filter(c => pz.puzzles[c]);
+  let p;
+  for (let i = 0; i < 50; i++) { p = pick(pz.puzzles[pick(cats)]); if (p[3] <= 1450) break; }
+  const before = new Chess(p[1]);
+  const moves = p[2].split(' ');
+  const pos = new Chess(p[1]);
+  const opp = pos.move(uciToMove(moves[0]));
+  const me = pos.turn(), him = me === 'w' ? 'b' : 'w';
+  let dead = false;
+
+  // ---- what his move did (computed from the two positions)
+  const attackedNow = [], leftLoose = [];
+  for (const row of pos.board()) for (const q of row) {
+    if (!q) continue;
+    if (q.color === me && q.type !== 'k') {
+      const a1 = pos.attackers(q.square, him).length;
+      const a0 = before.get(q.square)?.type === q.type && before.get(q.square)?.color === me ? before.attackers(q.square, him).length : 0;
+      if (a1 > a0) {
+        const def = pos.attackers(q.square, me).length;
+        const cheapest = Math.min(...pos.attackers(q.square, him).map(s => VALUE[pos.get(s).type]));
+        attackedNow.push({ sq: q.square, note: !def ? 'undefended' : cheapest < VALUE[q.type] ? 'by a cheaper piece' : '' });
+      }
+    }
+    if (q.color === him && q.type !== 'k' && q.square !== opp.to) {
+      const d0 = before.get(q.square) ? before.attackers(q.square, him).length : 0;
+      const d1 = pos.attackers(q.square, him).length;
+      if (d1 < d0 && d1 === 0) leftLoose.push(q.square);
+    }
+  }
+  const side = h('div', { class: 'board-side' });
+  const board = new Board(side, { fen: pos.fen(), orientation: me === 'w' ? 'white' : 'black' });
+  board.setLastMove([opp.from, opp.to]);
+  const panel = h('div', { class: 'panel' });
+  side.append(panel);
+  stage.append(side);
+  const steps = h('ol', { class: 'routine-steps' });
+  const body = h('div');
+  panel.append(h('div', { class: 'label' }, `You are ${me === 'w' ? 'White' : 'Black'} · he just played ${opp.san}`), steps, body);
+  const titles = ['What does his move do?', 'Forcing moves, both sides', 'Choose your move', 'Is it safe?', 'Last look'];
+  const setStep = k => {
+    steps.textContent = '';
+    titles.forEach((t, i) => steps.append(h('li', { class: i === k ? 'on' : i < k ? 'done' : '' }, t)));
+    body.textContent = '';
+  };
+  const fb = (t, c) => h('div', { class: 'feedback ' + c, html: t });
+  let firstTry = true;
+
+  // ---- step 1: click the pieces his move attacks
+  function step1() {
+    setStep(0);
+    const chosen = new Set();
+    board.onSquareClick = sq => {
+      const q = pos.get(sq);
+      if (!q || q.type === 'k') return;
+      if (chosen.has(sq)) chosen.delete(sq); else chosen.add(sq);
+      board.setMarks(Object.fromEntries([...chosen].map(s => [s, 'mark'])));
+    };
+    body.append(h('p', null, `Click every piece of yours that <b>${opp.san}</b> attacks now — and any of <i>his</i> pieces it left without a defender. Then check.`.replace(/<[^>]+>/g, '')),
+      h('div', { class: 'controls' }, h('button', { class: 'btn', onclick: () => {
+        board.onSquareClick = null;
+        const want = new Set([...attackedNow.map(a => a.sq), ...leftLoose]);
+        const marks = {};
+        let miss = 0, wrong = 0;
+        for (const s of want) { if (chosen.has(s)) marks[s] = 'good'; else { marks[s] = 'hint'; miss++; } }
+        for (const s of chosen) if (!want.has(s)) { marks[s] = 'bad'; wrong++; }
+        board.setMarks(marks);
+        if (miss || wrong) firstTry = false;
+        const lines = [];
+        if (pos.inCheck()) lines.push('It gives <b>check</b>.');
+        if (opp.captured) lines.push(`It took your ${pieceName[opp.captured]} on ${opp.to}.`);
+        if (attackedNow.length) lines.push('It attacks your ' + attackedNow.map(a => `${nm(pos, a.sq)}${a.note ? ' (' + a.note + ')' : ''}`).join(', ') + '.');
+        if (leftLoose.length) lines.push('It left his ' + leftLoose.map(s => nm(pos, s)).join(', ') + ' without a defender.');
+        if (!lines.length) lines.push('Nothing new is attacked and nothing was left loose — a quiet move. Then ask what he is preparing.');
+        body.append(fb((miss || wrong ? `${miss} missed (blue), ${wrong} wrong (red). ` : 'Exactly right. ') + lines.join(' '), miss || wrong ? 'warn' : 'ok'),
+          h('div', { class: 'controls' }, h('button', { class: 'btn', onclick: step2 }, 'Next: forcing moves ▶')));
+      } }, 'Check'), h('button', { class: 'btn sec sm', onclick: redraw }, 'Skip position')));
+  }
+  // ---- step 2: forcing moves for both sides
+  function step2() {
+    setStep(1); board.clearMarks();
+    const mine = pos.moves({ verbose: true });
+    const checks = mine.filter(m => /[+#]/.test(m.san)), caps = mine.filter(m => m.captured && !/[+#]/.test(m.san));
+    let his = [];
+    if (!pos.inCheck()) {
+      try {
+        const f = pos.fen().split(' '); f[1] = him; f[3] = '-';
+        const flip = new Chess(f.join(' '));
+        his = flip.moves({ verbose: true }).filter(m => /[+#]/.test(m.san) || (m.captured && (VALUE[m.captured] > VALUE[m.piece] || flip.attackers(m.to, me).length === 0)));
+      } catch { /* position cannot be flipped */ }
+    }
+    board.setArrows([...checks.map(m => ({ from: m.from, to: m.to, color: 'green' })), ...caps.map(m => ({ from: m.from, to: m.to, color: 'yellow' })),
+      ...his.map(m => ({ from: m.from, to: m.to, color: 'red' }))]);
+    body.append(h('p', null, 'Before choosing, list them. Green: your checks · yellow: your captures · red: what he threatens if you ignore it (checks and captures that win material).'),
+      fb(`<b>Your checks:</b> ${checks.map(m => m.san).join(', ') || 'none'}<br><b>Your captures:</b> ${caps.map(m => m.san).join(', ') || 'none'}<br><b>His threats:</b> ${pos.inCheck() ? 'you are in check — deal with it first' : his.map(m => m.san).join(', ') || 'none'}`, 'info'),
+      h('div', { class: 'controls' }, h('button', { class: 'btn', onclick: step3 }, 'Next: choose your move ▶')));
+  }
+  // ---- step 3 + 4: play a move, then the engine checks it
+  function step3() {
+    setStep(2); board.setArrows([]);
+    body.append(h('p', null, 'Pick two or three candidates in your head — forcing moves first — and play the one you would play in a game.'));
+    const scan = getEngine().search(pos.fen(), { depth: 13, multipv: 3 });
+    const game = new Chess(pos.fen());
+    board.enableMoves(game, { color: me, onMove: async mv => {
+      board.disableMoves();
+      setStep(3);
+      body.append(fb('Checking your move…', 'info'));
+      const [b0, a] = game.isGameOver() ? [await scan, { lines: [], best: null }] : await Promise.all([scan, getEngine().search(game.fen(), { depth: 13 })]);
+      if (dead) return;
+      const best = lineScore(b0.lines[0]);
+      const after = game.isGameOver() ? (game.isCheckmate() ? 100000 : 0) : -lineScore(a.lines[0]);
+      const loss = best - after;
+      const isSolution = mv.from + mv.to + (mv.promotion || '') === moves[1];
+      const ok = isSolution || loss < 80;
+      if (!ok) firstTry = false;
+      body.textContent = '';
+      const reply = a.best ? new Chess(game.fen()).move(uciToMove(a.best)) : null;
+      if (reply) board.setArrows([{ from: reply.from, to: reply.to, color: ok ? 'blue' : 'red' }]);
+      const cands = b0.lines.map(l => { const c = new Chess(pos.fen()); const s = c.move(uciToMove(l.pv[0])).san; return l.mate != null ? `${s} (mate in ${Math.abs(l.mate)})` : `${s} (${(l.cp / 100).toFixed(1)})`; });
+      body.append(fb(ok ? `<b>${mv.san}</b> is safe and good${isSolution ? ' — it is the move that wins here' : ''}.${reply ? ` His best answer is ${reply.san}.` : ''}`
+        : `<b>${mv.san}</b> ${b0.lines[0]?.mate > 0 ? `misses a forced mate (mate in ${b0.lines[0].mate} was there)` : loss > 250 ? `loses material or worse — about ${(loss / 100).toFixed(1)} pawns worse than the best move` : `is not the best — about ${(loss / 100).toFixed(1)} pawns worse than the best move`}.${reply ? ` His answer: <b>${reply.san}</b> (red arrow).` : ''}`, ok ? 'ok' : 'no'),
+        h('p', { class: 'small muted' }, `Stockfish's top candidates: ${cands.join(' · ')} (pawns, from your side).`),
+        h('div', { class: 'controls' }, h('button', { class: 'btn', onclick: () => step5(ok) }, 'Next: last look ▶')));
+    } });
+  }
+  function step5(ok) {
+    setStep(4);
+    const sol = new Chess(pos.fen()).move(uciToMove(moves[1]));
+    score('routine', firstTry && ok);
+    body.append(fb(`The key move in this position was <b>${sol.san}</b>. `
+      + 'In a game, step 5 is the moment before you let go: mate in one against you? Anything simply hanging?', firstTry && ok ? 'ok' : 'warn'),
+      h('div', { class: 'controls' }, h('button', { class: 'btn', onclick: redraw }, 'Next position ▶')),
+      h('p', { class: 'small dim' }, `Position from the Lichess puzzle database (rating ${p[3]}).`));
+  }
+  step1();
+  return () => { dead = true; board.onSquareClick = null; };
+}
+
 export async function render(main, args) {
   const [data, pz] = await Promise.all([loadJSON('data/safety.json'), loadJSON('data/puzzles.json')]);
   const tab = TABS.find(t => t.id === args[0]) || TABS[0];
@@ -198,14 +342,17 @@ export async function render(main, args) {
   const info = h('div', { class: 'row', style: { marginBottom: '12px' } });
   wrap.append(tabs, info, stage);
   main.append(wrap);
+  let cleanup = null;
   const draw = () => {
+    cleanup?.(); cleanup = null;
     stage.textContent = '';
     info.textContent = '';
     info.append(h('span', { class: 'muted' }, tab.blurb), h('span', { class: 'spacer' }), h('span', { class: 'pill b' }, scoreText(tab.id)));
     if (tab.id === 'safe') safeOrBlunder(stage, data, draw);
     else if (tab.id === 'loose') loosePieces(stage, pz, draw);
-    else countForcing(stage, pz, draw);
+    else if (tab.id === 'count') countForcing(stage, pz, draw);
+    else cleanup = routine(stage, pz, draw);
   };
   draw();
-  return null;
+  return () => cleanup?.();
 }

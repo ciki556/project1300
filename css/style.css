@@ -236,3 +236,19 @@ blockquote.src.wb .by a { color: #7fe3cf; }
 .dot.learned { background: var(--green); color: #fff; }
 .dot.started { background: #5c4423; color: #ffd9a8; }
 .dot.due { box-shadow: 0 0 0 2px var(--gold) inset; }
+
+/* revised routine flowchart */
+.flow { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 1em 0 1.4em; }
+.flow-step { background: var(--card); border: 2px solid var(--line); border-radius: 10px; padding: 10px 16px; width: 100%; max-width: 560px; text-align: center; }
+.flow-step b { display: block; }
+.flow-step span { display: block; color: var(--muted); font-size: .9rem; margin-top: 2px; }
+.flow-step.start { background: var(--green); border-color: var(--green); color: #fff; font-weight: 800; }
+.flow-split { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: 760px; }
+.flow-split .flow-step { max-width: none; }
+.flow-step.red { border-color: #a2443a; } .flow-step.green { border-color: var(--green-lo); } .flow-step.blue { border-color: var(--blue); }
+.flow-arrow { color: var(--dim); font-weight: 800; }
+.ok-t { color: var(--green-hi); } .warn-t { color: var(--orange); }
+@media (max-width: 700px) { .flow-split { grid-template-columns: 1fr; } }
+.routine-steps { margin: 8px 0 12px; padding-left: 22px; color: var(--dim); font-weight: 700; font-size: .92rem; }
+.routine-steps li.on { color: #fff; }
+.routine-steps li.done { color: var(--green-hi); }
