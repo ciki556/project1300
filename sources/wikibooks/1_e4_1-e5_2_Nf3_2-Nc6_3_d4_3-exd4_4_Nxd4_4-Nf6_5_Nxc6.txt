@@ -1,0 +1,7 @@
+==Scotch Game, Schmidt Variation==
+
+5. Nxc6
+
+5...dxc6?! would simply let White respond with 6. Qxd8+, where we reach an endgame where Black has a busted pawn structure for nothing. Black also wants to be able to push ...d7-d5 at some point. So 5...bxc6 is the way to go.
+
+==References==

@@ -1,0 +1,9 @@
+== 3... e6 · Caro-Kann Fantasy Variation==
+
+White's typical response is 4. Nc3, and this can transpose into a Steinitz Variation of the French Defence with the moves 4. Nc3 Nf6 5. e5 Nfd7 6. f4 c5.
+
+==Theory table==
+
+==References==
+
+=== See also ===

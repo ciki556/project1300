@@ -1,0 +1,11 @@
+= 4... Nf6 · Caro-Kann, Panov-Botvinnik Attack=
+
+The usual response will be 5. Nc3, to continue to place pressure on white's d5 pawn. White aims for direct pressure, often at the expense of long-term structural weaknesses.
+
+==Theory table==
+
+==References==
+
+Nunns Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. . Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .
+
+Play the Caro-Kann. 2007. Jovanka Houska

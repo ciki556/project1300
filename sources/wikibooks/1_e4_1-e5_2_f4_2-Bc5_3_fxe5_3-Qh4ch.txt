@@ -1,0 +1,5 @@
+== King's Gambit Declined ==
+
+There are two legal moves. Let's play 4. g3 since Ke2 Qxe4# is mate.
+
+== Theory Table ==

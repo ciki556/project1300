@@ -1,0 +1,19 @@
+== 3...Nxe4 · Frankenstein-Dracula variation ==
+
+White is temporarily a pawn down.
+
+4. Nxe4!? attempts to immediately put this to rights. However, Black has a tactic to recover the material known as the centre fork trick. 4...d5! forks the knight and bishop. 5. Bd3 dxe4 6. Bxe4 lets White navigate and material is even, but Black gets space and initiative. 6...f5 7. Bf3 . So 4. Nxe4!? should not be played with the intention of recovering the pawn. By extension, White's solid third move was in fact a gambit!
+
+4. Qh5! is the best response. Rather than recovering the pawn immediately, White threatens Qxf7#, supported by the bishop on c4. After 4...Nd6, 5. Qxe5+ Qe7 6. Qxe7+ Bxe7 gets the pawn back and queens off the board, or 5. Bb3 keeps the pressure on f7 alive. 5...Be7, the "monster declined", gives back the pawn to 6. Qxe5. Otherwise, by far the sharper continuation, to which the line owes its name, is to hold onto the pawn with 5...Nf6 and there follows a testing series of mating threats.
+
+4. Bxf7?! is commonly seen at amateur levels, the idea being 4...Kxf7 5. Nxe4 d5 doesn't come with a fork. White recovers the pawn, and though Black's king is exposed, this does not outweigh the advantage of his powerful pawn centre.
+
+=== History ===
+
+The line's name is owed to Tim Harding from his 1978 book on the Vienna, reflecting the bloodthirstiness of the variation. It may also arise out of the bishop's opening via transposition (1. e4 e5 2. Bc4 Nf6 3. Nc3 Nxe4).
+
+==Theory table==
+
+==References==
+
+=== See also ===

@@ -1,0 +1,37 @@
+== 6...a6 ==
+
+This is the main line of the Queens gambit accepted. With their latest move, Black prepares ...b5 to develop their light-squared bishop. This position is very theoretical, with White having many different ways to respond.
+
+=== Retreat the bishop ===
+
+By retreating the light-squared bishop before Black can play ...b5, White can be more flexible in their response to ...b5. The modern main line continues in this fashion: /7. Bb3/ keeps the bishop on the a2-g8 diagonal and allows White to immediately attack 7...b5 with 8. a4.
+
+Similarly, the sideline /7. Bd3/ allows the same response to 7...b5, but positions the bishop on the b1-h7 diagonal instead.
+
+=== Prevent 7...b5 ===
+
+The move /7. a4/ has a simple goal: completely prevent 7...b5. This does leave a hole on b4, which Black can look to exploit with 7...Nc6, aiming for ...Nb4. It is most popular among amateur players, as it allows fairly natural development with Qe2, Rd1 and Nc3.
+
+=== Open up the centre ===
+
+/7. dxc5/ exchanges the d-pawn for Blacks c-pawn. This opens up the queens' view of each other, leading to either Black exchanging queens with 7...Qxd1 8. Rxd1 Bxc5, or White initiating the trade after 7...Bxc5 8. Qxd8 Kxd8. This line has by far the most draws out of any of Whites responses, so it is not very ambitious.
+
+/7. e4/ is the Russian gambit. White gambits the e-pawn with the idea of using the open e-file to attack Blacks king, which is still stuck in the centre. This gambit is completely sound, although the unprepared shouldn't venture into the complications after 7...Nxe4. Instead, Black can deny the gambit with 7...b5, which is also the most popular continuation in the masters database.
+
+=== Support the centre ===
+
+/7. Qe2/ is the old main line. It positions the queen to support the e-pawn to advance, while opening up the d1-square for the rook. It has dropped in popularity over time, and Black equalizes just fine nowadays. The critical continuation begins with the thematic 7...b5, and after 8. Bb3 Bb7 9. Rd1 Nbd7 10. Nc3 the masters database shows Black scoring better than White. In the resulting position, Black has many ways to continue, with White usually following up with either 11. d5 or 11. e4.
+
+/7. Re1/ is a sideline. The rook supports the e3-e4 advance, while freeing up f1 for the bishop to retreat to.
+
+/7. Nc3/ is a sideline that also prepares e4, and often transposes into the previous line with 7...b5 8. Bb3 Bb7 9. Qe2. A more independent variation arises after 9. e4 cxd4 10. Nxd4, where the players can once again enter a queenless middlegame after 10...Nc6 11. Nxc6 Qxd1 12. Rxd1 Bxc6.
+
+/7. Nbd2/ is a sideline which aims to fight for the c4 square with the knight. The knight may sometimes route to b3 too.
+
+/7. b3/ is a sideline where White tries to fianchetto the dark-squared bishop. While a bishop on c4 and b2 sound great on paper, these majestic bishops get dumbed down after ...b5 is played, forcing the light-squared bishop to the more passive e2-square. This line also results in a draw quite often after 7...cxd4, where White usually recaptures with 8. Nxd4 to keep the a1-h8 diagonal open for the dark-squared bishop.
+
+== Theory table ==
+
+== References ==
+
+=== See also ===

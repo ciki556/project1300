@@ -1,0 +1,9 @@
+== 5. Bf4 · Caro-Kann Fantasy Variation==
+
+5...Ne7 is the most common reply here. Leaving the knight on b8 allows Black to attempt to solve the problem of the weak light-squared bishop by placing it on a6, protected by the knight.
+
+==Theory table==
+
+==References==
+
+=== See also ===

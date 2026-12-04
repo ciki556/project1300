@@ -1,0 +1,25 @@
+= 7... Nd7 · Caro-Kann Defence:Classical Variation =
+
+8. h5 is mostly played, aiming to tie up black's kingside pawns. The pawn on h5 is double-edged. It's powerfully positioned in black's territory, but it also requires protection from the knight on g3, making this potentially a bad piece.
+
+==Theory table==
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7
+
+8
+
+h5
+
+Bd3
+
+Bc4
+
+Bf4
+
+Be3
+
+==References==
+
+Nunns Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. . Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .

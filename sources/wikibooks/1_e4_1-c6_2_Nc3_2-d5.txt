@@ -1,0 +1,15 @@
+== 2...d5 ==
+
+Black takes space in the centre.
+
+3. Nf3 is the main move, the two knights attack.
+
+3. Qf3 is the uncommon but aggressive Goldman variation.
+
+3. d4 is a transposition to the main line Caro-Kann otherwise seen after 2. d4 d5 3. Nc3.
+
+==Theory table==
+
+== References ==
+
+=== See also ===

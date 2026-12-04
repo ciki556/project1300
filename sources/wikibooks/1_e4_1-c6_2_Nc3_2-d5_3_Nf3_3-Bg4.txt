@@ -1,0 +1,5 @@
+= 3...Bg4 · Caro-Kann Defence: Two Knights Attack =
+
+3...Bg4 frees Black's problematic dark-squared bishop. White's most common response, 4. h3, leads either to sharp lines with a lot of theory, or to Black giving White the bishop pair.
+
+==Theory table==

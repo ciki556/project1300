@@ -1,0 +1,13 @@
+== Vienna Game, Max Lange Defence ==
+
+White has a couple of good options here, see the theory table below.
+
+The Vienna Gambit /3. f4/ exf4 4. Nf3 g5 often leads to White sacrificing a knight on f3 or a bishop on f7.
+
+3. Nf3 transposes to the Three Knights Game.
+
+==Theory table==
+
+1. e4 e5 2.Nc3 Nc6
+
+==References==

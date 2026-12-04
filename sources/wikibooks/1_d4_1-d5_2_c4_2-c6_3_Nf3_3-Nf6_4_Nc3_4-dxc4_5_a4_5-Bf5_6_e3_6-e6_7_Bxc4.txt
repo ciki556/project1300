@@ -1,0 +1,11 @@
+== 7. Bxc4 ==
+
+White reclaims their lost pawn. Black should follow up with /7...Bb4/, pinning White's knight and putting it on a square where it can't be kicked out by pawns.
+
+/7...Nbd7/ is also possible, but will most likely transpose back into the main line.
+
+== Theory table ==
+
+== References ==
+
+=== See also ===

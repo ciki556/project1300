@@ -1,0 +1,7 @@
+==Scotch Game, Mieses Variation==
+
+8. c4
+
+Black’s knight is attacked again. Here are Black’s options: Black can take advantage of the queen on e2 and fill the board with pins with 8...Ba6, where the board turns into a chaotic mess where both sides must tread very carefully. Black can simply retreat with 8...Nb6, which leads to comparatively calmer, but still tense, games. 8...Qb4+!? is a rare sideline.
+
+==References==

@@ -1,0 +1,7 @@
+== 3...dxe4 ==
+
+4. Nxe4, retaking the pawn and defending d4, transposes into the main line 3. Nc3 variation of the Caro-Kann.
+
+== Theory table ==
+
+1.e4 c6 2.d4 d5 3.Nd2 dxe4

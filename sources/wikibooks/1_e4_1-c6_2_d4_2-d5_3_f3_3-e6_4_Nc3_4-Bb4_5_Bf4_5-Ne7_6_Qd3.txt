@@ -1,0 +1,9 @@
+== 6. Qd3 · Caro-Kann Fantasy Variation==
+
+Black can now attempt to activate the light-squared bishop with b6. This also discourages White from castling immediately, as 7...Ba6 could then force the trade of the problematic light-squared bishop.
+
+==Theory table==
+
+==References==
+
+=== See also ===

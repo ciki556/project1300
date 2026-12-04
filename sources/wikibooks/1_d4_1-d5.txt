@@ -1,0 +1,41 @@
+== 1...d5 · Closed game ==
+
+1...d5 is the classical approach to fighting for the centre: occupying it with pawns. 1...d4 takes some space for Black and opens a line of development for Black's queenside bishop.
+
+===Contest the centre with pawns===
+
+1...d5 controls the e4 square, so preventing White from securing an ideal two-pawn centre and all the space it would control.  White can play 2. e4?! anyway, if they like, but the important thing is they can't keep the pawn there. 2. e4?! is the Blackmar-Diemer gambit, which is considered dubious against best play. After 2...dxe4, White hopes to get a lead in development as compensation for the lost pawn (see below).
+
+2. c4, the Queen's gambit, is the main line. This is a much better try for getting a big centre. White offers the flanking c-pawn to Black. Its threat is positional: if Black takes the free pawn, their d-pawn is deflected from its duty controlling the centre. White can then secure a bigger share of the centre for themselves, and should have no trouble recovering the gambitted pawn down the road. Therefore usually Black declines the gambit in one of a number of ways.
+
+===Develop a piece===
+
+Because both colours' d-pawns are already defended by their queens, there is less potential for immediate threats and forcing moves in the Closed game compared to after 1. e4 e5. Therefore, there are a wider range of reasonable turn two options and games have many transpositional possibilities by different move orders.
+
+It is usually good to develop a piece when possible. There are two sensible places to put their knights, so White may wish to start there.
+
+2. Nf3 is the Zukertort variation. This is a flexible move: the knight was almost always going to go to f3, so White plays that move first. White retains the option of playing 3. c4 later (and 2...Nc6 3. c4 is the most common continuation), transposing into a Queen's gambit. Other lines include 3. Bf4, the London system, or 3. e3, the Colle system. 2. Nf3 is the main sideline in tournament play.
+
+2. Nc3 is the Chigorin variation. This is an uncommon move because it prevents White from playing c4. Unlike 1. e4 e5 2. Nf3, here the knight gains no initiative on d5 because the pawn is already protected by Black's queen. After 2...Nf6, the main reply, this can lead to 3. Bg5, the Richter-Veresov attack, or 2. Bf4, the Rapport-Jobava London.
+
+Or, White could develop their queen's bishop first.
+
+2. Bf4 is the accelerated London system. This is the main club-level alternative 2. c4. It is popular for its straight-forward plans that can be played against a variety of Black move orders. White prioritises developing the bishop so that they can play e3 to support the d-pawn without trapping the bishop behind the pawn chain. White must be conscious of their b2 pawn however, which is now weakened and a source of Black counterplay.
+
+Or, 2. Bg5 is the Levitsky attack. This is less common. The bishop pins Black's e7-pawn and hopes to hamper their development, and if Black ends up playing ...Nf6 at some point, White is usually happy to trade off the knight and leave Black with doubled pawns, as in the Trompowsky (1. d4 Nf6 2. Bg5). As in the London system, developing the bishop leaves b2 unguarded and Black may seek counterplay with ...c6 and ...Qb6, unpinning the e-pawn and threatening b2. The game may continue 2...h6 (forces the bishop to move back to a more vulnerable square, if White wishes to keep the pin) 3. Bh4 c6 4. e3 Qb6 5. Qc1 (to defend b2) e5! , and White may not take 6. dxe5?? because of the tactic ...Qb4+! forking the bishop, now stranded on h4.
+
+=== Other sidelines and gambits ===
+
+2. f4?! is the dubious Mason attack. The f-pawn adds control of e5, but this weakens the kingside and creates a permanent hole on e4. White then usually doubles down with 3. Nf3 and although this is not fully sound, it could be playable.
+
+2. e4?! is the dubious Blackmar-Diemer gambit. The idea is to give up a pawn in exchange for control of the centre and a development lead. After 2...dxe4 3. Nc3 Nf6 4. f3 exf3 5. Nxf3  White is not thought to have full compensation for the pawn, but it remains playable at club level. Black's main approach is 5...g6, the Bogoljubow defence, preparing a king's side fianchetto and short castle, and White attempts to assault the castled king with the manoeuvre Bc4, O-O, Qe1 and Qh4.
+
+2. g4? is the Zürich gambit. It gives up a free pawn to 2...Bxg4 and is unsound. White usually follows up with Bg2 and Nf3, but the kingside is weakened and the gambit is mostly good with surprise value.
+
+==Theory table==
+
+==References==
+
+Nunn's Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. . Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .
+
+fi:Shakkiaapinen/Peli/1. d4/1...d5

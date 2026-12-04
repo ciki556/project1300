@@ -1,0 +1,7 @@
+= 4. c4 · Caro-Kann Panov-Botvinnik Attack=
+
+4... Nf6 is almost always played, although 4... e6, previously regarded as having a very poor record, as well as 4... g6, among others, appear to be playable for Black.
+
+==Theory table==
+
+==References==

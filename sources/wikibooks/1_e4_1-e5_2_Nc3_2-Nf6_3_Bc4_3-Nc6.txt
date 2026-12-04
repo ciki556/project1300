@@ -1,0 +1,13 @@
+=Vienna Game=
+
+==Theory table==
+
+.
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4
+
+4 5 6
+
+d3Na5 Nge2Nxc4 dxc4Bc5 =
+
+==References==

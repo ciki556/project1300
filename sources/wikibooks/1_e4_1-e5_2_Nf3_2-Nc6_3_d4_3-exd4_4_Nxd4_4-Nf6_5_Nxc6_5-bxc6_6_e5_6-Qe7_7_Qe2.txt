@@ -1,0 +1,9 @@
+==Scotch Game, Mieses Variation==
+
+7. Qe2
+
+White manages to defend their pawn and break the pin on the e-pawn, but we now see the point of 6...Qe7. By provoking 7. Qe2, Black forces White to place their queen on the a6-f1 diagonal. This disrupts the development of the f1 bishop. It also gives Black some tactical possibilities on that diagonal, but we’ll get to that later.
+
+Of course, now that the knight is actually attacked, Black has to go 7...Nd5.
+
+==References==

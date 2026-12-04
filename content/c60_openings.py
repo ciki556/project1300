@@ -2,7 +2,7 @@
 from booklib import *
 from c00_sources import wp
 
-part('openings', 'Openings: the logic, and what you actually face', 'Not lines to memorise — the reasons behind the first moves, and a sound answer to what your opponents play.')
+part('opening-basics', 'Opening principles and what you face', 'Not lines to memorise — the reasons behind the first moves, and a sound answer to what your opponents play.')
 
 W_OP, W_DAN, W_SM, W_FL, W_2K, W_IT = wp('Chess opening'), wp('Danvers Opening'), wp("Scholar's mate"), wp('Fried Liver Attack'), wp('Two Knights Defense'), wp('Italian Game')
 W_KG, W_LON, W_CHI, W_QG, W_PHI, W_SCA = wp("King's Gambit"), wp('London System'), wp('Chigorin Defense'), wp("Queen's Gambit"), wp('Philidor Defence'), wp('Scandinavian Defense')

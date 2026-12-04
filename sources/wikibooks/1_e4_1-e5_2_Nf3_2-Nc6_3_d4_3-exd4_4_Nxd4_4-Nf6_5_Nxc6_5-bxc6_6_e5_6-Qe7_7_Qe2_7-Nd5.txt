@@ -1,0 +1,7 @@
+==Scotch Game, Mieses Variation==
+
+7...Nd5
+
+The established mainline is 8. c4, attacking the knight on d5 again and gaining some queenside space. A modern alternative is 8. h4. This controls g5, gives a head-start in any potential kingside attack and even has some rook-lift ideas.
+
+==References==

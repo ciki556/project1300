@@ -207,6 +207,17 @@ function game(main, data, book, o) {
 
 export async function render(main, args) {
   const [data, book] = await Promise.all([loadJSON('data/openings.json'), loadBook()]);
+  if (args[0] === 'line' && args[1]) {
+    const od = await loadJSON('data/opening_lines.json');
+    const l = od.lines[args[1]];
+    if (l) {
+      const op = od.openings[l.opening];
+      const o = { id: `line/${l.id}/${args[2] || op.side}`, name: `${op.name}: ${l.name}`, you: args[2] === 'b' ? 'b' : args[2] === 'w' ? 'w' : op.side,
+        line: l.main.map(p => p.san), chapter: op.chapter, tips: [],
+        start: 'The line is finished — now play the position out. The bot takes over from here.' };
+      return game(main, data, book, o);
+    }
+  }
   const o = data.groups.flatMap(g => g.items).find(x => x.id === args[0]);
   if (o) return game(main, data, book, o);
   lobby(main, data, book);

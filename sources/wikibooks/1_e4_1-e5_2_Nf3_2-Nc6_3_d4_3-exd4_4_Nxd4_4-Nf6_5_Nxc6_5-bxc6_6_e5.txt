@@ -1,0 +1,11 @@
+==Scotch Game, Mieses Variation==
+
+6. e5
+
+Black’s knight is attacked, so what options do they have?
+
+It’s natural to retreat with 6...Nd5 and 6...Ne4. These moves aren’t losing per se, but Black can do better.
+
+And that’s with 6...Qe7.
+
+==References==

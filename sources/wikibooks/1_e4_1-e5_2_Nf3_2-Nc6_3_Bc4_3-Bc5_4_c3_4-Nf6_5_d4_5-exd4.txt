@@ -1,0 +1,19 @@
+= Center Attack =
+
+== 5...exd4 ==
+
+Black takes the d4 pawn with the e5 pawn. White will respond by either pushing the e4 pawn forward to e5 attacking the Black knight, or recapturing the pawn with 6. cxd4, or by playing 6. b4!?.
+
+== Theory table ==
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4
+
+6 7 8 9
+
+cxd4Bb4+ Bd2Nxe4 Bxb4Nxb4 Bxf7+Kxf7 =
+
+e5d5 Bb5Ne4 cxd4Bb4+ Bd2Nxd2 =
+
+Walbrodt-Baird Gambit O-ONxe4 cxd4d5 dxc5dxc4 Qe2Qd3 =/+
+
+Dubov Gambit b4Bb6 e5d5 exf6dxc4 Qe2+Be6 =

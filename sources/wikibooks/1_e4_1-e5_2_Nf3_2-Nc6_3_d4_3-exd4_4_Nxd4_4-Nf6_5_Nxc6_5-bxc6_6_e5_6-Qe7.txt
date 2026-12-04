@@ -1,0 +1,7 @@
+==Scotch Game, Mieses Variation==
+
+6...Qe7
+
+White has to respond with 7. Qe2, defending the e4-pawn and breaking the pin to the king, renewing the threat on the f6 knight.
+
+==References==

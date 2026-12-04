@@ -1,0 +1,11 @@
+== 4. Nc3 · Caro-Kann Fantasy Variation==
+
+This can transpose into a Steinitz Variation of the French Defence with the moves 4. Nc3 Nf6 5. e5 Nfd7 6. f4 c5.
+
+If Black wants to avoid this, 4... Bb4, pinning the knight, is a good alternative.
+
+==Theory table==
+
+==References==
+
+=== See also ===

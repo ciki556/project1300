@@ -1,0 +1,11 @@
+==6...b5==
+
+Black ends White's pressure on their knight.
+
+7. Bb3 is necessary to save the bishop.
+
+==References==
+
+=== See also ===
+
+fi:Shakkiaapinen/Peli/1. e4/1...e5/2. Rf3/2...Rc6/3. Lb5/3...a6/4. La4/4...Rf6/5. 0-0/5...Le7/6. Te1/6...b5

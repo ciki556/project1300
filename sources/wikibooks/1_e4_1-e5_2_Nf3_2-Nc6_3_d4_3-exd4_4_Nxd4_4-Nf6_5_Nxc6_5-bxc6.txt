@@ -1,0 +1,7 @@
+==Scotch Game, Schmidt Variation==
+
+5...bxc6
+
+White still has to do something about the e4 pawn. The calm moves 6. Nc3 (which would transpose back to the Scotch Four Knights) and 6. Bd3 are perfectly playable, but the mainline is the ambitious 6. e5, grabbing more space and attacking the f6-knight. Black may have to come up with an equally bold response to that.
+
+==References==

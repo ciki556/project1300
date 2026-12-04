@@ -6,6 +6,7 @@ const NAV = [
   { sec: 'Learn' },
   { path: '', label: 'Home', icon: 'wP' },
   { path: 'book', label: 'The Book', icon: 'wB' },
+  { path: 'openings', label: 'Openings', icon: 'wQ' },
   { sec: 'Practise' },
   { path: 'endgames', label: 'Endgame Trainer', icon: 'wK' },
   { path: 'puzzles', label: 'Puzzles', icon: 'wN' },
@@ -20,6 +21,7 @@ const NAV = [
 const routes = {
   '': () => import('./views/home.js'),
   book: () => import('./views/book.js'),
+  openings: () => import('./views/openings.js'),
   endgames: () => import('./views/endgames.js'),
   puzzles: () => import('./views/puzzles.js'),
   safety: () => import('./views/safety.js'),

@@ -5,6 +5,7 @@ import { store, touchToday } from '../store.js';
 import { Board } from '../board.js';
 import { lineViewer, solveBoard } from '../widgets.js';
 import { PlaySession } from '../play.js';
+import { loadOpenings, lineBlock } from '../openings.js';
 
 export async function loadBook() { return loadJSON('data/book.json'); }
 
@@ -66,6 +67,20 @@ function renderBlock(b, book, chapter, cleanups) {
       const wrap = h('div', null, ul);
       if (b.resettable) wrap.append(h('button', { class: 'btn ghost sm', onclick: () => { b.items.forEach((_, i) => store.set(`check.${chapter.id}.${b.id}.${i}`, false)); ul.querySelectorAll('input').forEach(x => { x.checked = false; }); } }, 'Clear ticks'));
       return wrap;
+    }
+    case 'oline': {
+      const box = h('div', { class: 'board-block', id: 'line-' + b.line });
+      const head = h('div', null, h('div', { class: 'label' }, b.label || ''), h('h4', null, b.title || ''));
+      if (b.cap) head.append(h('div', { class: 'cap', html: b.cap }));
+      box.append(head);
+      const holder = h('div', null, h('div', { class: 'muted small' }, 'Loading the line…'));
+      box.append(holder);
+      loadOpenings().then(data => {
+        holder.textContent = '';
+        const w = lineBlock(holder, data.lines[b.line], data);
+        cleanups.push(w.destroy);
+      }).catch(err => { holder.textContent = 'Could not load the opening data: ' + err.message; });
+      return box;
     }
     case 'diagram': case 'line': case 'solve': case 'play': {
       const box = h('div', { class: 'board-block' });

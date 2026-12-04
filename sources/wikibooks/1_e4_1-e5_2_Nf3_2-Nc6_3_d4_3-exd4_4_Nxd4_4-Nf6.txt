@@ -1,0 +1,7 @@
+==Scotch Game, Schmidt Variation==
+
+4...Nf6
+
+With 4...Nf6, Black develops their knight and puts immediate pressure on the e4 pawn. The natural 5. Nc3 is, in fact, a sideline. This transposes into the Four Knights Scotch, which, while solid and simple to play, is not very testing. Instead, the main move is 5...Nxc6, planning to push e4-e5 and ask Black some questions concerning the f6 knight.
+
+==References==

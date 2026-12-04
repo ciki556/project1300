@@ -1,0 +1,9 @@
+= Caro-Kann Defence: Exchange Variation =
+
+White exchanges on d5, and black almost always responds with cxd5. This forms opposite-wing majorities. This usually leads to either the Panov-Botvinnik Attack after 4.c4, or the main line Exchange after 4. Bd3.
+
+==Theory table==
+
+==References==
+
+Nunns Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. . Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .
