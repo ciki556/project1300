@@ -7,7 +7,7 @@ function dot(lineId, s) {
   const cls = learned(lineId, s) ? 'learned' : p ? 'started' : '';
   const due = p && isDue(lineId, s) ? ' due' : '';
   const title = !p ? 'not drilled yet' : learned(lineId, s) ? `learned · next review ${p.due}` : `${p.clean} clean runs of ${p.runs}`;
-  return h('a', { class: `dot ${cls}${due}`, href: `#/train/${lineId}/${s}`, title: `${sideName(s)}: ${title}` }, s === 'w' ? 'W' : 'B');
+  return h('a', { class: `lp-dot ${cls}${due}`, href: `#/train/${lineId}/${s}`, title: `${sideName(s)}: ${title}` }, s === 'w' ? 'W' : 'B');
 }
 
 function queue(data) {
