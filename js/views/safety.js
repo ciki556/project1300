@@ -330,11 +330,11 @@ function routine(stage, pz, redraw) {
 }
 
 export async function render(main, args) {
-  const [data, pz] = await Promise.all([loadJSON('data/safety.json'), loadJSON('data/puzzles.json')]);
+  const [data, pz, prof] = await Promise.all([loadJSON('data/safety.json'), loadJSON('data/puzzles.json'), loadJSON('data/profile.json').catch(() => null)]);
   const tab = TABS.find(t => t.id === args[0]) || TABS[0];
   const wrap = h('div', { class: 'wrap' });
   wrap.append(h('div', { class: 'hero' }, h('h1', null, 'Blunder Check'),
-    h('p', { class: 'muted', style: { margin: 0, maxWidth: '700px' } }, '32 of your 50 rapid losses were over inside 25 moves — decided by pieces left hanging and threats that were not looked at. These drills build the habit the book describes: before you let go of a piece, check that the move is safe.'),
+    h('p', { class: 'muted', style: { margin: 0, maxWidth: '700px' } }, (prof ? `${prof.facts.lossesUnder25} of your ${prof.facts.losses} rapid losses were over inside 25 moves — ` : 'Most games below 1300 are decided early — ') + 'decided by pieces left hanging and threats that were not looked at. These drills build the habit the book describes: before you let go of a piece, check that the move is safe.'),
     h('p', { style: { margin: '10px 0 0' } }, h('a', { href: '#/book/safety-check' }, 'Read the chapter: The safety check →'))));
   const tabs = h('div', { class: 'tabs' });
   TABS.forEach(t => tabs.append(h('button', { class: t.id === tab.id ? 'on' : '', onclick: () => { location.hash = '#/safety/' + t.id; } }, t.name)));

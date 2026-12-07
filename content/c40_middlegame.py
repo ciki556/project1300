@@ -1,7 +1,7 @@
 """Part: Attack, defence and plans. Sources: Capablanca ch. III-V, Wikipedia (Wilhelm Steinitz, Greek gift sacrifice,
 Chess strategy, Initiative, Hole, Backward pawn, Isolated pawn), Edward Lasker."""
 from booklib import *
-from c00_sources import wp
+from c00_sources import wp, PROFILE, F, O, rec, pl
 
 part('middlegame', 'Attack, defence and plans', 'How to think when you attack, when you are attacked, and when nothing seems to be happening.')
 
@@ -73,7 +73,8 @@ h2('The early queen raid')
 W_SM, W_DAN = wp("Scholar's mate"), wp('Danvers Opening')
 quote(W_SM, 'In all variations, the basic idea is the same', 'the attacker\'s position usually worsens.',
       drop=[' Scholar\'s mate is sometimes referred to as the four-move checkmate, although there are other ways for checkmate to occur in four moves.'])
-note('You meet 1.e4 e5 2.Qh5 regularly (5 of your 80 games with Black against 1.e4). The queen attacks e5 and, with a bishop on c4, f7. '
+note(f'You meet 1.e4 e5 2.Qh5 regularly ({O["qh5"]["n"]} of your {O["black_e4"]} games with Black against 1.e4). '
+     'The queen attacks e5 and, with a bishop on c4, f7. '
      'Defend both with developing moves and the queen ends up misplaced: each time it is attacked you gain a move. The Openings part gives the exact replies.')
 drill('#/spar/wayward-queen', 'Spar against the early queen attack', 'The bot plays 2.Qh5 and 3.Bc4 at you.', 'bN')
 drill('#/puzzles/defensive', 'Puzzles: find the defensive move', '', 'bP')
@@ -107,14 +108,14 @@ note('Against a passive opponent the win usually comes from a pawn, not from mat
      'the extra pawn then wins the ending by the methods in the Endgames part.')
 
 # =============================================================================================
-chapter('technique', 'Converting an advantage', 'You have lost 13 rapid games from a piece ahead. What the sources say about bringing a won game home.', 15)
+chapter('technique', 'Converting an advantage', f'You have lost {F["blownLeads"]} rapid games from a piece ahead. What the sources say about bringing a won game home.', 15)
 
 points([
     ('<b>Trade pieces, not pawns.</b> "Exchanging pieces is usually desirable to a player with an existing advantage in material, since it brings the endgame closer and thereby leaves the opponent with less ability to recover ground."', [W_STR, W_END]),
     ('<b>Do not rush because the opponent is short of time.</b> Speeding up "is inadvisable in a winning position where a player should focus on winning on the board."', [W_TT]),
     ('<b>Keep running the safety check.</b> Being ahead changes nothing about what the opponent\'s next move threatens — Capablanca\'s example below is a won position lost in three careless moves.', ['cap']),
     ('<b>Bring the king.</b> Once the pieces are off, the king "becomes an offensive piece"; "The handling of the King becomes of paramount importance once the end-game stage is reached."', ['cap']),
-    ('<b>Know the finish cold.</b> The basic mates and the king-and-pawn rules are what your extra material turns into. Four of your draws were stalemates.', ['cap', 'your-games']),
+    (f'<b>Know the finish cold.</b> The basic mates and the king-and-pawn rules are what your extra material turns into. {F["stalemates"]} of your draws were stalemates.', ['cap', 'your-games']),
 ])
 h2('The danger of a safe position')
 quote('cap', 'No reason can be given for Black\'s loss of the game except', 'the danger that actually existed.', loc='Part I, ch. V, §27')

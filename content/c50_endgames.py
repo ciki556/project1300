@@ -1,6 +1,6 @@
 """Part: Endgames. Sources: Capablanca (public domain), Wikipedia endgame articles, tablebase-checked."""
 from booklib import *
-from c00_sources import wp
+from c00_sources import wp, PROFILE, F, O, rec, pl
 
 part('endgames', 'Endgames', 'Your stated weak spot — and the part of chess where exact knowledge pays most.')
 
@@ -13,8 +13,8 @@ chapter('endgames-first', 'Why the endgame comes first', 'What changes when the 
 quote('cap', 'The first thing a student should do, is to familiarise', 'some of the simple mates.', loc='Part I, ch. I')
 quote(W_END, 'The line between the middlegame and the endgame is often not clear', 'restrict the movement of the enemy king.')
 quote(W_END, 'Alburt and Krogius give three characteristics of an endgame:', 'rarely in other stages of the game.')
-note('Your own games agree with this order of study. In your rapid games on chess.com you have drawn by stalemate 4 times and by '
-     '"insufficient material" 4 times, and in 3 draws you finished at least a rook ahead. Those are half-points that the basic '
+note(f'Your own games agree with this order of study. In your rapid games on chess.com you have drawn by stalemate {F["stalemates"]} times and by '
+     f'"insufficient material" {F["insufficient"]} times, and in {F["drawsWhileAhead"]} draws you finished at least a rook ahead. Those are half-points that the basic '
      'checkmates in the next chapter turn into wins. (Statistics computed from your games — see Home.)')
 h2('How much an extra pawn is worth')
 quote(W_END, 'Max Euwe and Walter Meiden give these five generalizations:', 'they are as powerful as a rook.')

@@ -1,35 +1,117 @@
 {
  "user": "ciki_3",
- "asOf": "2026-11-30",
- "rapid": 807,
+ "asOf": "2026-12-07",
+ "rapid": 805,
  "counts": {
-  "all": 243,
-  "rapid": 122,
-  "w": 60,
-  "l": 50,
-  "d": 12
+  "all": 300,
+  "rapid": 171,
+  "w": 78,
+  "l": 73,
+  "d": 20
  },
  "facts": {
-  "clockMedianLeft": 77,
-  "lossesWithHalfClock": 38,
-  "lossesTimed": 47,
-  "lossesUnder25": 32,
-  "losses": 50,
-  "blownLeads": 13,
+  "clockMedianLeft": 71,
+  "lossesWithHalfClock": 54,
+  "lossesTimed": 70,
+  "lossesUnder25": 45,
+  "losses": 73,
+  "blownLeads": 14,
   "stalemates": 4,
   "insufficient": 4,
   "drawsWhileAhead": 3,
-  "draws": 12,
-  "mated": 18,
-  "resigned": 29,
+  "draws": 20,
+  "mated": 28,
+  "endgameDrawsAhead": 3,
+  "resigned": 42,
   "flagged": 1,
-  "endgames": 50,
-  "endgameW": 26,
-  "endgameL": 15,
-  "endgameD": 9
+  "endgames": 69,
+  "endgameW": 36,
+  "endgameL": 21,
+  "endgameD": 12
+ },
+ "openings": {
+  "games": 300,
+  "black": 152,
+  "white": 148,
+  "black_e4": 97,
+  "black_d4": {
+   "n": 28,
+   "w": 11,
+   "l": 14
+  },
+  "d4_nc6": 18,
+  "d4_c5": 1,
+  "white_e4": 115,
+  "vs_d6g6": {
+   "n": 12,
+   "w": 3,
+   "l": 7
+  },
+  "d6g6_nf3": 12,
+  "philidor": {
+   "n": 10,
+   "w": 6,
+   "l": 4
+  },
+  "petrov": {
+   "n": 6,
+   "w": 3,
+   "l": 3
+  },
+  "scandi": {
+   "n": 13,
+   "w": 6,
+   "l": 5
+  },
+  "scandi_exd5": {
+   "n": 6,
+   "w": 4,
+   "l": 1
+  },
+  "scandi_nc3": {
+   "n": 6,
+   "w": 1,
+   "l": 4
+  },
+  "sicilian": {
+   "n": 9,
+   "w": 5,
+   "l": 4
+  },
+  "french": {
+   "n": 4,
+   "w": 2,
+   "l": 2
+  },
+  "qh5": {
+   "n": 5,
+   "w": 3,
+   "l": 2
+  },
+  "kg": {
+   "n": 8,
+   "w": 2,
+   "l": 5
+  },
+  "kg_d6": 4,
+  "kg_nc6": 3,
+  "italian": {
+   "n": 16,
+   "w": 8,
+   "l": 7
+  },
+  "ruy": {
+   "n": 6,
+   "w": 2,
+   "l": 4
+  },
+  "vienna": 10,
+  "bishops": 10,
+  "knights_black": 22,
+  "knights_white": 16
  },
  "asWhite": {
-  "n": 119,
+  "n": 148,
   "replies": [
    {
     "line": "e4 e5",
@@ -39,8 +121,14 @@
    },
    {
     "line": "e4 d5",
-    "n": 12,
-    "w": 5,
+    "n": 13,
+    "w": 6,
+    "l": 5
+   },
+   {
+    "line": "d4 d5",
+    "n": 13,
+    "w": 7,
     "l": 5
    },
    {
@@ -56,15 +144,9 @@
     "l": 5
    },
    {
-    "line": "e4 g6",
-    "n": 5,
-    "w": 2,
-    "l": 2
-   },
-   {
-    "line": "e4 e6",
-    "n": 4,
-    "w": 2,
+    "line": "d4 e5",
+    "n": 6,
+    "w": 1,
     "l": 2
    }
   ],
@@ -82,22 +164,28 @@
     "l": 4
    },
    {
+    "line": "d4 d5 Bf4 Nc6",
+    "n": 10,
+    "w": 4,
+    "l": 5
+   },
+   {
     "line": "e4 e5 Nf3 Nf6",
     "n": 6,
     "w": 3,
     "l": 3
    },
    {
+    "line": "e4 d5 exd5 Qxd5",
+    "n": 6,
+    "w": 4,
+    "l": 1
+   },
+   {
     "line": "e4 d5 Nc3 d4",
     "n": 5,
     "w": 1,
     "l": 3
-   },
-   {
-    "line": "e4 d5 exd5 Qxd5",
-    "n": 5,
-    "w": 3,
-    "l": 1
    },
    {
     "line": "e4 d6 Nf3 Nf6",
@@ -110,15 +198,16 @@
     "n": 4,
     "w": 1,
     "l": 2
-   },
-   {
-    "line": "e4 c5 Nf3 Nc6",
-    "n": 3,
-    "w": 1,
-    "l": 2
    }
   ],
   "families": [
+   {
+    "name": "Queen's Pawn",
+    "n": 15,
+    "w": 6,
+    "l": 8,
+    "d": 1
+   },
    {
     "name": "King's Pawn",
     "n": 13,
@@ -167,36 +256,29 @@
     "w": 2,
     "l": 4,
     "d": 0
-   },
-   {
-    "name": "Italian Game",
-    "n": 5,
-    "w": 1,
-    "l": 3,
-    "d": 1
    }
   ]
  },
  "asBlack": {
-  "n": 124,
+  "n": 152,
   "firstMoves": [
    {
     "line": "e4",
-    "n": 80,
-    "w": 32,
-    "l": 43
+    "n": 97,
+    "w": 37,
+    "l": 52
    },
    {
     "line": "d4",
-    "n": 21,
-    "w": 7,
-    "l": 11
+    "n": 28,
+    "w": 11,
+    "l": 14
    },
    {
     "line": "Nf3",
-    "n": 7,
-    "w": 2,
-    "l": 5
+    "n": 10,
+    "w": 4,
+    "l": 6
    },
    {
     "line": "Nc3",
@@ -220,15 +302,15 @@
   "lines": [
    {
     "line": "e4 e5 Nf3 Nc6 Bc4",
-    "n": 10,
-    "w": 4,
-    "l": 6
+    "n": 16,
+    "w": 8,
+    "l": 7
    },
    {
     "line": "e4 e5 Nf3 Nc6 Nc3",
-    "n": 8,
+    "n": 10,
     "w": 4,
-    "l": 4
+    "l": 6
    },
    {
     "line": "e4 e5 Nf3 Nc6 Bb5",
@@ -249,16 +331,16 @@
     "l": 3
    },
    {
+    "line": "d4 d5 Bf4 Nc6 Nf3",
+    "n": 5,
+    "w": 1,
+    "l": 3
+   },
+   {
     "line": "e4 e5 f4 d6 Nf3",
     "n": 4,
     "w": 1,
     "l": 2
-   },
-   {
-    "line": "d4 d5 Bf4 Nc6 Nf3",
-    "n": 4,
-    "w": 0,
-    "l": 3
    },
    {
     "line": "e4 e5 Bc4 Nc6 Nf3",
@@ -267,13 +349,13 @@
     "l": 1
    },
    {
-    "line": "e4 e5 Nc3 Nc6 Bc4",
+    "line": "d4 d5 c4 e6 Nc3",
     "n": 3,
-    "w": 3,
-    "l": 0
+    "w": 0,
+    "l": 2
    },
    {
-    "line": "d4 d5 e3 Nc6 Nf3",
+    "line": "e4 e5 d4 Nc6 d5",
     "n": 3,
     "w": 1,
     "l": 2
@@ -282,29 +364,36 @@
   "families": [
    {
     "name": "Queen's Pawn",
-    "n": 19,
-    "w": 8,
+    "n": 23,
+    "w": 12,
     "l": 10,
     "d": 1
    },
    {
     "name": "Four Knights Game",
-    "n": 17,
+    "n": 18,
     "w": 7,
-    "l": 9,
+    "l": 10,
     "d": 1
    },
    {
     "name": "King's Pawn",
-    "n": 11,
-    "w": 4,
-    "l": 7,
+    "n": 14,
+    "w": 5,
+    "l": 9,
     "d": 0
    },
    {
     "name": "Ruy Lopez Opening",
     "n": 7,
     "w": 2,
+    "l": 5,
+    "d": 0
+   },
+   {
+    "name": "Queens Gambit Declined",
+    "n": 6,
+    "w": 1,
     "l": 5,
     "d": 0
    },
@@ -316,23 +405,16 @@
     "d": 0
    },
    {
-    "name": "Kings Gambit Accepted",
-    "n": 4,
-    "w": 1,
-    "l": 2,
-    "d": 1
-   },
-   {
     "name": "Bishops Opening",
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "d": 0
    },
    {
     "name": "Italian Game Two",
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "d": 0
    }

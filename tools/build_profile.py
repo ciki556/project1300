@@ -74,7 +74,7 @@ for g in games:
     tc = str(g['time_control'])
     rows.append(dict(tc=g['time_class'], base=int(tc.split('+')[0]) if '/' not in tc else None, white=white, res=res,
                      how=my['result'] if res != 'win' else opp['result'], lead=best_lead, endgame=endgame, plies=n,
-                     clk=myclk, final=mat(b, me) - mat(b, not me), end=g['end_time'], fam=family(g), sans=sans[:6],
+                     clk=myclk, final=mat(b, me) - mat(b, not me), end=g['end_time'], fam=family(g), sans=sans[:12],
                      rating=my['rating']))
 
 rapid = [r for r in rows if r['tc'] == 'rapid']
@@ -105,6 +105,35 @@ def first(rs, plies, n=6):
 
 
 W_ = [r for r in rows if r['white']]
+
+
+def rec(rs):
+    return dict(n=len(rs), w=sum(r['res'] == 'win' for r in rs), l=sum(r['res'] == 'loss' for r in rs))
+
+
+def starts(rs, *seq):
+    seq = list(seq)
+    return [r for r in rs if r['sans'][:len(seq)] == seq]
+
+
+Bl = [r for r in rows if not r['white']]
+d4g = starts(Bl, 'd4')
+d6g6 = starts(W_, 'e4', 'd6') + starts(W_, 'e4', 'g6')
+OPS = dict(
+    games=len(rows), black=len(Bl), white=len(W_),
+    black_e4=len(starts(Bl, 'e4')), black_d4=rec(d4g),
+    d4_nc6=sum('Nc6' in r['sans'][1:6:2] for r in d4g), d4_c5=sum('c5' in r['sans'][1:10:2] for r in d4g),
+    white_e4=len(starts(W_, 'e4')),
+    vs_d6g6=rec(d6g6), d6g6_nf3=sum(r['sans'][2:3] == ['Nf3'] for r in d6g6),
+    philidor=rec(starts(W_, 'e4', 'e5', 'Nf3', 'd6')), petrov=rec(starts(W_, 'e4', 'e5', 'Nf3', 'Nf6')),
+    scandi=rec(starts(W_, 'e4', 'd5')), scandi_exd5=rec(starts(W_, 'e4', 'd5', 'exd5')), scandi_nc3=rec(starts(W_, 'e4', 'd5', 'Nc3')),
+    sicilian=rec(starts(W_, 'e4', 'c5')), french=rec(starts(W_, 'e4', 'e6')),
+    qh5=rec(starts(Bl, 'e4', 'e5', 'Qh5')), kg=rec(starts(Bl, 'e4', 'e5', 'f4')),
+    kg_d6=len(starts(Bl, 'e4', 'e5', 'f4', 'd6')), kg_nc6=len(starts(Bl, 'e4', 'e5', 'f4', 'Nc6')),
+    italian=rec(starts(Bl, 'e4', 'e5', 'Nf3', 'Nc6', 'Bc4')), ruy=rec(starts(Bl, 'e4', 'e5', 'Nf3', 'Nc6', 'Bb5')),
+    vienna=len(starts(Bl, 'e4', 'e5', 'Nc3')), bishops=len(starts(Bl, 'e4', 'e5', 'Bc4')),
+    knights_black=sum('Knights' in r['fam'] for r in Bl), knights_white=sum('Knights' in r['fam'] for r in W_),
+)
 B_ = [r for r in rows if not r['white']]
 last = max(rows, key=lambda r: r['end']) if rows else None
 profile = dict(
@@ -119,10 +148,11 @@ profile = dict(
         blownLeads=sum(r['lead'] >= 3 for r in L),
         stalemates=sum(r['how'] == 'stalemate' for r in D), insufficient=sum(r['how'] == 'insufficient' for r in D),
         drawsWhileAhead=sum(r['final'] >= 5 for r in D), draws=len(D),
-        mated=sum(r['how'] == 'checkmated' for r in L), resigned=sum(r['how'] == 'resigned' for r in L), flagged=sum(r['how'] == 'timeout' for r in L),
+        mated=sum(r['how'] == 'checkmated' for r in L), endgameDrawsAhead=sum(r['final'] >= 5 for r in D), resigned=sum(r['how'] == 'resigned' for r in L), flagged=sum(r['how'] == 'timeout' for r in L),
         endgames=sum(r['endgame'] for r in rapid), endgameW=sum(r['endgame'] and r['res'] == 'win' for r in rapid),
         endgameL=sum(r['endgame'] and r['res'] == 'loss' for r in rapid), endgameD=sum(r['endgame'] and r['res'] == 'draw' for r in rapid),
     ),
+    openings=OPS,
     asWhite=dict(n=len(W_), replies=first(W_, 2), lines=first(W_, 4, 8), families=table(W_)),
     asBlack=dict(n=len(B_), firstMoves=first(B_, 1), lines=first(B_, 5, 10), families=table(B_)),
 )

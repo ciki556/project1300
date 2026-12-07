@@ -1,7 +1,7 @@
 """Part: What the pieces are worth. Sources: Capablanca §5 and §14, Wikipedia (Chess piece relative value, Chess strategy,
 Exchange, The exchange, Outpost, Open file, Chess endgame), Edward Lasker."""
 from booklib import *
-from c00_sources import wp
+from c00_sources import wp, PROFILE, F, O, rec, pl
 
 part('pieces', 'What the pieces are worth', 'The point count, then the real question: what is this piece doing in this position?')
 
@@ -117,6 +117,6 @@ points([
 quote(W_STR, 'When playing against stronger players, many beginners attempt', 'the more complicated middlegame.')
 h2('"The exchange"')
 quote(W_THEEX, 'In chess, the exchange is the material difference of a rook for a minor piece', 'is said to be up the exchange')
-note('Your own results back the first rule. You have lost 13 rapid games from positions where you had been at least a piece ahead. '
+note(f'Your own results back the first rule. You have lost {F["blownLeads"]} rapid games from positions where you had been at least a piece ahead. '
      'When you are a piece up, each pair of pieces that comes off makes the extra one count for more — and takes away the opponent\'s chances to complicate.')
 drill('#/book/technique', 'Next: converting an advantage', 'How to bring a won game home.', 'wK')
