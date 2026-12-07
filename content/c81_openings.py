@@ -8,7 +8,7 @@ except the line names and the short connecting notes marked as editor's notes.
 import html, json, re
 import chess
 from booklib import part, chapter, quote, note, drill, _add, source, SOURCES, BuildError, _norm, ROOT
-from c00_sources import wp
+from c00_sources import wp, PROFILE
 from c80_lines import OPENINGS, LINES, tokens
 
 WB = ROOT / 'sources' / 'wikibooks'
@@ -166,7 +166,7 @@ def build_plies(seq, plies, offset=0):
 
 
 # ------------------------------------------------------------------ part and chapters
-part('openings', 'Openings', 'Nine openings, 58 lines. Every move explained, every line checked by Stockfish, and a drill for each side.')
+part('openings', 'Openings', f'{len(OPENINGS)} openings, {len(LINES)} lines; the ones from your own games first. Every move explained, every line checked by Stockfish.')
 
 ODATA = dict(openings={}, lines={})
 by_opening = {}
@@ -183,13 +183,38 @@ SUMMARY = {
     'london': 'A system: the same set-up against almost anything — d4, Bf4, e3, c3, Nd2, Bd3.',
     'caro-kann': 'A solid answer to 1.e4: …c6 prepares …d5 without shutting in the light-squared bishop.',
     'scandinavian': 'Black strikes at e4 on move one and accepts that the queen may come out early.',
+    'four-knights': 'Both sides bring out both knights first — the opening you meet more than any other line of 1.e4 e5.',
+    'early-queen': 'White brings the queen out at once, aiming at f7. How to stop Scholar\'s Mate and punish the queen.',
+    'reti': 'White starts with the knight and keeps the pawns flexible — the most common of your unusual first moves.',
+    'pirc': 'Black lets White build a big centre and attacks it later with pieces — your weakest opening as White.',
+    'kings-indian': 'Black fianchettoes, lets White take the centre, then strikes back with …e5 or …c5.',
 }
+BY = PROFILE.get('byOpening', {})
+FEATURED = 8          # an opening counts as "from your games" from this many games on
 
-for op in OPENINGS:
+
+def yours_html(oid):
+    y = BY.get(oid)
+    if not y or not y['n']:
+        return None
+    parts = []
+    if y['w']['n']:
+        parts.append(f"as White {y['w']['n']} game{'s' if y['w']['n'] != 1 else ''} ({y['w']['w']} won, {y['w']['l']} lost)")
+    if y['b']['n']:
+        parts.append(f"as Black {y['b']['n']} game{'s' if y['b']['n'] != 1 else ''} ({y['b']['w']} won, {y['b']['l']} lost)")
+    return f"{y['n']} of your games — " + '; '.join(parts)
+
+ORDER = sorted(OPENINGS, key=lambda o: -(BY.get(o['id'], {}).get('n', 0) if BY.get(o['id'], {}).get('n', 0) >= FEATURED else -1))
+for op in ORDER:
     seq0 = tokens(op['moves'])
     chap_id = 'op-' + op['id']
     lines = by_opening[op['id']]
     chapter(chap_id, op['name'], SUMMARY[op['id']], 10 + 4 * len(lines))
+    yh = yours_html(op['id'])
+    if yh:
+        featured = BY[op['id']]['n'] >= FEATURED
+        _add(dict(t='html', html=f'<div class="yours-box{" featured" if featured else ""}"><b>{"⭐ From your games" if featured else "In your games"}</b> · {yh}. '
+                                 f'<span class="dim">Counted from your chess.com rapid and blitz games ({PROFILE["asOf"]}).</span></div>'))
     # Wikipedia's definition, then the Wikibooks overview of the defining position
     W = wp(op['wp'])
     text = (ROOT / 'sources' / SOURCES[W]['file']).read_text(encoding='utf-8')
@@ -222,7 +247,7 @@ for op in OPENINGS:
                   cap=f'{html.escape(shown)}<br><span class="dim">{have} of {len(main)} moves have a Wikibooks explanation; every move has the program\'s description and Stockfish\'s verdict.</span>'))
     drill('#/openings', f'Drill the {op["name"]} lines', 'Openings page: progress for every line, as White and as Black, and a review queue.', 'wQ')
     ODATA['openings'][op['id']] = dict(id=op['id'], name=op['name'], side=op['side'], chapter=chap_id, lines=[l['id'] for l in lines],
-                                      movesText=op['moves'])
+                                      movesText=op['moves'], yours=BY.get(op['id']), featured=BY.get(op['id'], {}).get('n', 0) >= FEATURED)
 
 (ROOT / 'data' / 'opening_lines.json').write_text(json.dumps(ODATA, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 

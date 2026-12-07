@@ -341,3 +341,9 @@ body.focus #main { padding: 14px 20px 40px; }
 body.focus #main { padding: 12px 24px 16px; }
 .tr-top { max-width: calc(var(--tr-size) + 360px); margin: 0 auto 14px; }
 .tr-panel { flex: 0 0 320px; }
+.yours-box { background: var(--card); border-left: 4px solid var(--muted); border-radius: 0 10px 10px 0; padding: 10px 14px; margin: 0 0 1em; font-size: .95rem; }
+.yours-box.featured { border-left-color: var(--gold); background: #3a3320; }
+.yours-box .dim { font-size: .8rem; }
+.op-card.featured { box-shadow: inset 4px 0 0 var(--gold); }
+.yours-tag { margin-top: 8px; font-size: .85rem; font-weight: 700; color: var(--muted); }
+.yours-tag.featured { color: var(--gold); }

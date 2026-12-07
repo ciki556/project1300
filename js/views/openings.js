@@ -30,11 +30,19 @@ function hub(main, data) {
       h('a', { class: 'btn' + (q.due.length ? '' : ' sec'), href: '#/train/review' }, q.due.length ? `Review ${q.due.length} due line${q.due.length === 1 ? '' : 's'}` : 'Nothing due — review anyway'),
       q.fresh.length ? h('a', { class: 'btn sec', href: `#/train/${q.fresh[0].l.id}/${q.fresh[0].s}` }, 'Learn a new line') : null,
       h('span', { class: 'small muted' }, 'W / B = drill as White / Black. Green = learned, brown = started, gold ring = due.'))));
-  for (const op of Object.values(data.openings)) {
-    const card = h('div', { class: 'op-card' },
+  const yoursText = y => [y.w.n ? `as White ${y.w.n} (${y.w.w}–${y.w.l})` : '', y.b.n ? `as Black ${y.b.n} (${y.b.w}–${y.b.l})` : ''].filter(Boolean).join(' · ');
+  const ops = Object.values(data.openings);
+  const sections = [['⭐ From your games', 'The openings you meet most in your own chess.com games, most frequent first. Start here.', ops.filter(o => o.featured)],
+    ['More openings', '', ops.filter(o => !o.featured)]];
+  for (const [title, blurb, list] of sections) {
+    if (!list.length) continue;
+    wrap.append(h('h2', { style: { margin: '22px 0 4px' } }, title), blurb ? h('p', { class: 'muted', style: { margin: '0 0 12px' } }, blurb) : null);
+  for (const op of list) {
+    const card = h('div', { class: 'op-card' + (op.featured ? ' featured' : '') },
       h('div', { class: 'row' }, h('h2', { style: { margin: 0 } }, op.name), h('span', { class: 'muted' }, op.movesText), h('span', { class: 'spacer' }),
         h('span', { class: 'pill ' + (op.side === 'w' ? '' : 'b') }, op.side === 'w' ? 'played by White' : 'played by Black'),
         h('a', { class: 'btn sm', href: '#/book/' + op.chapter }, 'Study the chapter')));
+    if (op.yours && op.yours.n) card.append(h('div', { class: 'yours-tag' + (op.featured ? ' featured' : '') }, (op.featured ? '⭐ From your games: ' : 'In your games: ') + `${op.yours.n} games — ` + yoursText(op.yours)));
     const lines = h('div', { class: 'lines' });
     for (const id of op.lines) {
       const l = data.lines[id];
@@ -47,6 +55,7 @@ function hub(main, data) {
     }
     card.append(lines);
     wrap.append(card);
+  }
   }
   main.append(wrap);
 }

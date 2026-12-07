@@ -6,15 +6,23 @@ viewer. 'trap': the line contains a deliberate mistake by one side, which the pr
 import re
 
 OPENINGS = [
-    dict(id='ruy', name='Ruy Lopez', side='w', moves='1. e4 e5 2. Nf3 Nc6 3. Bb5', wp='Ruy Lopez'),
-    dict(id='italian', name='Italian Game', side='w', moves='1. e4 e5 2. Nf3 Nc6 3. Bc4', wp='Italian Game'),
-    dict(id='scotch', name='Scotch Game', side='w', moves='1. e4 e5 2. Nf3 Nc6 3. d4', wp='Scotch Game'),
-    dict(id='vienna', name='Vienna Game', side='w', moves='1. e4 e5 2. Nc3', wp='Vienna Game'),
-    dict(id='kings-gambit', name="King's Gambit", side='w', moves='1. e4 e5 2. f4', wp="King's Gambit"),
-    dict(id='queens-gambit', name="Queen's Gambit", side='w', moves='1. d4 d5 2. c4', wp="Queen's Gambit"),
-    dict(id='london', name='London System', side='w', moves='1. d4 d5 2. Bf4', wp='London System'),
-    dict(id='caro-kann', name='Caro–Kann Defence', side='b', moves='1. e4 c6', wp='Caro–Kann Defence'),
-    dict(id='scandinavian', name='Scandinavian Defence', side='b', moves='1. e4 d5', wp='Scandinavian Defense'),
+    dict(id='ruy', name='Ruy Lopez', side='w', moves='1. e4 e5 2. Nf3 Nc6 3. Bb5', wp='Ruy Lopez', games=['e4 e5 Nf3 Nc6 Bb5']),
+    dict(id='italian', name='Italian Game', side='w', moves='1. e4 e5 2. Nf3 Nc6 3. Bc4', wp='Italian Game', games=['e4 e5 Nf3 Nc6 Bc4']),
+    dict(id='scotch', name='Scotch Game', side='w', moves='1. e4 e5 2. Nf3 Nc6 3. d4', wp='Scotch Game', games=['e4 e5 Nf3 Nc6 d4']),
+    dict(id='vienna', name='Vienna Game', side='w', moves='1. e4 e5 2. Nc3', wp='Vienna Game', games=['e4 e5 Nc3']),
+    dict(id='kings-gambit', name="King's Gambit", side='w', moves='1. e4 e5 2. f4', wp="King's Gambit", games=['e4 e5 f4']),
+    dict(id='queens-gambit', name="Queen's Gambit", side='w', moves='1. d4 d5 2. c4', wp="Queen's Gambit", games=['d4 d5 c4']),
+    dict(id='london', name='London System', side='w', moves='1. d4 d5 2. Bf4', wp='London System', games=['d4 * Bf4', 'd4 * Nf3 * Bf4']),
+    dict(id='caro-kann', name='Caro–Kann Defence', side='b', moves='1. e4 c6', wp='Caro–Kann Defence', games=['e4 c6']),
+    dict(id='scandinavian', name='Scandinavian Defence', side='b', moves='1. e4 d5', wp='Scandinavian Defense', games=['e4 d5']),
+    dict(id='four-knights', name='Four Knights Game', side='w', moves='1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6', wp='Four Knights Game',
+         games=['e4 e5 Nf3 Nc6 Nc3', 'e4 e5 Nc3 Nc6 Nf3', 'e4 e5 Nc3 Nf6 Nf3']),
+    dict(id='early-queen', name='Early queen attacks (Scholar\'s Mate tries)', side='w', moves='1. e4 e5 2. Qh5', wp="Scholar's mate",
+         games=['e4 e5 Qh5', 'e4 e5 Qf3', 'e4 e5 Bc4 * Qh5', 'e4 e5 Bc4 * Qf3']),
+    dict(id='reti', name='1.Nf3 (Réti and Zukertort)', side='w', moves='1. Nf3', wp='Réti Opening', games=['Nf3']),
+    dict(id='pirc', name='Pirc and Modern Defence', side='b', moves='1. e4 d6', wp='Pirc Defence', games=['e4 d6', 'e4 g6']),
+    dict(id='kings-indian', name="King's Indian Defence", side='b', moves='1. d4 Nf6 2. c4 g6', wp="King's Indian Defence",
+         games=['d4 Nf6 c4 g6', 'd4 Nf6 Nf3 g6', 'd4 Nf6 Bf4 g6', 'd4 g6']),
 ]
 
 LINES = [
@@ -161,6 +169,75 @@ LINES = [
          moves='1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. f3 Bf5 5. Bb5+ Nbd7 6. c4 a6 7. Bxd7+ Qxd7'),
     dict(id='scandi-nc3', opening='scandinavian', name='When White avoids it: 2.Nc3 d4',
          moves='1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. Ng3 Be6 5. Nf3 f6 6. Bb5+ c6 7. Be2 Qd7 8. d3 c5'),
+    # ---------------------------------------------------------------- Italian: Traxler Counterattack
+    dict(id='traxler-kg1', opening='italian', name='Traxler Counterattack (4…Bc5): 5.Nxf7 Bxf2+ 6.Kxf2 Nxe4+ 7.Kg1',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Nxf7 Bxf2+ 6. Kxf2 Nxe4+ 7. Kg1 Qh4 8. g3 Nxg3 9. hxg3 Qxg3+ 10. Kf1 Rf8 11. Nc3 d5'),
+    dict(id='traxler-ke3', opening='italian', name='Traxler Counterattack: 7.Ke3 Qh4',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Nxf7 Bxf2+ 6. Kxf2 Nxe4+ 7. Ke3 Qh4 8. g3 Nxg3 9. hxg3 Qd4+ 10. Kf3 O-O 11. Rh4 e4+'),
+    dict(id='traxler-ke2', opening='italian', name='Traxler Counterattack: the trap 7.Ke2?', trap=True, victim='w',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Nxf7 Bxf2+ 6. Kxf2 Nxe4+ 7. Ke2 Nd4+ 8. Ke3 Qh4 9. Nxe5 Nf5+ 10. Ke2 Qf2+ 11. Kd3 Qd4+'),
+    dict(id='traxler-kf1', opening='italian', name='Traxler Counterattack: 6.Kf1, declining the bishop',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Nxf7 Bxf2+ 6. Kf1 Qe7 7. Nxh8 d5 8. exd5 Nd4 9. d6 Qxd6 10. Nf7 Qc5 11. d3 e4'),
+    dict(id='traxler-bxf7', opening='italian', name='Traxler Counterattack: 5.Bxf7+',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8 7. O-O d6 8. Nf3 Bg4'),
+
+    # ---------------------------------------------------------------- Four Knights Game
+    dict(id='fk-spanish', opening='four-knights', name='Spanish Four Knights (4.Bb5)',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 5. O-O O-O 6. d3 d6 7. Bg5 Bxc3 8. bxc3 Qe7'),
+    dict(id='fk-rubinstein', opening='four-knights', name='Rubinstein Defence (4.Bb5 Nd4)',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Nd4 5. Nxd4 exd4 6. e5 dxc3 7. exf6 Qxf6 8. dxc3 Qe5+ 9. Qe2 Qxe2+ 10. Bxe2'),
+    dict(id='fk-scotch', opening='four-knights', name='Scotch Four Knights (4.d4)',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 cxd5 9. O-O O-O 10. Bg5 c6'),
+    dict(id='fk-italian', opening='four-knights', name='Italian Four Knights (4.Bc4) and the fork trick',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 Nxe4 5. Nxe4 d5 6. Bd3 dxe4 7. Bxe4 Bd6 8. d4 exd4 9. Bxc6+ bxc6 10. Qxd4 O-O'),
+    dict(id='fk-glek', opening='four-knights', name='Glek System (4.g3)',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. g3 d5 5. exd5 Nxd5 6. Bg2 Nxc3 7. bxc3 Bd6 8. O-O O-O'),
+    dict(id='fk-halloween', opening='four-knights', name='Halloween Gambit (4.Nxe5?!)', trap=True, victim='w',
+         moves='1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Nxe5 Nxe5 5. d4 Ng6 6. e5 Ng8 7. Bc4 d5 8. Bxd5 N8e7'),
+
+    # ---------------------------------------------------------------- Early queen attacks
+    dict(id='eq-qh5-g6', opening='early-queen', name='2.Qh5 Nc6 3.Bc4 g6 — the main defence',
+         moves='1. e4 e5 2. Qh5 Nc6 3. Bc4 g6 4. Qf3 Nf6 5. Ne2 Bg7 6. Nbc3 d6 7. d3 Nb4'),
+    dict(id='eq-qh5-qe7', opening='early-queen', name='2.Qh5 Nc6 3.Bc4 Qe7 — the solid defence',
+         moves='1. e4 e5 2. Qh5 Nc6 3. Bc4 Qe7 4. Nc3 Nf6 5. Qd1 Nd4 6. d3 c6'),
+    dict(id='eq-punish', opening='early-queen', name='When White overreaches: 5.g4? Nd4', trap=True, victim='w',
+         moves='1. e4 e5 2. Qh5 Nc6 3. Bc4 g6 4. Qf3 Nf6 5. g4 Nd4 6. Qd1 d5 7. Be2 dxe4'),
+    dict(id='eq-qf3', opening='early-queen', name='2.Bc4 and 3.Qf3',
+         moves='1. e4 e5 2. Bc4 Nc6 3. Qf3 Nf6 4. Ne2 Na5 5. d3 c6 6. Nbc3 b5'),
+    dict(id='eq-scholars', opening='early-queen', name="Scholar's Mate — the move not to play", trap=True, victim='b',
+         moves="1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7#", vars=[(5, '3... g6 4. Qf3 Nf6')]),
+
+    # ---------------------------------------------------------------- 1.Nf3
+    dict(id='reti-kia', opening='reti', name="1…d5 2.g3 — the King's Indian Attack set-up",
+         moves='1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. O-O Bg4 5. d3 Nbd7 6. h3 Bh5'),
+    dict(id='reti-c4', opening='reti', name='1…d5 2.c4 — the Réti proper',
+         moves='1. Nf3 d5 2. c4 e6 3. g3 Nf6 4. Bg2 Be7 5. O-O O-O 6. d4 dxc4'),
+    dict(id='reti-nc6', opening='reti', name='1…Nc6 2.d4 d5 3.c4 — your usual reply',
+         moves='1. Nf3 Nc6 2. d4 d5 3. c4 Bg4 4. cxd5 Bxf3 5. gxf3 Qxd5 6. e3 e6'),
+
+    # ---------------------------------------------------------------- Pirc and Modern
+    dict(id='pirc-classical', opening='pirc', name='Classical (4.Nf3 and Be2)',
+         moves='1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O c6 7. a4'),
+    dict(id='pirc-austrian', opening='pirc', name='Austrian Attack (4.f4)',
+         moves='1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O 6. Bd3 Na6 7. O-O c5 8. d5'),
+    dict(id='pirc-150', opening='pirc', name='150 Attack (4.Be3 and Qd2)',
+         moves='1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 Bg7 5. Qd2 c6 6. f3 b5 7. g4 h5'),
+    dict(id='modern', opening='pirc', name='Modern Defence (1…g6)',
+         moves='1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 Nd7 6. f4 b5 7. Be2 Bb7'),
+    dict(id='pirc-lion', opening='pirc', name='Pirc with …e5 (the Lion)',
+         moves='1. e4 d6 2. d4 Nf6 3. Nc3 e5 4. Nf3 Nbd7 5. Bc4 Be7 6. O-O O-O 7. Re1 c6 8. a4'),
+
+    # ---------------------------------------------------------------- King's Indian Defence
+    dict(id='kid-classical', opening='kings-indian', name='Classical (5.Nf3, 6.Be2) — the main line',
+         moves='1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. Nd3 f5'),
+    dict(id='kid-samisch', opening='kings-indian', name='Sämisch (5.f3)',
+         moves='1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. d5 c6 8. Qd2 cxd5 9. cxd5 a6'),
+    dict(id='kid-four-pawns', opening='kings-indian', name='Four Pawns Attack (5.f4)',
+         moves='1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 7. d5 e6 8. Be2 exd5 9. cxd5 Bg4'),
+    dict(id='kid-averbakh', opening='kings-indian', name='Averbakh (5.Be2 and 6.Bg5)',
+         moves='1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 c5 7. d5 e6 8. Qd2 exd5 9. exd5'),
+    dict(id='kid-fianchetto', opening='kings-indian', name='Fianchetto (3.Nf3 and 4.g3)',
+         moves='1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nbd7 7. Nc3 e5 8. e4'),
 ]
 
 

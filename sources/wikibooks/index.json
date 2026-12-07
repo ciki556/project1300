@@ -2531,5 +2531,322 @@
  "1_e4_1-d5_2_Nc3_2-d4": {
   "exists": false,
   "title": "Chess_Opening_Theory/1._e4/1...d5/2._Nc3/2...d4"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Qh5": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5",
+  "file": "1_e4_1-e5_2_Qh5.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Qh5",
+  "fetched": "2026-12-07"
+ },
+ "1_Nf3": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._Nf3",
+  "file": "1_Nf3.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._Nf3",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-d6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...d6",
+  "file": "1_e4_1-d6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...d6",
+  "fetched": "2026-12-07"
+ },
+ "1_d4_1-Nf6_2_c4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._d4/1...Nf6/2._c4",
+  "file": "1_d4_1-Nf6_2_c4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...Nf6/2._c4",
+  "fetched": "2026-12-07"
+ },
+ "1_d4_1-Nf6_2_c4_2-g6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._d4/1...Nf6/2._c4/2...g6",
+  "file": "1_d4_1-Nf6_2_c4_2-g6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...Nf6/2._c4/2...g6",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Nxf7": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Nxf7",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Nxf7.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Nxf7",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Nxf7_5-Bxf2ch": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Nxf7/5...Bxf2",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Nxf7_5-Bxf2ch.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Nxf7/5...Bxf2",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Nxf7_5-Bxf2ch_6_Kxf2": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Nxf7/5...Bxf2+/6._Kxf2"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Nxf7_5-Bxf2ch_6_Kf1": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Nxf7/5...Bxf2+/6._Kf1"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Bxf7ch": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Bxf7",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Bxf7ch.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Bxf7",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Bc4_3-Nf6_4_Ng5_4-Bc5_5_Bxf7ch_5-Ke7": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Nf6/4._Ng5/4...Bc5/5._Bxf7+/5...Ke7"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bb5": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bb5",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bb5.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bb5",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bb5_4-Bb4": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bb5/4...Bb4"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bb5_4-Nd4": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bb5/4...Nd4"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_d4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._d4",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_d4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._d4",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_d4_4-exd4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._d4/4...exd4",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_d4_4-exd4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._d4/4...exd4",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_d4_4-exd4_5_Nxd4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._d4/4...exd4/5._Nxd4",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_d4_4-exd4_5_Nxd4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._d4/4...exd4/5._Nxd4",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_d4_4-exd4_5_Nxd4_5-Bb4": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._d4/4...exd4/5._Nxd4/5...Bb4"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bc4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bc4",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bc4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bc4",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bc4_4-Nxe4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bc4/4...Nxe4",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bc4_4-Nxe4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bc4/4...Nxe4",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Bc4_4-Nxe4_5_Nxe4": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Bc4/4...Nxe4/5._Nxe4"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_g3": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._g3",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_g3.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._g3",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_g3_4-d5": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._g3/4...d5"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Nxe5": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Nxe5",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Nxe5.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Nxe5",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Nxe5_4-Nxe5": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Nxe5/4...Nxe5",
+  "file": "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Nxe5_4-Nxe5.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Nxe5/4...Nxe5",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Nf3_2-Nc6_3_Nc3_3-Nf6_4_Nxe5_4-Nxe5_5_d4": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Nc3/3...Nf6/4._Nxe5/4...Nxe5/5._d4"
+ },
+ "1_e4_1-e5_2_Qh5_2-Nc6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6",
+  "file": "1_e4_1-e5_2_Qh5_2-Nc6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4",
+  "file": "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-g6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...g6",
+  "file": "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-g6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...g6",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-g6_4_Qf3": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...g6/4._Qf3",
+  "file": "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-g6_4_Qf3.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...g6/4._Qf3",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-g6_4_Qf3_4-Nf6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...g6/4._Qf3/4...Nf6",
+  "file": "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-g6_4_Qf3_4-Nf6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...g6/4._Qf3/4...Nf6",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-g6_4_Qf3_4-Nf6_5_Ne2": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...g6/4._Qf3/4...Nf6/5._Ne2"
+ },
+ "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-Qe7": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...Qe7"
+ },
+ "1_e4_1-e5_2_Qh5_2-Nc6_3_Bc4_3-g6_4_Qf3_4-Nf6_5_g4": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Qh5/2...Nc6/3._Bc4/3...g6/4._Qf3/4...Nf6/5._g4"
+ },
+ "1_e4_1-e5_2_Bc4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Bc4",
+  "file": "1_e4_1-e5_2_Bc4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Bc4",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Bc4_2-Nc6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Bc4/2...Nc6",
+  "file": "1_e4_1-e5_2_Bc4_2-Nc6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Bc4/2...Nc6",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-e5_2_Bc4_2-Nc6_3_Qf3": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Bc4/2...Nc6/3._Qf3"
+ },
+ "1_e4_1-e5_2_Bc4_2-Nc6_3_Qh5": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._e4/1...e5/2._Bc4/2...Nc6/3._Qh5"
+ },
+ "1_Nf3_1-d5": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._Nf3/1...d5",
+  "file": "1_Nf3_1-d5.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._Nf3/1...d5",
+  "fetched": "2026-12-07"
+ },
+ "1_Nf3_1-d5_2_g3": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._Nf3/1...d5/2._g3",
+  "file": "1_Nf3_1-d5_2_g3.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._Nf3/1...d5/2._g3",
+  "fetched": "2026-12-07"
+ },
+ "1_Nf3_1-d5_2_g3_2-Nf6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._Nf3/1...Nf6/2._g3/2...d5",
+  "file": "1_Nf3_1-d5_2_g3_2-Nf6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._Nf3/1...Nf6/2._g3/2...d5",
+  "fetched": "2026-12-07"
+ },
+ "1_Nf3_1-d5_2_g3_2-Nf6_3_Bg2": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._Nf3/1...d5/2._g3/2...Nf6/3._Bg2"
+ },
+ "1_Nf3_1-d5_2_c4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._Nf3/1...d5/2._c4",
+  "file": "1_Nf3_1-d5_2_c4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._Nf3/1...d5/2._c4",
+  "fetched": "2026-12-07"
+ },
+ "1_Nf3_1-d5_2_c4_2-e6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._c4/1...e6/2._Nf3/2...d5",
+  "file": "1_Nf3_1-d5_2_c4_2-e6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._c4/1...e6/2._Nf3/2...d5",
+  "fetched": "2026-12-07"
+ },
+ "1_Nf3_1-d5_2_c4_2-e6_3_g3": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._Nf3/1...d5/2._c4/2...e6/3._g3"
+ },
+ "1_Nf3_1-Nc6": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._Nf3/1...Nc6"
+ },
+ "1_Nf3_1-Nc6_2_d4": {
+  "exists": false,
+  "title": "Chess_Opening_Theory/1._Nf3/1...Nc6/2._d4"
+ },
+ "1_e4_1-d6_2_d4": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...d6/2._d4",
+  "file": "1_e4_1-d6_2_d4.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...d6/2._d4",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-d6_2_d4_2-Nf6": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...d6/2._d4/2...Nf6",
+  "file": "1_e4_1-d6_2_d4_2-Nf6.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...d6/2._d4/2...Nf6",
+  "fetched": "2026-12-07"
+ },
+ "1_e4_1-d6_2_d4_2-Nf6_3_Nc3": {
+  "exists": true,
+  "title": "Chess_Opening_Theory/1._e4/1...d6/2._d4/2...Nf6/3._Nc3",
+  "file": "1_e4_1-d6_2_d4_2-Nf6_3_Nc3.txt",
+  "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...d6/2._d4/2...Nf6/3._Nc3",
+  "fetched": "2026-12-07"
  }
 }

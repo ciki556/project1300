@@ -136,6 +136,22 @@ OPS = dict(
 )
 B_ = [r for r in rows if not r['white']]
 last = max(rows, key=lambda r: r['end']) if rows else None
+# your record in each opening of the Openings part (patterns in content/c80_lines.py; '*' = any move)
+sys.path.insert(0, os.path.join(ROOT, 'content'))
+from c80_lines import OPENINGS as _OPS  # noqa: E402
+
+
+def _match(r, pat):
+    toks = pat.split()
+    return len(r['sans']) >= len(toks) and all(t == '*' or t == s for t, s in zip(toks, r['sans']))
+
+
+BY_OPENING = {}
+for _o in _OPS:
+    hit = [r for r in rows if any(_match(r, p) for p in _o.get('games', []))]
+    BY_OPENING[_o['id']] = dict(w=rec([r for r in hit if r['white']]), b=rec([r for r in hit if not r['white']]),
+                                d=sum(r['res'] == 'draw' for r in hit), n=len(hit))
+
 profile = dict(
     user=USER,
     asOf=datetime.date.today().isoformat(),
@@ -153,6 +169,7 @@ profile = dict(
         endgameL=sum(r['endgame'] and r['res'] == 'loss' for r in rapid), endgameD=sum(r['endgame'] and r['res'] == 'draw' for r in rapid),
     ),
     openings=OPS,
+    byOpening=BY_OPENING,
     asWhite=dict(n=len(W_), replies=first(W_, 2), lines=first(W_, 4, 8), families=table(W_)),
     asBlack=dict(n=len(B_), firstMoves=first(B_, 1), lines=first(B_, 5, 10), families=table(B_)),
 )

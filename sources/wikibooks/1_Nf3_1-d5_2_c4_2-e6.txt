@@ -1,0 +1,21 @@
+= English Opening =
+
+===2...d5===
+
+==Theory table==
+
+.
+
+1.c4 e6 2.Nf3 d5
+
+3 4
+
+g3Nf6 Bg2Be7 =
+
+d4Nf6 Nc3c6 =
+
+b3Nf6 Bb2c5 =
+
+==References==
+
+fi:Shakkiaapinen/Peli/1. c4/1...e6/2. Nf3/2...d5

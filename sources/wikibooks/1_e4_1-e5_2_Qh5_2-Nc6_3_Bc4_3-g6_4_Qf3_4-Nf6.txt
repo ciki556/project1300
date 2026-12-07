@@ -1,0 +1,11 @@
+== Parham Attack ==
+
+=== 4...Nf6 ===
+
+Black blocks the attack from the queen. Although the black knight is "pinned" to the pawn (If it were to move, white would play Qxf7#), Black has been handed the moves ...Bg7 and ...O-O on a platter. Another idea is if White doesn't defend d4, instead playing 5. Nc3?, (which is also a common response between low rating players) Black has 5...Nd4! 6. Qd1 Bg7.
+
+== Theory table ==
+
+== References ==
+
+== External links ==

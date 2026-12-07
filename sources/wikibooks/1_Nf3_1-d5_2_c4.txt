@@ -1,0 +1,29 @@
+== 2. c4 · Réti opening ==
+
+White's position is a Swiss Army knife: without having committed a centre pawn, White can choose between different setups depending on the scenario. They can play in true hypermodern fashion, fianchettoing both bishops and maximising piece play. Additionally, setups with a queenside fianchetto, e3, Nc3, Qc2 are possible to fight for the dark squares, sometimes even with Rg1 and g4 thrown in for wild attacks. Finally, White still retains the option of d2-d4, transposing back into a 1. d4 opening.
+
+White has struck in the centre with 2. c4, putting immediate pressure. Although the d5 pawn is defended, if Black leaves the pawn there, e.g. 2...Nf6?!, then White eliminates a centre pawn and scores tempo on the black queen for a nice game, 3. cxd5 Qxd5 4. Nc3 . Thus, Black usually responds to this threat.
+
+=== Defend the pawn ===
+
+/2...c6/ or /2...e6/, defending the pawn with another pawn, lead to structures resembling the Queen's gambit declined or Slav defence respectively, and can transpose into either of them if White chooses to do so. However, White can deviate with 3. g3, leading the positions that resemble the Catalan opening, 3. b3 or 3. e3
+
+=== Advance the pawn ===
+
+/2...d5/, the advance variation, takes space and is the most testing try against the Reti. The pawn on d4 restricts White's development and leads to positioning resembling a Benoni with colours reserved. From here, White usually takes space on the queen's side with b4 and challenges the pawn with e3, while Black tries to hold onto the pawn with ...Nc6 and ...c5.
+
+A main line in this variation is known as the reversed Blumenfeld gambit (similar to the Blumenfeld countergambit played as Black), going 3. e3 c5 4. b4 dxe3 5. fxe3 cxb4 6. d4, where Black is up a pawn, but it's a weak pawn on b4, and White has central control and development to compensate for that. White is generally considered to get enough compensation for the pawn in this line and gets a ~52% score from it.
+
+White can also choose to avoid this line and go for 3. g3, which leads to positions resembling the Modern Benoni, where White aims to heavily pressure the kingside.
+
+=== Capture the pawn ===
+
+In a sense, White has offered a gambit because Black can just take the c-pawn, 2...dxc4, the so-called Réti accepted. This isn't considered the best, but theory and practice has shown that Black does just fine. Black cannot hold on to the pawn and shouldn't try. The main continuation is 3. e3 Nf6 4. Bxc4 e6. If White chooses to play d4, the game may transpose into the queen's gambit accepted, which is usually fine for both sides, e.g. after e.g. 5. O-O c5 6. d4 Nf6.
+
+== Theory table ==
+
+== References ==
+
+=== See also ===
+
+Flank Openings, Bruno Carlier, Trends publications, 1990. No ISBN Winning With The Reti Opening, Ken Smith John Hall, Chess Digest Inc., 1993,

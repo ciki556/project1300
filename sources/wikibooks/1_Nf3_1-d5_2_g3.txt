@@ -1,0 +1,29 @@
+__NOTOC__
+
+== 2. g3 - King's Indian Attack ==
+
+White is most likely aiming to establish a King's Indian Attack. The idea is very similar to that of the King's Indian Defence as played by Black. The extra tempo enables White to take a more aggressive approach to the system.
+
+== Theory table ==
+
+.
+
+1. Nf3 d5 2. g3
+
+2 3 4 5 6
+
+g3Nf6 Bg2c6 O-OBg4 d3Nbd7 Nbd2e5 =
+
+...c5 Bg2Nc6 O-Oe6 d3Bd6 e4Nge7 =
+
+...c6 Bg2Bg4 O-ONd7 d3e6 Nbd2Bd6 =
+
+...g6 Bg2Bg7 O-ONf6 d3O-O Nbd2Nc6 =
+
+...Bg4 Bg2Nd7 c4c6 cxd5cxd5 Nc3Ngf6 =
+
+...Nc6 Bg2e5 d3Nf6 O-OBe7 Bg5Be6 =
+
+== References ==
+
+Flank Openings (1990), Bruno Carlier, Trends Publications.

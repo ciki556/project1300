@@ -1,0 +1,29 @@
+= Bishop's Opening =
+
+===2...Nc6===
+
+Black's Queen's Knight defends the e5-pawn and can be a possible threat to move to a5 attacking the White Bishop.
+
+==Theory table==
+
+.
+
+1. e4 e5 2.Bc4 Nc6
+
+3 4 5 6
+
+Italian Game Nf3
+
+See 2.Nf3 Nc6 3.Bc4
+
+Vienna Game Nc3Nf6 d3Na5 Nge2Nxc4 dxc4Bc5 =
+
+Giuoco Pianissimo d3Nf6 Nf3Bc5 c3a6 Bb3d6 =
+
+Parham Attack Qh5g6 Qf3Nf6 Ne2Bg7
+
+=
+
+==References==
+
+fi:Shakki/r1bqkbnr;pppp1ppp;2n5;4p3;2B1P3;8;PPPP1PPP;RNBQK1NR w KQkq
