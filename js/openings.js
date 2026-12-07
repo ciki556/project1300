@@ -167,14 +167,13 @@ export function lineBlock(container, line, data, opts = {}) {
       drills.append(h('a', { class: 'btn sm', href: `#/train/${line.id}/${s}` }, `Practise as ${sideName(s)} ▶`));
     }
 
-    panel.append(card,
-      h('div', { class: 'controls' },
+    board.root.parentElement.append(h('div', { class: 'controls', style: { marginTop: '10px' } },
         h('button', { class: 'btn sec sm', onclick: () => go(start) }, '⏮'),
         h('button', { class: 'btn sec sm', onclick: prev }, '◀ Back'),
         h('button', { class: 'btn sm', onclick: next }, 'Next ▶'),
         h('button', { class: 'btn sec sm', onclick: () => go(main.at(-1)) }, '⏭'),
-        h('button', { class: 'btn sec sm', onclick: () => board.flip() }, '⇅')),
-      movesEl, progressRow, drills);
+        h('button', { class: 'btn sec sm', onclick: () => board.flip() }, '⇅')));
+    panel.append(card, movesEl, progressRow, drills);
     root.append(side);
     side.tabIndex = 0;
     side.style.outline = 'none';
