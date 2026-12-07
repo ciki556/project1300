@@ -1,0 +1,7 @@
+==King's Indian Defence: Orthodox Variation, 6...e5==
+
+This thematic advance 6...e5 from Black attacks the center and gains space. Now White has four options here. 7. O-O is the main move, simply developing and keeping options open. Black’s main response to this is 7...Nc6, luring White to lock the center with 8. d5. After this, we reach the Mar del Plata variation with 8...Ne7, where Black attempts to launch a massive pawn storm starting with ...f7-f5 and checkmate White. White will have to defend precisely here, but will be likely winning if Black runs out of steam. 7. d5, the Petrosian variation immediately locks the center. This also takes away the c6 square for the b8 knight, meaning Black will have to switch their plan here. 7. Be3, the Gilgoric variation simply develops the bishop. However, if Black charges on with a pawn storm like they do in the mainline, White gets an improved version of the Mar del Plata variation where the dark-squared bishop is already developed. If you want a more simple game, then 7. dxe5, the Exchange variation, is the way to do that. White must be wary of taking the e5 pawn too early, but other than that they should not have issues. Of course, this does not put any pressure on Black.
+
+== Theory Table ==
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5

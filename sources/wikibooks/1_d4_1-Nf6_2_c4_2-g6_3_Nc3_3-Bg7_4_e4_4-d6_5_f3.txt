@@ -1,0 +1,21 @@
+== 5. f3 · Sämisch variation ==
+
+The Sämisch variation is one of the major alternatives to the king's Indian main line. 5. f3 bolsters the e4 pawn. This solidifies White's position and makes it a tough nut for Black to crack. Black would prefer for White to overextend in the centre. The drawback is that White's king's side development is impeded because the king's knight cannot go to its usual square, f3. Secondly, the g1-a7 diagonal is open and on a direct line to white's king, should white castle short.
+
+This is the only major system in the king's Indian where White may castle long (White has a standard mode of attack against king's side fianchettos seen in many different openings: f3, Be3, Qd2, O-O-O, h4, h5 etc.), although White has yet to commit to that in many modern variations they castle short.
+
+Black doesn't have much to think about yet: 5...O-O is the priority and main move, and Black is ready to exploit their lead in development by breaking the centre. Alternative fifth moves usually transpose in the next couple of turns.
+
+=== History ===
+
+Friedrich Sämisch (1896―1975) was a German grandmaster. His name, and the name of the line, is sometimes rendered Saemisch. Sämisch introduced the line in 1925.
+
+In the 20th century, the Sämisch became a major battleground at the highest levels of chess. Mikhail Botvinnik employed it in the World Chess Championships in 1960 and 1961 against Mikhail Tal. It was employed by Anatoly Karpov against Garry Kasparov in World Chess Championship 1990.
+
+The Sämisch has fallen in popularity in favour of the more natural-looking 5. Nf3, but it's still sometimes seen in grandmaster play. Today it is about half as popular as the fianchetto variation and as quarter as popular as the main line.
+
+==Theory table==
+
+==References==
+
+=== See also ===

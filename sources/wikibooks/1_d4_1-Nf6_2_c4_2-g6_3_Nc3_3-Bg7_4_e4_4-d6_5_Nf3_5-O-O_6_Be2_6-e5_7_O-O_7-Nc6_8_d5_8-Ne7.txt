@@ -1,0 +1,23 @@
+==King’s Indian Defense, Mar del Plata variation==
+
+8...Ne7
+
+We have reached the Mar del Plata variation, the quintessential line of the King’s Indian Defense.
+
+The center is locked for the moment. Black’s plan is to launch a furious kingside assault aimed to crash through White's kingside and have a chat with the white king. This is achieved with the help of a pawn storm starting with ...f5. Black would also try to hold together their queenside to slow down White’s potential counterattacks and hope their attack lands faster.
+
+In contrast, White’s plans are to combine a queenside counterattack with smart manoeuvring and defense on the kingside. White has to be very precise here, but if they manage to survive Black’s attack, White’s space advantage in the center and queenside, and material advantage given Black will likely have to sacrifice material to keep their kingside initiative going, will give them the edge.
+
+===Black’s attacking setup===
+
+Black usually plays ...Nd7, ...Ne8 or ...Nh5 depending on the situation. This frees up the pawn break with ...f7-f5, kickstarting the kingside attack. Black can continue this pawn storm with ...f5-f4 (usually in response to f2-f3 by White), ...g6-g5 and ...h7-h5.
+
+Especially if White manages to play cxd6, the c7 and d6 squares are major vulnerabilities in Black’s position, and can be exploited with Nb5. Thus, Black reorganises their pieces on the kingside to deal with this, while simultaneously helping their kingside effort. Firstly, Black routes the e7 knight to g6, where it supports the kingside attack, can route to e8 to defend c7 and d6 if needed, and clears the 7th rank. Next, Black plays Gilgoric’s famous rook lift, ...Rf7. This not only helps defend c7, but also frees up f8 for the next maneuver, ...Bf8, adding a defending to d6. Black may also want to route their other knight back to f6, helping the kingside attack, and frees up the c8 bishop.
+
+It may not be obvious to you, but Black’s light-squared bishop standing there undeveloped on c8 is a crucial part of Black's kingside attack. If the time is right, this bishop could sacrifice itself on g4 or h3 to burst open White's kingside.
+
+===White’s setups===
+
+White has 3 main setups in the Mar del Plata variation. 9. Ne1, the Classical System used to be White’s main line in the Mar del Plata variation. Given that the knight on f3 won’t do much and can even be a target for attack, White reroutes the knight to d3. This also allows White to play f2-f3, shoring up White’s kingside pawn chain. By freeing the f2 square, it allows White to develop the bishop to e3 and retreat it to f2 upon being attacked by ...f5-f4. The bishop on the g1-a7 diagonal has nice future prospects, due to this diagonal being free of pawns. 9. b4, is the fearsome Bayonet Attack. Instead of trying to weather Black’s kingside storm, White launches a fierce counterattack on the queenside, fighting fire with fire. This line is considered to be White’s most challenging variation against the King’s Indian Defense as a whole, gaining this reputation after Kramnik used it with success against Kasparov. Black will need to play very precisely to retain chances here. 9. Nd2, the Modern System is no longer popular after the discovery of the Bayonet Attack, but is still played occasionally. White plans to play b2-b4, c4-c5, then install a monstrous knight on c4.
+
+==References==

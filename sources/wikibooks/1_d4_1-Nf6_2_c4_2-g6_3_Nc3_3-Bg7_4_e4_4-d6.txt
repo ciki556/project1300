@@ -1,0 +1,43 @@
+== 4...d6 ==
+
+The move d6 ensures that White can't kick the Black Knight with e5. It also prepares to play e5 or c5 at some point. White has a variety of sharp choices:
+
+5. Nf3, the classical or orthodox variation, results in a race on opposite sides: White tries to break through on the queenside before Black's forces get to the White king. Having taken the lion's share of the centre, White must now develop their minor pieces and castle. After 5...O-O 6. Be2, Black tries for the 6...e5 pawn break, and how White responds leads to the next major branching point of the theory. 5. Nf3 is by far the most popular line.
+
+5. Be2 is commonly an alternative move order that reaches the main line position after 5...O-O 6. Nf3. However it may also be played with the idea of 6. Bg5, the Averbakh variation, while 5. Bg5 immediately is the accelerated Averbakh variation.
+
+5. f3, the aggressive Sämisch variation, is the chief sideline. White will normally castle queenside (although castling kingside can also occur) and attacks along the h-file. After 5...O-O 6. Be3, Black chooses between the 6...e5 pawn break, as in the classical variation, or 6...c5, the tactical Sämisch gambit.
+
+5. f4, the four pawns attack, is the most megalomaniacal variation. White gains even more space with a fourth pawn on the fourth rank. Black must react quickly to avoid getting crushed by White's centre, but in the long term they can exploit the weak squares the advancing pawns have left behind. This is the most popular sideline at the amateur level.
+
+5. h3 is the quirky Makogonov variation, which stops a knight or bishop from getting into g4 while retaining the option of Nf3.
+
+5. g3, the deferred fianchetto, is the most positional variation. Normally the position is fluid. Black usually exchanges his e-pawn for White's d-pawn, Black tries to play on the queenside dark squares and against e4, while White lines their forces up against d6 and the kingside.
+
+5. Nge2 is the Kramer variation. 5. Nge2 intends Ng3, keeping the option of f3, similar to the Sämisch.
+
+==Theory table==
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6
+
+5 6 7 8
+
+Classical main line Nf3O-O Be2e5 O-ONc6 d5Ne7 +/=
+
+Fianchetto Variation g3O-O Bg2Nbd7 Nf3c6 O-Oe5 +/=
+
+Sämisch Variation f3O-O Be3Nc6 Qd2a6 Nge2Rb8 =
+
+Averbakh Variation Be2O-O Bg5c5 d5e6 Qd2exd5 +/=
+
+Four Pawns Attack f4O-O Nf3c5 d5e6 Be2exd5 =∞
+
+Makogonov variation h3O-O Bg5c5 d5b5 cxb5a6 =∞
+
+==References==
+
+=== See also ===
+
+==External links==
+
+365Chess. 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 chessgames. 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6

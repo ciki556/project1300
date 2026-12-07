@@ -1,0 +1,19 @@
+== 5. Nf3 ==
+
+White develops their knight and seems to have an iron grip on the centre. All their pawns are defended and they have no weaknesses.
+
+5...O-O is the main move. After getting their king to safety, Black is finally ready to strike back at the centre.
+
+Castling is an important preparatory move. If 5...e5? immediately, Black gets the worse of it after 6. dxe5 dxe5 7. Qxd8+ Kxd8 8. Nxe5 Nxe4 9. Nxe4 Bxe5 10. Bg5+ Ke8 .
+
+==Theory table==
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3
+
+5 6 7 8
+
+Nf3O-O Be2e5 O-ONc6 d5Ne7 +/=
+
+==References==
+
+=== See also ===

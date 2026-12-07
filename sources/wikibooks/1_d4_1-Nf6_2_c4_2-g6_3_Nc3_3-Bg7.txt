@@ -1,0 +1,13 @@
+== 3...Bg7 ==
+
+Black completes the fianchetto. Their idea idea is to concede the centre for now, pressure it from afar with the bishop on g7, and plan a pawn break with either ...c5 or ...e5. One of the common plans for Black is to launch a kingside attack with f5, while White will often launch their own attack on the queenside where they have the space advantage.
+
+4. e4 is the main continuation. White now has enough control of e4 to put the pawn there and clamp down on the d5 square. This prevents Black from playing ...d5 and transposing into the Grünfeld defence.
+
+4. Nf3 is a sideline. It may transpose back into the main line king's Indian after 4...O-O 5. e4 d6, but also allows Black to change their mind and play 4...d5 after all, transposing into the three knights variation of the Grünfeld.
+
+== Theory table ==
+
+==References==
+
+=== See also ===

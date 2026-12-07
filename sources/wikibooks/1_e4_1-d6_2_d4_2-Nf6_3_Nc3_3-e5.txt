@@ -1,0 +1,11 @@
+== Modern Philidor Defence: 3...e5 ==
+
+Black has now opted for a classical pawn structure with e5-d6. This is basically an improved version of the classic Philidor, where White has spent a tempo on Nc3 and Black has gotten ...Nf6 in. This defense is rock-solid, though a little on the passive side. It’s also called the Black Lion. Honestly that name never really made sense.
+
+Black plans to play ...Nbd7 next, so one of White’s main options is to play /4. dxe5/ and prevent that, entering the so-called Philidor Endgame, where White aims to exert nagging pressure on e5 and exploit the lack of castling rights by the black monarch to grind out a win.
+
+However, White’s most popular option at master level is the simple developing move /4. Nf3/. Bc4 will usually follow sooner or later, and the f7 square can be quite tender, so Black must be careful. A rarer option is /4. Nge2/, aiming to either start a pawn storm with f3 and g4, or fianchetto the kingside bishop and not obstruct it.
+
+==References==
+
+=== See also ===

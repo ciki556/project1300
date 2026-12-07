@@ -1,0 +1,7 @@
+==King’s Indian Defense, Main Line==
+
+7. 0-0
+
+White simply develops here, keeping the tension in the center, which is the main move. Black’s main move here is 7...Nc6, provoking White into closing the center with d5. Then, the knight is routed to e7 where it can support f5. A sharp game will ensue where Black will try to launch a vicious attack on White's king. 7...Nbd7, the old mainline, 7...Na6, the Glek defense and 7...a5, the Ukrainian Defense all share the idea of meeting d4-d5 by planting a knight on c5, and preventing b4 with ...a5 7...exd4 is a sideline, leading to positions where White has a typical Maroczy bind against a kingside fianchetto.
+
+==References==

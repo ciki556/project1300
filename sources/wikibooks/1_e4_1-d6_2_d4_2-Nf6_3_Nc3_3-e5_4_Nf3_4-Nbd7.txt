@@ -1,0 +1,23 @@
+== Modern Philidor Defence: 4...Nbd7 ==
+
+We have reached the main line of the Modern Philidor/Black Lion. White may have more space, but Black’s position is an ironclad fortress, mitigating some of that space advantage. But even the strongest fortifications have weak points, in this case the f7 square. White can either starve the fortress, slowly manoeuvring and methodically preparing a kingside attack, or less commonly go for a direct (but still slow) assault on the walls with the g-pawn or open g-file.
+
+=== Black’s strategy ===
+
+Black’s position is very solid, but the lack of space can be an issue. f7 can also be quite weak. Black’s main goal is to play for the ...b5-break. Black will castle, then play moves like ...c6, ...Qc7 and ...a6, preparing b5.
+
+=== White’s strategy and 5th moves ===
+
+White as mentioned earlier has two approaches, either playing for a direct kingside assault or a slow manoeuvring game. In both cases, a2-a4 is a good move to include, helping make it harder for Black to achieve their dream ...b5 break
+
+These are the aggressive approaches:
+
+/5. Rg1/: White aims to push their g-pawn to lead the charge for the kingside assault. /5. g4/: The Shirov Gambit. White sacrifices the g-pawn to open up the g-file, and aim to use it for their kingside attack. White shouldn’t rush though. /5. h3/: This aims for a future g2-g4, expanding on the kingside.
+
+White’s other approaches: /5. Bc4/: The main move. White develops the bishop to c4, eyeing the tender f7 square. /5. a4/: A flexible move here, given White would want to play a2-a4 anyway, there’s no harm in doing it now. It can transpose but has independent value with 6. a5 grabbing even more space.
+
+/5. dxe5/ and /5. d5/ are popular in online amateur games, but are not particular testing.
+
+==References==
+
+=== See also ===

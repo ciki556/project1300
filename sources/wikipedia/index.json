@@ -519,9 +519,9 @@
  },
  "Four_Knights_Game": {
   "title": "Four Knights Game",
-  "revid": null,
-  "timestamp": "2026-11-30T06:51:19Z",
-  "url": "https://en.wikipedia.org/w/index.php?title=Four_Knights_Game",
+  "revid": 1382024906,
+  "timestamp": "2026-12-07T04:23:17Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=Four_Knights_Game&oldid=1382024906",
   "chars": 15943
  },
  "Ruy_Lopez": {
@@ -824,5 +824,19 @@
   "timestamp": "2026-12-04T06:25:00Z",
   "url": "https://en.wikipedia.org/w/index.php?title=Check_%28chess%29&oldid=1389365535",
   "chars": 8724
+ },
+ "R_ti_Opening": {
+  "title": "Réti Opening",
+  "revid": 1382019324,
+  "timestamp": "2026-12-07T04:24:01Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=R%C3%A9ti_Opening&oldid=1382019324",
+  "chars": 3881
+ },
+ "King_s_Indian_Defence": {
+  "title": "King's Indian Defence",
+  "revid": 1386910853,
+  "timestamp": "2026-12-07T04:24:04Z",
+  "url": "https://en.wikipedia.org/w/index.php?title=King%27s_Indian_Defence&oldid=1386910853",
+  "chars": 18669
  }
 }

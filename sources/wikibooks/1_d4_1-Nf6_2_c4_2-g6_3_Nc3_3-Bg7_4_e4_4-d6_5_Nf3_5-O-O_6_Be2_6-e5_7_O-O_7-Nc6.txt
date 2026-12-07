@@ -1,0 +1,7 @@
+==King’s Indian Defense, Main Line==
+
+7...Nc6
+
+The main move for Black. This pressures the d4 pawn, so White is forced to play 8. d5. This technically gets a tempo on the knight, but White has now locked the center. Also, the knight can then go to e7 and support the ...f7-f5 pawn break. A sharp game will ensue.
+
+==References==
