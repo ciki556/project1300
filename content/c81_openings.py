@@ -201,8 +201,8 @@ for op in OPENINGS:
     other = 'Black' if op['side'] == 'w' else 'White'
     note(f'How to use this chapter. The {op["name"]} is played by {side_word}. Each line below is something {other} can do against it, '
          f'so every line teaches both jobs: playing the {op["name"]}, and facing it. Step through a line once with ▶, reading what each move does; '
-         f'then press <b>Drill as {side_word}</b> or <b>Drill as {other}</b> and play your side from memory. '
-         f'Lines marked as traps can only be drilled from the side that springs the trap. Progress and reviews are on the <a href="#/openings">Openings</a> page.')
+         f'then press <b>Practise as {side_word}</b> or <b>Practise as {other}</b>: you make every move yourself, and a wrong move shows an arrow to the right one with the reason. '
+         f'Lines marked as traps can only be practised from the side that springs the trap. Progress and reviews are on the <a href="#/openings">Openings</a> page.')
     for idx, L in enumerate(lines, 1):
         seq = tokens(L['moves'])
         an = analysis.get(L['id'])

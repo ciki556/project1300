@@ -17,6 +17,11 @@ export function isDue(lineId, side) {
   const p = progress(lineId, side);
   return !p || !p.due || p.due <= today();
 }
+export function recordRun(lineId, side, mode, mistakes) {
+  if (mode === 'learn') { store.update(key(lineId, side), p => ({ runs: 0, clean: 0, interval: 0, ...(p || {}), learnt: true }), null); touchToday('opening'); return; }
+  record(lineId, side, mistakes);
+  store.update(key(lineId, side), p => ({ ...p, learnt: true }), null);
+}
 function record(lineId, side, mistakes) {
   store.update(key(lineId, side), p => {
     p = p || { runs: 0, clean: 0, interval: 0 };
@@ -159,10 +164,8 @@ export function lineBlock(container, line, data, opts = {}) {
     }
     const drills = h('div', { class: 'controls' });
     for (const s of sidesOk) {
-      drills.append(h('button', { class: 'btn sm', onclick: () => startDrill(s) }, `Drill as ${sideName(s)}`));
+      drills.append(h('a', { class: 'btn sm', href: `#/train/${line.id}/${s}` }, `Practise as ${sideName(s)} ▶`));
     }
-    const endSide = sidesOk.length === 1 ? sidesOk[0] : (data.openings[line.opening]?.side || 'w');
-    drills.append(h('a', { class: 'btn sec sm', href: `#/spar/line/${line.id}/${endSide}` }, 'Play on vs the bot ▶'));
 
     panel.append(card,
       h('div', { class: 'controls' },
@@ -278,8 +281,7 @@ export class LineDrill {
     this.say(this.mistakes === 0 ? `Line complete with no mistakes. Next review in ${p.interval} day${p.interval === 1 ? '' : 's'}.`
       : `Line complete — ${this.mistakes} mistake${this.mistakes === 1 ? '' : 's'}. It will come up again tomorrow; run it now until it is clean.`, this.mistakes ? 'warn' : 'ok');
     this.btns.textContent = '';
-    this.btns.append(h('button', { class: 'btn sm', onclick: () => this.start() }, '⟲ Again'),
-      h('a', { class: 'btn sec sm', href: `#/spar/line/${this.line.id}/${this.side}` }, 'Play on vs the bot ▶'));
+    this.btns.append(h('button', { class: 'btn sm', onclick: () => this.start() }, '⟲ Again'));
     if (this.onDone && this.nextLabel) this.btns.append(h('button', { class: 'btn sm', onclick: () => this.onDone(this.mistakes) }, this.nextLabel));
     else this.btns.append(h('button', { class: 'btn sec sm', onclick: () => this.onExit?.() }, '✕ Back to the line'));
     if (!this.nextLabel) this.onDone?.(this.mistakes);

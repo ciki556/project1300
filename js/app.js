@@ -22,6 +22,7 @@ const routes = {
   '': () => import('./views/home.js'),
   book: () => import('./views/book.js'),
   openings: () => import('./views/openings.js'),
+  train: () => import('./views/train.js'),
   endgames: () => import('./views/endgames.js'),
   puzzles: () => import('./views/puzzles.js'),
   safety: () => import('./views/safety.js'),
@@ -53,7 +54,7 @@ async function route() {
   const my = ++token;
   const parts = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
   const name = routes[parts[0]] ? parts[0] : '';
-  drawNav(name);
+  drawNav(name === 'train' ? 'openings' : name);
   sidebar.classList.remove('open');
   try { cleanup?.(); } catch { /* ignore */ }
   cleanup = null;
@@ -79,4 +80,6 @@ async function route() {
 window.addEventListener('hashchange', route);
 store.onChange(() => drawNav((location.hash.replace(/^#\/?/, '').split('/')[0]) || ''));
 document.getElementById('menuBtn').addEventListener('click', () => sidebar.classList.toggle('open'));
+document.body.classList.toggle('board-green', store.get('boardTheme', 'brown') === 'green');
+store.onChange(() => document.body.classList.toggle('board-green', store.get('boardTheme', 'brown') === 'green'));
 route();

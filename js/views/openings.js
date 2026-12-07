@@ -7,7 +7,7 @@ function dot(lineId, s) {
   const cls = learned(lineId, s) ? 'learned' : p ? 'started' : '';
   const due = p && isDue(lineId, s) ? ' due' : '';
   const title = !p ? 'not drilled yet' : learned(lineId, s) ? `learned · next review ${p.due}` : `${p.clean} clean runs of ${p.runs}`;
-  return h('a', { class: `dot ${cls}${due}`, href: `#/openings/drill/${lineId}/${s}`, title: `${sideName(s)}: ${title}` }, s === 'w' ? 'W' : 'B');
+  return h('a', { class: `dot ${cls}${due}`, href: `#/train/${lineId}/${s}`, title: `${sideName(s)}: ${title}` }, s === 'w' ? 'W' : 'B');
 }
 
 function queue(data) {
@@ -24,11 +24,11 @@ function hub(main, data) {
   wrap.append(h('div', { class: 'hero' },
     h('div', { class: 'row' },
       h('div', { style: { flex: '1 1 420px' } }, h('h1', null, 'Openings'),
-        h('p', { class: 'muted', style: { margin: 0 } }, `${Object.keys(data.openings).length} openings, ${Object.keys(data.lines).length} lines. Study a line in its chapter — every move comes with what it does, an explanation from the Wikibooks opening book where it has one, and Stockfish's verdict — then drill it from memory as either side. A line counts as learned after two clean runs; after that it comes back for review at growing intervals.`)),
+        h('p', { class: 'muted', style: { margin: 0 } }, `${Object.keys(data.openings).length} openings, ${Object.keys(data.lines).length} lines. Click W or B next to a line to practise it move by move: in Learn mode each move is explained before you play it; in Practice mode you play from memory, and a mistake shows the right move with an arrow and the reason. The chapters have the full move-by-move explanations. A line counts as learned after two clean runs; after that it comes back for review at growing intervals.`)),
       h('div', { class: 'center' }, h('div', { class: 'stat' }, nLearned, h('small', null, ' / ' + q.all.length)), h('div', { class: 'label' }, 'line-sides learned'))),
     h('div', { class: 'row', style: { marginTop: '14px' } },
-      h('a', { class: 'btn' + (q.due.length ? '' : ' sec'), href: '#/openings/review' }, q.due.length ? `Review ${q.due.length} due line${q.due.length === 1 ? '' : 's'}` : 'Nothing due — review anyway'),
-      q.fresh.length ? h('a', { class: 'btn sec', href: '#/openings/new' }, 'Learn a new line') : null,
+      h('a', { class: 'btn' + (q.due.length ? '' : ' sec'), href: '#/train/review' }, q.due.length ? `Review ${q.due.length} due line${q.due.length === 1 ? '' : 's'}` : 'Nothing due — review anyway'),
+      q.fresh.length ? h('a', { class: 'btn sec', href: `#/train/${q.fresh[0].l.id}/${q.fresh[0].s}` }, 'Learn a new line') : null,
       h('span', { class: 'small muted' }, 'W / B = drill as White / Black. Green = learned, brown = started, gold ring = due.'))));
   for (const op of Object.values(data.openings)) {
     const card = h('div', { class: 'op-card' },
