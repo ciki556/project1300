@@ -334,3 +334,10 @@ body.focus #main { padding: 14px 20px 40px; }
 .tr-chat { overflow-y: auto; min-height: 0; }
 .board .sq .dot { left: 50%; top: 50%; width: 32%; height: auto; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); }
 .board .sq .ring { inset: auto; left: 50%; top: 50%; width: 100%; height: auto; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); box-sizing: border-box; }
+
+/* board sized from the window height (like chess.com): zooming scales the panels and text around it, not the board */
+.tr-page { max-width: none; --tr-size: min(calc(100vh - 118px), calc(100vw - 420px)); }
+@media (max-width: 900px) { .tr-page { --tr-size: min(calc(100vw - 64px), calc(100vh - 160px)); } }
+body.focus #main { padding: 12px 24px 16px; }
+.tr-top { max-width: calc(var(--tr-size) + 360px); margin: 0 auto 14px; }
+.tr-panel { flex: 0 0 320px; }

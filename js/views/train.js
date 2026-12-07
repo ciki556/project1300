@@ -1,7 +1,7 @@
 // Opening trainer: you play one side of a line move by move. Learn mode tells you each move and why; Practice mode
 // asks you to play it from memory. A wrong move gets an arrow to the right square and an explanation.
 import { Chess } from '../../vendor/chess.js';
-import { h, sleep, uciToMove, modal } from '../util.js';
+import { h, sleep, uciToMove, modal, setPieceSet, pieceImg } from '../util.js';
 import { store, touchToday } from '../store.js';
 import { Board } from '../board.js';
 import { getEngine, lineScore } from '../engine.js';
@@ -158,6 +158,10 @@ export async function render(main, args) {
       h('div', { class: 'label' }, 'Board'),
       h('div', { class: 'row', style: { margin: '6px 0 14px' } },
         ...[['brown', 'Brown'], ['green', 'Green']].map(([v, l]) => h('button', { class: 'btn sm' + (cur === v ? '' : ' sec'), onclick: () => { store.set('boardTheme', v); applyTheme(); m.close(); } }, l))),
+      h('div', { class: 'label' }, 'Pieces'),
+      h('div', { class: 'row', style: { margin: '6px 0 14px' } },
+        ...[['staunty', 'Staunty'], ['classic', 'Classic']].map(([v, l]) => h('button', { class: 'btn sm' + (store.get('pieceSet', 'staunty') === v ? '' : ' sec'), onclick: () => { store.set('pieceSet', v); setPieceSet(v); m.close(); const fen = game.fen(); board.setPosition('8/8/8/8/8/8/8/8', { animate: false }); board.setPosition(fen, { animate: false, lastMove: prevLast }); updateBoardInfo(); } },
+          h('img', { src: `img/pieces/${v === 'classic' ? '' : v + '/'}wN.svg`, style: { width: '22px', height: '22px' } }), ' ' + l))),
       h('label', { class: 'chk' }, (() => { const c = h('input', { type: 'checkbox' }); c.checked = store.get('train.eval', true); c.onchange = () => { store.set('train.eval', c.checked); evalBar.style.display = c.checked ? '' : 'none'; }; return c; })(), 'Show the evaluation bar')));
   }
 
@@ -167,7 +171,7 @@ export async function render(main, args) {
     const mat = material(fen);
     const capRow = (pieces, color, lead) => {
       const row = h('div', { class: 'tr-capped' });
-      pieces.forEach(t => row.append(h('img', { src: `img/pieces/${color}${t.toUpperCase()}.svg`, alt: '' })));
+      pieces.forEach(t => row.append(h('img', { src: pieceImg(color, t), alt: '' })));
       if (lead > 0) row.append(h('span', null, '+' + lead));
       return row;
     };

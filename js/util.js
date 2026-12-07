@@ -65,7 +65,10 @@ export const FILES = 'abcdefgh';
 export const sqColor = sq => ((FILES.indexOf(sq[0]) + Number(sq[1])) % 2 === 1 ? 'dark' : 'light');   // a1 is dark
 export const allSquares = () => { const out = []; for (const f of FILES) for (let r = 1; r <= 8; r++) out.push(f + r); return out; };
 export const pieceName = { p: 'pawn', n: 'knight', b: 'bishop', r: 'rook', q: 'queen', k: 'king' };
-export const pieceImg = (color, type) => `img/pieces/${color}${type.toUpperCase()}.svg`;
+// piece set: 'staunty' (default) or 'classic'; read from saved settings
+let pieceSet = (() => { try { return (JSON.parse(localStorage.getItem('project1300.v1')) || {}).pieceSet || 'staunty'; } catch { return 'staunty'; } })();
+export const setPieceSet = s => { pieceSet = s; };
+export const pieceImg = (color, type) => `img/pieces/${pieceSet === 'classic' ? '' : pieceSet + '/'}${color}${type.toUpperCase()}.svg`;
 
 // "e2e4" / "e7e8q" -> {from,to,promotion}
 export const uciToMove = u => ({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] || undefined });
